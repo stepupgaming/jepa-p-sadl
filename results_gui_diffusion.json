@@ -1,0 +1,14 @@
+{
+  "planner_params": 2358883,
+  "train_subtrajectories": 950,
+  "test_subtrajectories": 229,
+  "diffusion_16plans_ms": 24.405123333175045,
+  "jepa_verify_16plans_ms": 16.159116668859497,
+  "total_plan_ms": 40.56424000203454,
+  "energy_random16": 4.022668838500977,
+  "energy_diffusion_greedy": 4.087775230407715,
+  "energy_diffusion_jepa16": 4.01987361907959,
+  "energy_ground_truth": 4.027896404266357,
+  "step0_exact_match_pct": 24.890829622745514,
+  "step0_within_1cell_pct": 38.88888955116272
+}

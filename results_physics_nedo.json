@@ -1,0 +1,35 @@
+{
+  "wm_params": 3559296,
+  "nedo_params": 57702,
+  "horizon": 4,
+  "results": {
+    "Random Forces": {
+      "mean_err_cm": 15.313161849975586,
+      "med_err_cm": 15.674736976623535,
+      "within_10cm_pct": 7.03125,
+      "within_15cm_pct": 45.3125,
+      "ms_per_goal": 0.0
+    },
+    "CEM-64 (320 rolls)": {
+      "mean_err_cm": 8.334489822387695,
+      "med_err_cm": 7.97887659072876,
+      "within_10cm_pct": 79.6875,
+      "within_15cm_pct": 99.21875,
+      "ms_per_goal": 18.161681249921457
+    },
+    "Vanilla Latent GD": {
+      "mean_err_cm": 7.552865982055664,
+      "med_err_cm": 7.568167686462402,
+      "within_10cm_pct": 87.5,
+      "within_15cm_pct": 100.0,
+      "ms_per_goal": 0.8801007813872275
+    },
+    "NeDO Latent Opt": {
+      "mean_err_cm": 8.323270797729492,
+      "med_err_cm": 7.983284950256348,
+      "within_10cm_pct": 78.125,
+      "within_15cm_pct": 100.0,
+      "ms_per_goal": 0.9604859374121588
+    }
+  }
+}

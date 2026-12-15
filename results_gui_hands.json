@@ -1,0 +1,10 @@
+{
+  "jepa_v2_1step_R1": 69.9999988079071,
+  "jepa_v2_1step_R5": 93.00000071525574,
+  "jepa_v2_2step_R1": 59.99999642372131,
+  "jepa_v2_2step_R5": 89.99999761581421,
+  "hands_params": 5745250,
+  "heldout_text_step0_exact_pct": 80.13244867324829,
+  "heldout_text_step0_near1cell_pct": 84.76821184158325,
+  "heldout_text_step1_near1cell_pct": 67.44186282157898
+}

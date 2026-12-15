@@ -1,0 +1,114 @@
+{
+  "tasks_evaluated": 15,
+  "english_hands_success_pct": 60.0,
+  "random_success_pct": 0.0,
+  "avg_plan_ms": 86.70120714149172,
+  "video_path": "demos/gui_text_diffusion_jepa.mp4",
+  "tasks": [
+    {
+      "task": 1,
+      "app": "crm",
+      "prompt": "click remind me later, then click pipeline",
+      "pass": true,
+      "rand_pass": false
+    },
+    {
+      "task": 2,
+      "app": "mail",
+      "prompt": "click accept all cookies, then click dmitri castillo 12 dec",
+      "pass": false,
+      "rand_pass": false
+    },
+    {
+      "task": 3,
+      "app": "shop",
+      "prompt": "click accept all cookies, then click on",
+      "pass": true,
+      "rand_pass": false
+    },
+    {
+      "task": 4,
+      "app": "ops",
+      "prompt": "click deliveries, then click all 59 unassigned 5",
+      "pass": false,
+      "rand_pass": false
+    },
+    {
+      "task": 5,
+      "app": "travel",
+      "prompt": "click travel policy, then click manage preferences",
+      "pass": true,
+      "rand_pass": false
+    },
+    {
+      "task": 6,
+      "app": "crm",
+      "prompt": "click remind me later, then click larkspur florist",
+      "pass": true,
+      "rand_pass": false
+    },
+    {
+      "task": 7,
+      "app": "mail",
+      "prompt": "click customise, then click accept all cookies",
+      "pass": true,
+      "rand_pass": false
+    },
+    {
+      "task": 8,
+      "app": "shop",
+      "prompt": "click reject non-essential, then click led bulb e27 warm",
+      "pass": false,
+      "rand_pass": false
+    },
+    {
+      "task": 9,
+      "app": "ops",
+      "prompt": "click deliveries, then click dl-5006",
+      "pass": false,
+      "rand_pass": false
+    },
+    {
+      "task": 10,
+      "app": "travel",
+      "prompt": "click all claims, then click mileage calculator",
+      "pass": true,
+      "rand_pass": false
+    },
+    {
+      "task": 11,
+      "app": "crm",
+      "prompt": "click remind me later, then click greystone clinic",
+      "pass": false,
+      "rand_pass": false
+    },
+    {
+      "task": 12,
+      "app": "mail",
+      "prompt": "click necessary cookies only, then click trash",
+      "pass": false,
+      "rand_pass": false
+    },
+    {
+      "task": 13,
+      "app": "shop",
+      "prompt": "click reject non-essential, then click led bulb gu10 hm-ele-146",
+      "pass": true,
+      "rand_pass": false
+    },
+    {
+      "task": 14,
+      "app": "ops",
+      "prompt": "click 7 days, then click live map",
+      "pass": true,
+      "rand_pass": false
+    },
+    {
+      "task": 15,
+      "app": "travel",
+      "prompt": "click upcoming trips thu 17, then click plan a trip",
+      "pass": true,
+      "rand_pass": false
+    }
+  ]
+}

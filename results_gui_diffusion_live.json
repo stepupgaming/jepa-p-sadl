@@ -1,0 +1,109 @@
+{
+  "tasks_evaluated": 12,
+  "goal_steps": 2,
+  "max_agent_steps": 4,
+  "diffusion_jepa_success_pct": 50.0,
+  "greedy_jepa_success_pct": 41.66666666666667,
+  "random_success_pct": 0.0,
+  "avg_diffusion_jepa_ms": 51.260199996856194,
+  "avg_greedy_jepa_ms": 27.948305713445215,
+  "video_path": "demos/gui_diffusion_jepa.mp4",
+  "tasks": [
+    {
+      "task": 1,
+      "app": "crm",
+      "diff_jepa_ok": true,
+      "diff_steps": 4,
+      "greedy_jepa_ok": false,
+      "random_ok": false
+    },
+    {
+      "task": 2,
+      "app": "mail",
+      "diff_jepa_ok": true,
+      "diff_steps": 2,
+      "greedy_jepa_ok": false,
+      "random_ok": false
+    },
+    {
+      "task": 3,
+      "app": "shop",
+      "diff_jepa_ok": false,
+      "diff_steps": 4,
+      "greedy_jepa_ok": false,
+      "random_ok": false
+    },
+    {
+      "task": 4,
+      "app": "ops",
+      "diff_jepa_ok": false,
+      "diff_steps": 4,
+      "greedy_jepa_ok": false,
+      "random_ok": false
+    },
+    {
+      "task": 5,
+      "app": "travel",
+      "diff_jepa_ok": false,
+      "diff_steps": 4,
+      "greedy_jepa_ok": false,
+      "random_ok": false
+    },
+    {
+      "task": 6,
+      "app": "crm",
+      "diff_jepa_ok": true,
+      "diff_steps": 2,
+      "greedy_jepa_ok": true,
+      "random_ok": false
+    },
+    {
+      "task": 7,
+      "app": "mail",
+      "diff_jepa_ok": true,
+      "diff_steps": 1,
+      "greedy_jepa_ok": true,
+      "random_ok": false
+    },
+    {
+      "task": 8,
+      "app": "shop",
+      "diff_jepa_ok": false,
+      "diff_steps": 4,
+      "greedy_jepa_ok": false,
+      "random_ok": false
+    },
+    {
+      "task": 9,
+      "app": "ops",
+      "diff_jepa_ok": false,
+      "diff_steps": 4,
+      "greedy_jepa_ok": true,
+      "random_ok": false
+    },
+    {
+      "task": 10,
+      "app": "travel",
+      "diff_jepa_ok": true,
+      "diff_steps": 1,
+      "greedy_jepa_ok": true,
+      "random_ok": false
+    },
+    {
+      "task": 11,
+      "app": "crm",
+      "diff_jepa_ok": true,
+      "diff_steps": 2,
+      "greedy_jepa_ok": true,
+      "random_ok": false
+    },
+    {
+      "task": 12,
+      "app": "mail",
+      "diff_jepa_ok": false,
+      "diff_steps": 4,
+      "greedy_jepa_ok": false,
+      "random_ok": false
+    }
+  ]
+}

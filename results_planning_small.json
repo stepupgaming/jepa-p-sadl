@@ -1,0 +1,113 @@
+{
+  "scale": "small",
+  "models": {
+    "AR-Planner": {
+      "params": 3113280,
+      "train_sec": 159.73934119998012,
+      "eval": {
+        "ID_len1-3": {
+          "goal_reached": 50.9765625,
+          "cell_acc": 90.61279296875,
+          "avg_plan_len": 1.6953125,
+          "ms_per_sample": 0.38112167970894006
+        },
+        "OOD_Comp": {
+          "goal_reached": 26.171875,
+          "cell_acc": 85.0830078125,
+          "avg_plan_len": 2.044921875,
+          "ms_per_sample": 0.33558359370999824
+        },
+        "OOD_Len4": {
+          "goal_reached": 17.7734375,
+          "cell_acc": 84.5001220703125,
+          "avg_plan_len": 2.201171875,
+          "ms_per_sample": 0.3363671875149521
+        },
+        "OOD_Len5": {
+          "goal_reached": 11.71875,
+          "cell_acc": 82.89794921875,
+          "avg_plan_len": 2.294921875,
+          "ms_per_sample": 0.33517382814807206
+        },
+        "OOD_Both4": {
+          "goal_reached": 14.2578125,
+          "cell_acc": 83.209228515625,
+          "avg_plan_len": 2.322265625,
+          "ms_per_sample": 0.33443281250811197
+        }
+      }
+    },
+    "JEPA-P Greedy": {
+      "params": 4435795,
+      "train_sec": 234.02269579999847,
+      "eval": {
+        "ID_len1-3": {
+          "goal_reached": 44.140625,
+          "cell_acc": 90.9698486328125,
+          "avg_plan_len": 3.447265625,
+          "ms_per_sample": 0.2645251952912986
+        },
+        "OOD_Comp": {
+          "goal_reached": 46.6796875,
+          "cell_acc": 91.0430908203125,
+          "avg_plan_len": 3.58984375,
+          "ms_per_sample": 0.26102617187007127
+        },
+        "OOD_Len4": {
+          "goal_reached": 24.4140625,
+          "cell_acc": 87.030029296875,
+          "avg_plan_len": 4.64453125,
+          "ms_per_sample": 0.3268794922064444
+        },
+        "OOD_Len5": {
+          "goal_reached": 19.53125,
+          "cell_acc": 85.8551025390625,
+          "avg_plan_len": 5.57421875,
+          "ms_per_sample": 0.37665410161480395
+        },
+        "OOD_Both4": {
+          "goal_reached": 22.65625,
+          "cell_acc": 86.2213134765625,
+          "avg_plan_len": 4.60546875,
+          "ms_per_sample": 0.3222748047164714
+        }
+      }
+    },
+    "JEPA-P Beam-4": {
+      "params": 4435795,
+      "train_sec": 234.02269579999847,
+      "eval": {
+        "ID_len1-3": {
+          "goal_reached": 21.484375,
+          "cell_acc": 80.2825927734375,
+          "avg_plan_len": 0.650390625,
+          "ms_per_sample": 1.9135000000005675
+        },
+        "OOD_Comp": {
+          "goal_reached": 21.09375,
+          "cell_acc": 79.6051025390625,
+          "avg_plan_len": 0.703125,
+          "ms_per_sample": 1.9101876953300234
+        },
+        "OOD_Len4": {
+          "goal_reached": 16.40625,
+          "cell_acc": 77.8289794921875,
+          "avg_plan_len": 0.81640625,
+          "ms_per_sample": 2.331232617166279
+        },
+        "OOD_Len5": {
+          "goal_reached": 15.4296875,
+          "cell_acc": 77.35595703125,
+          "avg_plan_len": 1.060546875,
+          "ms_per_sample": 2.8806158202883125
+        },
+        "OOD_Both4": {
+          "goal_reached": 15.4296875,
+          "cell_acc": 77.5054931640625,
+          "avg_plan_len": 0.818359375,
+          "ms_per_sample": 2.3304251952822597
+        }
+      }
+    }
+  }
+}

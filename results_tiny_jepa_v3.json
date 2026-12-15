@@ -1,0 +1,51 @@
+[
+  {
+    "scale": "tiny",
+    "steps": 2500,
+    "train_samples": 40000,
+    "models": {
+      "Reasoning-JEPA": {
+        "params": 960518,
+        "train_sec": 97.47314800000458,
+        "eval": {
+          "ID_len1-3": {
+            "exact": 0.0,
+            "cell": 83.050537109375,
+            "nz_cell": 1.6294721513986588,
+            "ms_per_sample": 0.12674648436927782
+          },
+          "OOD_Comp": {
+            "exact": 0.0,
+            "cell": 82.9071044921875,
+            "nz_cell": 0.46205795370042324,
+            "ms_per_sample": 0.06847031249890279
+          },
+          "OOD_Len4": {
+            "exact": 0.0,
+            "cell": 82.6568603515625,
+            "nz_cell": 0.0,
+            "ms_per_sample": 0.05040800780875543
+          },
+          "OOD_Len6": {
+            "exact": 0.0,
+            "cell": 82.598876953125,
+            "nz_cell": 0.0,
+            "ms_per_sample": 0.0700988281323589
+          },
+          "OOD_Len8": {
+            "exact": 0.0,
+            "cell": 82.7911376953125,
+            "nz_cell": 0.0,
+            "ms_per_sample": 0.08962792966826783
+          },
+          "OOD_Both6": {
+            "exact": 0.0,
+            "cell": 82.855224609375,
+            "nz_cell": 0.0,
+            "ms_per_sample": 0.07011582030713726
+          }
+        }
+      }
+    }
+  }
+]

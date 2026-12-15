@@ -1,0 +1,77 @@
+{
+  "scale": "small",
+  "models": {
+    "JEPA-P Greedy": {
+      "params": 4435795,
+      "train_sec": 260.21958999999333,
+      "eval": {
+        "ID_len1-3": {
+          "goal_reached": 43.359375,
+          "cell_acc": 91.021728515625,
+          "avg_plan_len": 3.4140625,
+          "ms_per_sample": 0.2721849609770288
+        },
+        "OOD_Comp": {
+          "goal_reached": 43.359375,
+          "cell_acc": 90.5792236328125,
+          "avg_plan_len": 3.59765625,
+          "ms_per_sample": 0.2716029297289424
+        },
+        "OOD_Len4": {
+          "goal_reached": 25.390625,
+          "cell_acc": 87.091064453125,
+          "avg_plan_len": 4.634765625,
+          "ms_per_sample": 0.3274853515904397
+        },
+        "OOD_Len5": {
+          "goal_reached": 17.96875,
+          "cell_acc": 85.626220703125,
+          "avg_plan_len": 5.583984375,
+          "ms_per_sample": 0.3752228515736533
+        },
+        "OOD_Both4": {
+          "goal_reached": 21.484375,
+          "cell_acc": 85.4522705078125,
+          "avg_plan_len": 4.62109375,
+          "ms_per_sample": 0.3224468749749576
+        }
+      }
+    },
+    "JEPA-P Beam-4": {
+      "params": 4435795,
+      "train_sec": 260.21958999999333,
+      "eval": {
+        "ID_len1-3": {
+          "goal_reached": 92.1875,
+          "cell_acc": 99.1790771484375,
+          "avg_plan_len": 2.451171875,
+          "ms_per_sample": 2.4961197265724877
+        },
+        "OOD_Comp": {
+          "goal_reached": 84.765625,
+          "cell_acc": 98.4375,
+          "avg_plan_len": 2.759765625,
+          "ms_per_sample": 2.290473437540186
+        },
+        "OOD_Len4": {
+          "goal_reached": 60.3515625,
+          "cell_acc": 95.489501953125,
+          "avg_plan_len": 3.48828125,
+          "ms_per_sample": 3.059286132838679
+        },
+        "OOD_Len5": {
+          "goal_reached": 52.34375,
+          "cell_acc": 95.0714111328125,
+          "avg_plan_len": 3.890625,
+          "ms_per_sample": 3.7975605469000584
+        },
+        "OOD_Both4": {
+          "goal_reached": 58.59375,
+          "cell_acc": 95.0408935546875,
+          "avg_plan_len": 3.462890625,
+          "ms_per_sample": 3.0225923828197665
+        }
+      }
+    }
+  }
+}

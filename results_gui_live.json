@@ -1,0 +1,101 @@
+{
+  "tasks_evaluated": 15,
+  "goal_steps": 1,
+  "max_agent_steps": 3,
+  "jepa_live_success_pct": 93.33333333333333,
+  "random_live_success_pct": 20.0,
+  "avg_elements_simulated_per_step": 38.88235294117647,
+  "avg_jepa_plan_ms_per_step": 345.46057646580533,
+  "tasks": [
+    {
+      "app": "crm",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "mail",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "shop",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "ops",
+      "jepa_ok": false,
+      "jepa_steps": 3,
+      "rand_ok": false
+    },
+    {
+      "app": "travel",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "crm",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": true
+    },
+    {
+      "app": "mail",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "shop",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "ops",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "travel",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": true
+    },
+    {
+      "app": "crm",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": true
+    },
+    {
+      "app": "mail",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "shop",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "ops",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    },
+    {
+      "app": "travel",
+      "jepa_ok": true,
+      "jepa_steps": 1,
+      "rand_ok": false
+    }
+  ]
+}
