@@ -5,6 +5,12 @@ __pycache__/
 venv/
 checkpoints/
 data/
+external_ref/
+godot_jepa_demo/
+demos/godot_human_jepa_nedo.mp4
+adapters/solve_godot_human.py
 debug.log
+*.glb
+*.avi
 .DS_Store
 Thumbs.db

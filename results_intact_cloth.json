@@ -1,0 +1,32 @@
+{
+  "random": {
+    "mean_err_cm": 15.31,
+    "under_10cm_pct": 7.0,
+    "under_15cm_pct": 45.3,
+    "b1_ms": 0.0
+  },
+  "cem64": {
+    "mean_err_cm": 7.06,
+    "under_10cm_pct": 90.6,
+    "under_15cm_pct": 98.4,
+    "b1_ms": 37.94
+  },
+  "latent_gd_5": {
+    "mean_err_cm": 7.58,
+    "under_10cm_pct": 87.5,
+    "under_15cm_pct": 96.1,
+    "b1_ms": 98.63
+  },
+  "intact_direct": {
+    "mean_err_cm": 9.78,
+    "under_10cm_pct": 55.5,
+    "under_15cm_pct": 97.7,
+    "b1_ms": 9.01
+  },
+  "intact_guarded_gd3": {
+    "mean_err_cm": 7.12,
+    "under_10cm_pct": 89.1,
+    "under_15cm_pct": 100.0,
+    "b1_ms": 68.15
+  }
+}

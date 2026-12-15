@@ -66,6 +66,9 @@ On held-out test episodes, step-0 English click localization hit **80.1% exact c
 
 *Honest note:* On this short 4-step cloth horizon, `PrototypeManifoldSnap` kept the JEPA energy landscape smooth enough that 5 steps of plain differentiable Latent GD beat both `CEM-64` and `NeDOLatentOptimizer`.
 
+**Joint INTACT 4-Slot Isomorphic Actor (`arXiv:2607.26056`, [`jepa_core/intact.py`](jepa_core/intact.py), [`adapters/bench_intact_cloth.py`](adapters/bench_intact_cloth.py)):**
+Training `PrototypeJEPAWorldModel + SADL` jointly with INTACT's 4-slot `[z_t, m_t, z_t * m_t, A(a_{t-1})]` actor sharpened the world model itself (lifting even actor-disabled `CEM-64` from `8.33 cm` to `7.06 cm` / `90.6% <10cm`) and enabled zero-search `INTACT Direct` (`9.01 ms`, `97.7% <15cm`) plus `INTACT + Guarded GD (3 steps)` (`7.12 cm`, `89.1% <10cm`, `100.0% <15cm`).
+
 ---
 
 ### POC 3: 3D Articulated Arm + 5-Finger Hand Obstacle Pickup (`JEPA-P + SADL` + From-Scratch `NeDO`)
