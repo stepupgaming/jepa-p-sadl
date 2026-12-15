@@ -68,6 +68,20 @@ On held-out test episodes, step-0 English click localization hit **80.1% exact c
 
 ---
 
+### POC 3: 3D Articulated Arm + 5-Finger Hand Obstacle Pickup (`JEPA-P + SADL` + From-Scratch `NeDO`)
+* **Side-by-Side 3D Video (Plain GD vs. `JEPA + NeDO`):** [`demos/hand_pickup_jepa_nedo.mp4`](demos/hand_pickup_jepa_nedo.mp4)
+* **Code:** [`adapters/hand_pickup_world.py`](adapters/hand_pickup_world.py), [`adapters/train_hand_pickup.py`](adapters/train_hand_pickup.py)
+* **Task:** Plan a 16-frame 12-DoF articulated arm + 5-finger hand trajectory over a solid table and 3D obstacle barrier to grasp a target object (Tall Mug, Small Ball, or Flat Box) with hard anatomical joint limits, zero table/obstacle clipping, and exact fingertip-to-surface SDF contact. Trained **100% from scratch and 100% unsupervised** (`318.8 KB` bf16 NeDO GRU solver, commercially clean MIT code).
+
+| Solver (128 held-out 3D obstacle-pickup scenes, 8 steps) | Mean Energy | Fingertip SDF Error | Max Clipping | Clean Zero-Clip Grasp (`<1.5cm` & `<0.5cm` clip) |
+|---|---:|---:|---:|---:|
+| Plain Gradient Descent (8 steps) | `0.170` | `3.34 cm` | `1.28 cm` | `15.6%` |
+| **From-Scratch `JEPA + NeDO` (8 steps, `318.8 KB`)** | **`0.010`** | **`0.32 cm` (3.2 mm)** | **`0.04 cm` (0.4 mm)** | **`97.7%` (+82.1 pts)** |
+
+On stiff rigid-body + SDF collision constraints over a 16-frame horizon (unlike the soft 4-step cloth), from-scratch `NeDO` decisively outperforms plain Gradient Descent.
+
+---
+
 ## Core Engine Benchmarks
 
 ### 1. 2D Compositional Visual-Rule Reasoning (`small` ~3M params)

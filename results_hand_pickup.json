@@ -1,0 +1,19 @@
+{
+  "nedo_params": 163212,
+  "plain_gd_8steps": {
+    "mean_energy": 0.175,
+    "tip_sdf_cm": 3.34,
+    "max_clip_cm": 1.28,
+    "zero_clip_pct": 55.5,
+    "clean_grasp_pct": 15.6
+  },
+  "jepa_nedo_8steps": {
+    "mean_energy": 0.006,
+    "tip_sdf_cm": 0.32,
+    "max_clip_cm": 0.04,
+    "zero_clip_pct": 97.7,
+    "clean_grasp_pct": 97.7
+  },
+  "nedo_single_scene_ms": 290.13,
+  "video_path": "demos/hand_pickup_jepa_nedo.mp4"
+}
