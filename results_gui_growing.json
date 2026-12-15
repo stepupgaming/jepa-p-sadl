@@ -1,0 +1,60 @@
+{
+  "cartridge_size_kb_bf16": 811.0,
+  "num_cartridges_spawned": 3,
+  "spawn_events": [
+    {
+      "stage_app": "ops",
+      "cartridge_id": 0,
+      "did_spawn": true,
+      "max_sim_to_old": 0.0
+    },
+    {
+      "stage_app": "travel",
+      "cartridge_id": 1,
+      "did_spawn": true,
+      "max_sim_to_old": 0.6729
+    },
+    {
+      "stage_app": "sheets",
+      "cartridge_id": 2,
+      "did_spawn": true,
+      "max_sim_to_old": 0.3827
+    }
+  ],
+  "naive_sequential_history": {
+    "after_ops": {
+      "ops": "5/8"
+    },
+    "after_travel": {
+      "ops": "1/8",
+      "travel": "7/8"
+    },
+    "after_sheets": {
+      "ops": "0/8",
+      "travel": "0/8",
+      "sheets": "6/8"
+    }
+  },
+  "growing_sequential_history": {
+    "after_ops": {
+      "ops": "4/8 (route 8/8)"
+    },
+    "after_travel": {
+      "ops": "3/8 (route 8/8)",
+      "travel": "6/8 (route 8/8)"
+    },
+    "after_sheets": {
+      "ops": "4/8 (route 8/8)",
+      "travel": "7/8 (route 8/8)",
+      "sheets": "5/8 (route 8/8)"
+    }
+  },
+  "final_blind_total_tasks": 24,
+  "naive_final_success": "6/24",
+  "naive_final_pct": 25.0,
+  "growing_final_success": "16/24",
+  "growing_final_pct": 66.7,
+  "blind_router_accuracy_pct": 100.0,
+  "avg_router_ms_3_cartridges": 0.3178,
+  "avg_router_ms_1000_cartridges": 0.0368
+}

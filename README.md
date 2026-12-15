@@ -25,6 +25,14 @@ Dropped into a spreadsheet app (`sheets`) it had **never seen during training**,
 | **Unseen `sheets` English Tasks (10 tasks)** | `1 / 10 (10%)` | **`6 / 10 (60%)`** (`5/6 = 83%` on 1-step + 2-step pass) |
 | **Old `travel` Retention (no forgetting)** | `5 / 5 (100%)` | **`4 / 5 (80%)`** |
 
+**Self-Growing Prototype-Routed LoRA Cartridges (`ops` -> `travel` -> `sheets`, ZERO replay of old apps, [`jepa_core/growing.py`](jepa_core/growing.py), [`adapters/gui_growing_eval.py`](adapters/gui_growing_eval.py)):**
+Automatically spawns an **`811 KB` (bf16)** rank-16 LoRA cartridge whenever a new app's JEPA prototype similarity falls below threshold, then routes blindly from raw pixels in **`0.037 ms` even at 1,000 experts**:
+
+| System (Sequential `ops` -> `travel` -> `sheets`, ZERO replay) | Final `ops` | Final `travel` | Final `sheets` | Final Total (Blind Shuffled) | Blind Router Acc |
+|---|---:|---:|---:|---:|---:|
+| Naive Continual Learning (overwrite 5.75M weights) | `0 / 8` | `0 / 8` | `6 / 8` | **6 / 24 (25.0%)** | N/A |
+| **Self-Growing LoRA JEPA (`811 KB`/app)** | **`4 / 8`** | **`7 / 8`** | **`5 / 8`** | **16 / 24 (66.7%)** | **24 / 24 (100.0%)** |
+
 A **5.56M** `256x160` `GUI-JEPA-P + SADL` world model paired with a **5.75M** English-conditioned `DiscreteDiffusionPlanner`, trained from scratch in under 3 minutes on 400 random browser traces (zero OCR, zero pretrained weights), executes real 2-step UI tasks in live headless Chromium across 5 offline web apps (`crm`, `mail`, `shop`, `ops`, `travel`):
 
 | Agent (15 live 2-step English tasks, ZERO target screenshots) | Live Success | Avg Plan Latency |
