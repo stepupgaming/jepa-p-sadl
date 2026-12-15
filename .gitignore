@@ -12,5 +12,6 @@ adapters/solve_godot_human.py
 debug.log
 *.glb
 *.avi
+.godot/
 .DS_Store
 Thumbs.db
