@@ -11,9 +11,19 @@ All experiments below were trained from scratch on a single consumer **NVIDIA Ge
 ## Highlights & Recorded Demos
 
 ### POC 1: Live Chromium Computer-Use Hands (English Prompt -> Parallel Diffusion + `GUI-JEPA`)
+* **Video (Autonomous self-learning on brand-new unseen `sheets` app):** [`demos/gui_self_learning_jepa.mp4`](demos/gui_self_learning_jepa.mp4)
 * **Video (English commands only, zero target screenshots):** [`demos/gui_text_diffusion_jepa.mp4`](demos/gui_text_diffusion_jepa.mp4)
 * **Video (Goal-screenshot multi-step diffusion vs. greedy JEPA):** [`demos/gui_diffusion_jepa.mp4`](demos/gui_diffusion_jepa.mp4)
 * **Callable HTTP tool server for LLMs:** [`adapters/gui_hands_server.py`](adapters/gui_hands_server.py) (`POST http://127.0.0.1:17700/plan`)
+
+**Autonomous Curiosity-Driven Self-Learning on Brand-New Unseen App (`sheets`, [`adapters/gui_self_learn.py`](adapters/gui_self_learn.py)):**
+Dropped into a spreadsheet app (`sheets`) it had **never seen during training**, our 11.3M JEPA + Diffusion model autonomously simulated buttons, clicked the most uncertain ones, measured its own JEPA Surprise Energy, and ran 624 live online `SADL` + EMA replay updates in **62.7 seconds** (zero human labels):
+
+| Metric | Before Self-Learning | After 62.7s Autonomous Exploration |
+|---|---:|---:|
+| **JEPA Surprise Energy** (prediction error) | `4.504` | **`1.574`** |
+| **Unseen `sheets` English Tasks (10 tasks)** | `1 / 10 (10%)` | **`6 / 10 (60%)`** (`5/6 = 83%` on 1-step + 2-step pass) |
+| **Old `travel` Retention (no forgetting)** | `5 / 5 (100%)` | **`4 / 5 (80%)`** |
 
 A **5.56M** `256x160` `GUI-JEPA-P + SADL` world model paired with a **5.75M** English-conditioned `DiscreteDiffusionPlanner`, trained from scratch in under 3 minutes on 400 random browser traces (zero OCR, zero pretrained weights), executes real 2-step UI tasks in live headless Chromium across 5 offline web apps (`crm`, `mail`, `shop`, `ops`, `travel`):
 

@@ -1,0 +1,100 @@
+{
+  "unseen_app": "sheets",
+  "explore_episodes": 55,
+  "explore_wall_s": 62.7,
+  "online_updates": 624,
+  "replay_buffer_size": 76,
+  "surprise_start": 4.504,
+  "surprise_end": 1.574,
+  "unseen_before": "1/10",
+  "unseen_after": "6/10",
+  "unseen_before_pct": 10.0,
+  "unseen_after_pct": 60.0,
+  "old_app_retention_before": "5/5",
+  "old_app_retention_after": "4/5",
+  "video_path": "demos/gui_self_learning_jepa.mp4",
+  "before_tasks": [
+    {
+      "prompt": "click formula bar",
+      "pass": true
+    },
+    {
+      "prompt": "click dashboard",
+      "pass": false
+    },
+    {
+      "prompt": "click staff rota",
+      "pass": false
+    },
+    {
+      "prompt": "click z a",
+      "pass": false
+    },
+    {
+      "prompt": "click format",
+      "pass": false
+    },
+    {
+      "prompt": "click products",
+      "pass": false
+    },
+    {
+      "prompt": "click staff rota, then click insert",
+      "pass": false
+    },
+    {
+      "prompt": "click dashboard, then click edit",
+      "pass": false
+    },
+    {
+      "prompt": "click products, then click insert chart",
+      "pass": false
+    },
+    {
+      "prompt": "click edit, then click dashboard",
+      "pass": false
+    }
+  ],
+  "after_tasks": [
+    {
+      "prompt": "click formula bar",
+      "pass": true
+    },
+    {
+      "prompt": "click dashboard",
+      "pass": true
+    },
+    {
+      "prompt": "click staff rota",
+      "pass": true
+    },
+    {
+      "prompt": "click z a",
+      "pass": true
+    },
+    {
+      "prompt": "click format",
+      "pass": false
+    },
+    {
+      "prompt": "click products",
+      "pass": true
+    },
+    {
+      "prompt": "click staff rota, then click insert",
+      "pass": false
+    },
+    {
+      "prompt": "click dashboard, then click edit",
+      "pass": false
+    },
+    {
+      "prompt": "click products, then click insert chart",
+      "pass": false
+    },
+    {
+      "prompt": "click edit, then click dashboard",
+      "pass": true
+    }
+  ]
+}
