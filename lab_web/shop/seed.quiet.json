@@ -1,0 +1,4084 @@
+{
+ "app": "shop",
+ "today": "2026-12-14",
+ "user": {
+  "id": "E199",
+  "name": "Sam Rivera",
+  "role": "Staff (ordering for customers)"
+ },
+ "consent": {
+  "choice": "accepted",
+  "analytics": true,
+  "marketing": true
+ },
+ "chat": {
+  "delay_s": 25,
+  "shown": true,
+  "closed": true,
+  "messages": []
+ },
+ "products": [
+  {
+   "sku": "HM-FAS-100",
+   "name": "Hex bolt M8",
+   "category": "Fasteners",
+   "price": 86.75,
+   "stock": 12,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "bolt",
+    "colour": "#9aa3ad",
+    "label": []
+   },
+   "rating": 3.4,
+   "reviews": 4,
+   "warranty_years": 1,
+   "weight_kg": 0.2,
+   "pack": "1",
+   "sold_90d": 20,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-FAS-101",
+   "name": "Wood screw 4x40",
+   "category": "Fasteners",
+   "price": 77.39,
+   "stock": 0,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "screw",
+    "colour": "#c9a227",
+    "label": []
+   },
+   "rating": 4.1,
+   "reviews": 17,
+   "warranty_years": 1,
+   "weight_kg": 3.9,
+   "pack": "1",
+   "sold_90d": 73,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-FAS-102",
+   "name": "Wall plug 6mm",
+   "category": "Fasteners",
+   "price": 41.24,
+   "stock": 40,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "plug",
+    "colour": "#d9534f",
+    "label": []
+   },
+   "rating": 4.8,
+   "reviews": 30,
+   "warranty_years": 1,
+   "weight_kg": 2.6,
+   "pack": "1",
+   "sold_90d": 126,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-FAS-103",
+   "name": "Washer M10",
+   "category": "Fasteners",
+   "price": 85.52,
+   "stock": 12,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "washer",
+    "colour": "#b8bec6",
+    "label": []
+   },
+   "rating": 3.9,
+   "reviews": 43,
+   "warranty_years": 1,
+   "weight_kg": 1.3,
+   "pack": "1",
+   "sold_90d": 179,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-FAS-104",
+   "name": "Rivet 4.8",
+   "category": "Fasteners",
+   "price": 62.69,
+   "stock": 600,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "rivet",
+    "colour": "#8f9aa6",
+    "label": []
+   },
+   "rating": 4.6,
+   "reviews": 56,
+   "warranty_years": 1,
+   "weight_kg": 5.0,
+   "pack": "1",
+   "sold_90d": 232,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-105",
+   "name": "Claw hammer",
+   "category": "Tools",
+   "price": 72.3,
+   "stock": 600,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "hammer",
+    "colour": "#c0392b",
+    "label": []
+   },
+   "rating": 3.7,
+   "reviews": 69,
+   "warranty_years": 10,
+   "weight_kg": 0.7,
+   "pack": "1",
+   "sold_90d": 285,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-106",
+   "name": "Spirit level 60cm",
+   "category": "Tools",
+   "price": 92.75,
+   "stock": 12,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "level",
+    "colour": "#f1c40f",
+    "label": []
+   },
+   "rating": 4.4,
+   "reviews": 82,
+   "warranty_years": 5,
+   "weight_kg": 0.9,
+   "pack": "1",
+   "sold_90d": 338,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-107",
+   "name": "Cordless drill 18V",
+   "category": "Tools",
+   "price": 93.44,
+   "stock": 150,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "drill",
+    "colour": "#2e86de",
+    "label": [
+     "18 V Li-ion",
+     "Torque 55 Nm",
+     "2 x 2.0 Ah batteries"
+    ]
+   },
+   "rating": 3.5,
+   "reviews": 5,
+   "warranty_years": 2,
+   "weight_kg": 1.6,
+   "pack": "1 drill, 2 batteries",
+   "sold_90d": 391,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-108",
+   "name": "Utility knife",
+   "category": "Tools",
+   "price": 14.43,
+   "stock": 3,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "knife",
+    "colour": "#f39c12",
+    "label": []
+   },
+   "rating": 4.2,
+   "reviews": 18,
+   "warranty_years": 1,
+   "weight_kg": 0.2,
+   "pack": "1 + 5 blades",
+   "sold_90d": 44,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-109",
+   "name": "Tape measure 8m",
+   "category": "Tools",
+   "price": 44.49,
+   "stock": 3,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "tape",
+    "colour": "#f1c40f",
+    "label": []
+   },
+   "rating": 4.9,
+   "reviews": 31,
+   "warranty_years": 2,
+   "weight_kg": 0.4,
+   "pack": "1",
+   "sold_90d": 97,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-PAI-110",
+   "name": "Primer white 5L",
+   "category": "Paint",
+   "price": 4.88,
+   "stock": 3,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "tin",
+    "colour": "#f4f4f4",
+    "label": []
+   },
+   "rating": 4.0,
+   "reviews": 44,
+   "warranty_years": 1,
+   "weight_kg": 2.2,
+   "pack": "1",
+   "sold_90d": 150,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-PAI-111",
+   "name": "Gloss black 1L",
+   "category": "Paint",
+   "price": 86.16,
+   "stock": 0,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "tinsmall",
+    "colour": "#1b1b1b",
+    "label": []
+   },
+   "rating": 4.7,
+   "reviews": 57,
+   "warranty_years": 1,
+   "weight_kg": 0.9,
+   "pack": "1",
+   "sold_90d": 203,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-PAI-112",
+   "name": "Masonry paint 10L",
+   "category": "Paint",
+   "price": 58.9,
+   "stock": 600,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "tub",
+    "colour": "#e8e3d3",
+    "label": []
+   },
+   "rating": 3.8,
+   "reviews": 70,
+   "warranty_years": 1,
+   "weight_kg": 4.6,
+   "pack": "1",
+   "sold_90d": 256,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ],
+   "variants": {
+    "colour": [
+     "Brilliant white",
+     "Magnolia",
+     "Stone grey",
+     "Sandstone"
+    ]
+   },
+   "swatch": {
+    "Brilliant white": "#fbfbf8",
+    "Magnolia": "#efe3c8",
+    "Stone grey": "#9a978f",
+    "Sandstone": "#d8b98a"
+   }
+  },
+  {
+   "sku": "HM-PAI-113",
+   "name": "Roller set",
+   "category": "Paint",
+   "price": 28.43,
+   "stock": 600,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "roller",
+    "colour": "#3fa7d6",
+    "label": []
+   },
+   "rating": 4.5,
+   "reviews": 83,
+   "warranty_years": 1,
+   "weight_kg": 3.3,
+   "pack": "1",
+   "sold_90d": 309,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-PAI-114",
+   "name": "Brush pack",
+   "category": "Paint",
+   "price": 69.97,
+   "stock": 3,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "brush",
+    "colour": "#a0522d",
+    "label": []
+   },
+   "rating": 3.6,
+   "reviews": 6,
+   "warranty_years": 1,
+   "weight_kg": 2.0,
+   "pack": "1",
+   "sold_90d": 362,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-115",
+   "name": "Cable 2.5mm 50m",
+   "category": "Electrical",
+   "price": 92.36,
+   "stock": 0,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "cable",
+    "colour": "#d35400",
+    "label": []
+   },
+   "rating": 4.3,
+   "reviews": 19,
+   "warranty_years": 2,
+   "weight_kg": 0.7,
+   "pack": "1",
+   "sold_90d": 415,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-116",
+   "name": "Socket double",
+   "category": "Electrical",
+   "price": 109.31,
+   "stock": 3,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "socket2",
+    "colour": "#f4f4f4",
+    "label": []
+   },
+   "rating": 3.4,
+   "reviews": 32,
+   "warranty_years": 2,
+   "weight_kg": 4.4,
+   "pack": "1",
+   "sold_90d": 68,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-117",
+   "name": "LED bulb E27",
+   "category": "Electrical",
+   "price": 112.87,
+   "stock": 600,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "bulb",
+    "colour": "#ffe08a",
+    "label": []
+   },
+   "rating": 4.1,
+   "reviews": 45,
+   "warranty_years": 3,
+   "weight_kg": 0.1,
+   "pack": "10 bulbs",
+   "sold_90d": 121,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-118",
+   "name": "Junction box",
+   "category": "Electrical",
+   "price": 65.84,
+   "stock": 150,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "box",
+    "colour": "#7f8c8d",
+    "label": []
+   },
+   "rating": 4.8,
+   "reviews": 58,
+   "warranty_years": 2,
+   "weight_kg": 1.8,
+   "pack": "1",
+   "sold_90d": 174,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-119",
+   "name": "Fuse 13A",
+   "category": "Electrical",
+   "price": 128.57,
+   "stock": 0,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "fuse",
+    "colour": "#e74c3c",
+    "label": []
+   },
+   "rating": 3.9,
+   "reviews": 71,
+   "warranty_years": 2,
+   "weight_kg": 0.5,
+   "pack": "1",
+   "sold_90d": 227,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-SAF-120",
+   "name": "Hard hat",
+   "category": "Safety",
+   "price": 19.97,
+   "stock": 40,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "hardhat",
+    "colour": "#f1c40f",
+    "label": []
+   },
+   "rating": 4.6,
+   "reviews": 84,
+   "warranty_years": 1,
+   "weight_kg": 4.2,
+   "pack": "1",
+   "sold_90d": 280,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ],
+   "variants": {
+    "colour": [
+     "Yellow",
+     "White",
+     "Blue",
+     "Red"
+    ]
+   },
+   "swatch": {
+    "Yellow": "#f1c40f",
+    "White": "#f4f4f4",
+    "Blue": "#2e6fd6",
+    "Red": "#c0392b"
+   }
+  },
+  {
+   "sku": "HM-SAF-121",
+   "name": "Safety glasses",
+   "category": "Safety",
+   "price": 75.06,
+   "stock": 150,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "glasses",
+    "colour": "#bfe3ff",
+    "label": []
+   },
+   "rating": 3.7,
+   "reviews": 7,
+   "warranty_years": 1,
+   "weight_kg": 2.9,
+   "pack": "1",
+   "sold_90d": 333,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-SAF-122",
+   "name": "Hi-vis vest",
+   "category": "Safety",
+   "price": 45.45,
+   "stock": 40,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "vest",
+    "colour": "#d7f000",
+    "label": []
+   },
+   "rating": 4.4,
+   "reviews": 20,
+   "warranty_years": 1,
+   "weight_kg": 1.6,
+   "pack": "1",
+   "sold_90d": 386,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ],
+   "variants": {
+    "size": [
+     "M",
+     "L",
+     "XL",
+     "XXL"
+    ],
+    "colour": [
+     "Yellow",
+     "Orange"
+    ],
+    "surcharge": {
+     "XXL": 2.0
+    }
+   },
+   "swatch": {
+    "Yellow": "#f1c40f",
+    "Orange": "#ff7f11"
+   }
+  },
+  {
+   "sku": "HM-SAF-123",
+   "name": "Work gloves L",
+   "category": "Safety",
+   "price": 114.38,
+   "stock": 150,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "gloves",
+    "colour": "#e67e22",
+    "label": []
+   },
+   "rating": 3.5,
+   "reviews": 33,
+   "warranty_years": 1,
+   "weight_kg": 0.3,
+   "pack": "1",
+   "sold_90d": 39,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [],
+   "variants": {
+    "pack": [
+     "Pair",
+     "Box of 12 pairs"
+    ],
+    "surcharge": {
+     "Box of 12 pairs": 1150.0
+    }
+   }
+  },
+  {
+   "sku": "HM-SAF-124",
+   "name": "Ear defenders",
+   "category": "Safety",
+   "price": 116.53,
+   "stock": 150,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "earmuff",
+    "colour": "#c0392b",
+    "label": []
+   },
+   "rating": 4.2,
+   "reviews": 46,
+   "warranty_years": 1,
+   "weight_kg": 4.0,
+   "pack": "1",
+   "sold_90d": 92,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-GAR-125",
+   "name": "Hose 30m",
+   "category": "Garden",
+   "price": 125.76,
+   "stock": 600,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "hose",
+    "colour": "#2fa84f",
+    "label": []
+   },
+   "rating": 4.9,
+   "reviews": 59,
+   "warranty_years": 1,
+   "weight_kg": 2.7,
+   "pack": "1",
+   "sold_90d": 145,
+   "desc": "Commercial grounds-care range.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-GAR-126",
+   "name": "Secateurs",
+   "category": "Garden",
+   "price": 63.83,
+   "stock": 3,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "secateurs",
+    "colour": "#c0392b",
+    "label": []
+   },
+   "rating": 4.0,
+   "reviews": 72,
+   "warranty_years": 1,
+   "weight_kg": 1.4,
+   "pack": "1",
+   "sold_90d": 198,
+   "desc": "Commercial grounds-care range.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-GAR-127",
+   "name": "Compost 50L",
+   "category": "Garden",
+   "price": 39.91,
+   "stock": 150,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "bag",
+    "colour": "#6b4f2a",
+    "label": []
+   },
+   "rating": 4.7,
+   "reviews": 85,
+   "warranty_years": 1,
+   "weight_kg": 5.1,
+   "pack": "1",
+   "sold_90d": 251,
+   "desc": "Commercial grounds-care range.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-GAR-128",
+   "name": "Rake",
+   "category": "Garden",
+   "price": 88.3,
+   "stock": 12,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "rake",
+    "colour": "#27ae60",
+    "label": []
+   },
+   "rating": 3.8,
+   "reviews": 8,
+   "warranty_years": 1,
+   "weight_kg": 3.8,
+   "pack": "1",
+   "sold_90d": 304,
+   "desc": "Commercial grounds-care range.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-GAR-129",
+   "name": "Planter large",
+   "category": "Garden",
+   "price": 12.23,
+   "stock": 12,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "planter",
+    "colour": "#c96a3b",
+    "label": []
+   },
+   "rating": 4.5,
+   "reviews": 21,
+   "warranty_years": 1,
+   "weight_kg": 2.5,
+   "pack": "1",
+   "sold_90d": 357,
+   "desc": "Commercial grounds-care range.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ],
+   "variants": {
+    "colour": [
+     "Terracotta",
+     "Slate",
+     "Sage"
+    ]
+   },
+   "swatch": {
+    "Terracotta": "#c96a3b",
+    "Slate": "#55606b",
+    "Sage": "#9caf88"
+   }
+  },
+  {
+   "sku": "HM-FAS-130",
+   "name": "Hex bolt M8 stainless",
+   "category": "Fasteners",
+   "price": 112.4,
+   "stock": 80,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "bolt",
+    "colour": "#dfe6ee",
+    "label": []
+   },
+   "rating": 3.6,
+   "reviews": 34,
+   "warranty_years": 1,
+   "weight_kg": 1.2,
+   "pack": "1",
+   "sold_90d": 410,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-FAS-131",
+   "name": "Hex bolt M6",
+   "category": "Fasteners",
+   "price": 64.1,
+   "stock": 220,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "bolt",
+    "colour": "#6f7a86",
+    "label": []
+   },
+   "rating": 4.3,
+   "reviews": 47,
+   "warranty_years": 1,
+   "weight_kg": 4.9,
+   "pack": "1",
+   "sold_90d": 63,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-FAS-132",
+   "name": "Coach screw 8x100",
+   "category": "Fasteners",
+   "price": 38.95,
+   "stock": 45,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "screw",
+    "colour": "#9aa3ad",
+    "label": []
+   },
+   "rating": 3.4,
+   "reviews": 60,
+   "warranty_years": 1,
+   "weight_kg": 3.6,
+   "pack": "1",
+   "sold_90d": 116,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-FAS-133",
+   "name": "Wood screw 4x50",
+   "category": "Fasteners",
+   "price": 79.8,
+   "stock": 310,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "screw",
+    "colour": "#d4b13a",
+    "label": []
+   },
+   "rating": 4.1,
+   "reviews": 73,
+   "warranty_years": 1,
+   "weight_kg": 2.3,
+   "pack": "1",
+   "sold_90d": 169,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-FAS-134",
+   "name": "Masonry anchor 10mm",
+   "category": "Fasteners",
+   "price": 54.25,
+   "stock": 0,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "anchor",
+    "colour": "#95a5a6",
+    "label": []
+   },
+   "rating": 4.8,
+   "reviews": 86,
+   "warranty_years": 1,
+   "weight_kg": 1.0,
+   "pack": "1",
+   "sold_90d": 222,
+   "desc": "Trade pack, zinc-plated unless stated. Sold per box of 100.",
+   "bulk": [
+    {
+     "min": 5,
+     "pct": 4
+    },
+    {
+     "min": 20,
+     "pct": 8
+    },
+    {
+     "min": 100,
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-135",
+   "name": "Cordless drill 12V",
+   "category": "Tools",
+   "price": 68.5,
+   "stock": 25,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "drill",
+    "colour": "#27ae60",
+    "label": [
+     "12 V Li-ion",
+     "Torque 30 Nm",
+     "1 x 2.0 Ah battery"
+    ]
+   },
+   "rating": 3.9,
+   "reviews": 9,
+   "warranty_years": 1,
+   "weight_kg": 1.1,
+   "pack": "1 drill, 1 battery",
+   "sold_90d": 275,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-136",
+   "name": "Cordless drill 18V Brushless",
+   "category": "Tools",
+   "price": 139.0,
+   "stock": 8,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "drill",
+    "colour": "#1f1f1f",
+    "label": [
+     "18 V brushless",
+     "Torque 80 Nm",
+     "2 x 4.0 Ah batteries"
+    ]
+   },
+   "rating": 4.6,
+   "reviews": 22,
+   "warranty_years": 5,
+   "weight_kg": 1.5,
+   "pack": "1 drill, 2 batteries",
+   "sold_90d": 328,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-137",
+   "name": "Combi drill 20V",
+   "category": "Tools",
+   "price": 124.95,
+   "stock": 14,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "drill",
+    "colour": "#e67e22",
+    "label": [
+     "20 V combi",
+     "Torque 65 Nm",
+     "2 x 2.0 Ah batteries"
+    ]
+   },
+   "rating": 3.7,
+   "reviews": 35,
+   "warranty_years": 3,
+   "weight_kg": 1.9,
+   "pack": "1 drill, 2 batteries",
+   "sold_90d": 381,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-138",
+   "name": "Claw hammer 16oz fibreglass",
+   "category": "Tools",
+   "price": 21.6,
+   "stock": 90,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "hammer",
+    "colour": "#f1c40f",
+    "label": []
+   },
+   "rating": 4.4,
+   "reviews": 48,
+   "warranty_years": 10,
+   "weight_kg": 0.5,
+   "pack": "1",
+   "sold_90d": 34,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-139",
+   "name": "Spirit level 120cm",
+   "category": "Tools",
+   "price": 48.75,
+   "stock": 20,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "level",
+    "colour": "#2e86de",
+    "label": []
+   },
+   "rating": 3.5,
+   "reviews": 61,
+   "warranty_years": 5,
+   "weight_kg": 1.6,
+   "pack": "1",
+   "sold_90d": 87,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-TOO-140",
+   "name": "Tape measure 5m",
+   "category": "Tools",
+   "price": 9.99,
+   "stock": 140,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "tape",
+    "colour": "#2ecc71",
+    "label": []
+   },
+   "rating": 4.2,
+   "reviews": 74,
+   "warranty_years": 2,
+   "weight_kg": 0.2,
+   "pack": "1",
+   "sold_90d": 140,
+   "desc": "Professional grade, built for daily site use.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    }
+   ]
+  },
+  {
+   "sku": "HM-PAI-141",
+   "name": "Primer white 1L",
+   "category": "Paint",
+   "price": 11.2,
+   "stock": 75,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "tinsmall",
+    "colour": "#f4f4f4",
+    "label": []
+   },
+   "rating": 4.9,
+   "reviews": 87,
+   "warranty_years": 1,
+   "weight_kg": 1.9,
+   "pack": "1",
+   "sold_90d": 193,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-PAI-142",
+   "name": "Gloss white 1L",
+   "category": "Paint",
+   "price": 14.85,
+   "stock": 60,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "tinsmall",
+    "colour": "#fafafa",
+    "label": []
+   },
+   "rating": 4.0,
+   "reviews": 10,
+   "warranty_years": 1,
+   "weight_kg": 0.6,
+   "pack": "1",
+   "sold_90d": 246,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-PAI-143",
+   "name": "Masonry paint 5L",
+   "category": "Paint",
+   "price": 34.6,
+   "stock": 0,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "tub",
+    "colour": "#d8d2c0",
+    "label": []
+   },
+   "rating": 4.7,
+   "reviews": 23,
+   "warranty_years": 1,
+   "weight_kg": 4.3,
+   "pack": "1",
+   "sold_90d": 299,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-PAI-144",
+   "name": "Roller set XL",
+   "category": "Paint",
+   "price": 36.9,
+   "stock": 30,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "roller",
+    "colour": "#8e44ad",
+    "label": []
+   },
+   "rating": 3.8,
+   "reviews": 36,
+   "warranty_years": 1,
+   "weight_kg": 3.0,
+   "pack": "1",
+   "sold_90d": 352,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-PAI-145",
+   "name": "Dust sheet 4x5m",
+   "category": "Paint",
+   "price": 7.45,
+   "stock": 200,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "sheet",
+    "colour": "#d6d0c4",
+    "label": []
+   },
+   "rating": 4.5,
+   "reviews": 49,
+   "warranty_years": 1,
+   "weight_kg": 1.7,
+   "pack": "1",
+   "sold_90d": 405,
+   "desc": "Trade formula with high coverage and low odour.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-146",
+   "name": "LED bulb GU10",
+   "category": "Electrical",
+   "price": 6.3,
+   "stock": 400,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "spot",
+    "colour": "#fff3b0",
+    "label": []
+   },
+   "rating": 3.6,
+   "reviews": 62,
+   "warranty_years": 3,
+   "weight_kg": 0.05,
+   "pack": "1 bulb",
+   "sold_90d": 58,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-147",
+   "name": "LED bulb E27 warm 4-pack",
+   "category": "Electrical",
+   "price": 18.9,
+   "stock": 0,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "bulbpack",
+    "colour": "#ffcf70",
+    "label": []
+   },
+   "rating": 4.3,
+   "reviews": 75,
+   "warranty_years": 3,
+   "weight_kg": 0.2,
+   "pack": "4 bulbs",
+   "sold_90d": 111,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-148",
+   "name": "Extension reel 25m",
+   "category": "Electrical",
+   "price": 42.5,
+   "stock": 35,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "reel",
+    "colour": "#e74c3c",
+    "label": [
+     "25 m 13 A reel",
+     "Max load uncoiled 3120 W",
+     "Max load coiled 750 W",
+     "IP44"
+    ]
+   },
+   "rating": 3.4,
+   "reviews": 88,
+   "warranty_years": 3,
+   "weight_kg": 3.9,
+   "pack": "1",
+   "sold_90d": 164,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-149",
+   "name": "Socket single",
+   "category": "Electrical",
+   "price": 72.1,
+   "stock": 50,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "socket1",
+    "colour": "#f4f4f4",
+    "label": []
+   },
+   "rating": 4.1,
+   "reviews": 11,
+   "warranty_years": 2,
+   "weight_kg": 1.5,
+   "pack": "1",
+   "sold_90d": 217,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-ELE-150",
+   "name": "Cable 1.5mm 50m",
+   "category": "Electrical",
+   "price": 61.8,
+   "stock": 22,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "cable",
+    "colour": "#7f8c8d",
+    "label": []
+   },
+   "rating": 4.8,
+   "reviews": 24,
+   "warranty_years": 2,
+   "weight_kg": 0.2,
+   "pack": "1",
+   "sold_90d": 270,
+   "desc": "Meets BS 7671. For use by qualified installers.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-SAF-151",
+   "name": "Hard hat vented",
+   "category": "Safety",
+   "price": 27.4,
+   "stock": 60,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "hardhat",
+    "colour": "#f4f4f4",
+    "label": []
+   },
+   "rating": 3.9,
+   "reviews": 37,
+   "warranty_years": 1,
+   "weight_kg": 3.9,
+   "pack": "1",
+   "sold_90d": 323,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ],
+   "variants": {
+    "colour": [
+     "White",
+     "Yellow",
+     "Orange"
+    ]
+   },
+   "swatch": {
+    "White": "#f4f4f4",
+    "Yellow": "#f1c40f",
+    "Orange": "#ff7f11"
+   }
+  },
+  {
+   "sku": "HM-SAF-152",
+   "name": "Safety glasses tinted",
+   "category": "Safety",
+   "price": 9.8,
+   "stock": 90,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "glasses",
+    "colour": "#5d4a2e",
+    "label": []
+   },
+   "rating": 4.6,
+   "reviews": 50,
+   "warranty_years": 1,
+   "weight_kg": 2.6,
+   "pack": "1",
+   "sold_90d": 376,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-SAF-153",
+   "name": "Work gloves M",
+   "category": "Safety",
+   "price": 108.2,
+   "stock": 4,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "gloves",
+    "colour": "#3d7ab8",
+    "label": []
+   },
+   "rating": 3.7,
+   "reviews": 63,
+   "warranty_years": 1,
+   "weight_kg": 1.3,
+   "pack": "1",
+   "sold_90d": 29,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-SAF-154",
+   "name": "Ear plugs 200-pack",
+   "category": "Safety",
+   "price": 31.5,
+   "stock": 25,
+   "supplier": "Kerrow Industrial",
+   "pic": {
+    "kind": "plugs",
+    "colour": "#f39c12",
+    "label": []
+   },
+   "rating": 4.4,
+   "reviews": 76,
+   "warranty_years": 1,
+   "weight_kg": 5.0,
+   "pack": "1",
+   "sold_90d": 82,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-SAF-155",
+   "name": "First aid kit",
+   "category": "Safety",
+   "price": 46.0,
+   "stock": 18,
+   "supplier": "Pellham Supplies",
+   "pic": {
+    "kind": "aidkit",
+    "colour": "#27ae60",
+    "label": [
+     "Workplace kit BS 8599-1",
+     "Medium: 25 to 100 staff",
+     "Contents: 117 items",
+     "Use by 08/2030"
+    ]
+   },
+   "rating": 3.5,
+   "reviews": 89,
+   "warranty_years": 1,
+   "weight_kg": 3.7,
+   "pack": "1",
+   "sold_90d": 135,
+   "desc": "Certified PPE for construction and warehouse work.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-GAR-156",
+   "name": "Hose 50m",
+   "category": "Garden",
+   "price": 149.0,
+   "stock": 9,
+   "supplier": "Ostler Garden Co",
+   "pic": {
+    "kind": "hose",
+    "colour": "#2f6fd6",
+    "label": []
+   },
+   "rating": 4.2,
+   "reviews": 12,
+   "warranty_years": 1,
+   "weight_kg": 2.4,
+   "pack": "1",
+   "sold_90d": 188,
+   "desc": "Commercial grounds-care range.",
+   "bulk": []
+  },
+  {
+   "sku": "HM-GAR-157",
+   "name": "Hose reel cart",
+   "category": "Garden",
+   "price": 58.4,
+   "stock": 16,
+   "supplier": "Ostler Garden Co",
+   "pic": {
+    "kind": "reelcart",
+    "colour": "#2fa84f",
+    "label": []
+   },
+   "rating": 4.9,
+   "reviews": 25,
+   "warranty_years": 1,
+   "weight_kg": 1.1,
+   "pack": "1",
+   "sold_90d": 241,
+   "desc": "Commercial grounds-care range.",
+   "bulk": []
+  },
+  {
+   "sku": "HM-GAR-158",
+   "name": "Compost 100L",
+   "category": "Garden",
+   "price": 64.9,
+   "stock": 70,
+   "supplier": "Ostler Garden Co",
+   "pic": {
+    "kind": "bag",
+    "colour": "#3b2a17",
+    "label": []
+   },
+   "rating": 4.0,
+   "reviews": 38,
+   "warranty_years": 1,
+   "weight_kg": 4.8,
+   "pack": "1",
+   "sold_90d": 294,
+   "desc": "Commercial grounds-care range.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  },
+  {
+   "sku": "HM-GAR-159",
+   "name": "Planter small",
+   "category": "Garden",
+   "price": 6.75,
+   "stock": 300,
+   "supplier": "Brightwell Trading",
+   "pic": {
+    "kind": "planter",
+    "colour": "#6c7a89",
+    "label": []
+   },
+   "rating": 4.7,
+   "reviews": 51,
+   "warranty_years": 1,
+   "weight_kg": 3.5,
+   "pack": "1",
+   "sold_90d": 347,
+   "desc": "Commercial grounds-care range.",
+   "bulk": [
+    {
+     "min": 10,
+     "pct": 5
+    },
+    {
+     "min": 25,
+     "pct": 10
+    },
+    {
+     "min": 50,
+     "pct": 15
+    }
+   ]
+  }
+ ],
+ "customers": [
+  {
+   "id": "C1000",
+   "company": "Ashgrove Bakery",
+   "contact": "Umar Petrov",
+   "city": "Derry",
+   "email": "accounts@ashgrovebakery.test",
+   "tier": "Gold",
+   "since": "2022-03-09",
+   "account_manager": "E104",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Ashgrove Bakery",
+     "line1": "68 Strand Road",
+     "line2": "",
+     "city": "Derry",
+     "postcode": "BT48 7SB"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Ashgrove Bakery",
+     "line1": "Unit 30, Station Trading Estate",
+     "line2": "",
+     "city": "Derry",
+     "postcode": "BT48 9UR"
+    }
+   ]
+  },
+  {
+   "id": "C1001",
+   "company": "Birchfield Florist",
+   "contact": "Hugo Yilmaz",
+   "city": "Hull",
+   "email": "accounts@birchfieldflorist.test",
+   "tier": "Gold",
+   "since": "2019-12-19",
+   "account_manager": "E113",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Birchfield Florist",
+     "line1": "67 Humber Street",
+     "line2": "",
+     "city": "Hull",
+     "postcode": "HU1 3YD"
+    }
+   ]
+  },
+  {
+   "id": "C1002",
+   "company": "Copperline Garage",
+   "contact": "Sami Moreau",
+   "city": "Bath",
+   "email": "accounts@copperlinegarage.test",
+   "tier": "Bronze",
+   "since": "2017-09-16",
+   "account_manager": "E102",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Copperline Garage",
+     "line1": "94 Walcot Street",
+     "line2": "",
+     "city": "Bath",
+     "postcode": "BA1 1DD"
+    }
+   ]
+  },
+  {
+   "id": "C1003",
+   "company": "Driftwood Builders",
+   "contact": "Yusuf Brennan",
+   "city": "Bristol",
+   "email": "accounts@driftwoodbuilders.test",
+   "tier": "Bronze",
+   "since": "2025-03-26",
+   "account_manager": "E121",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Driftwood Builders",
+     "line1": "35 Queen Square",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 4YX"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Driftwood Builders",
+     "line1": "Unit 21, Riverside Trading Estate",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 6ZU"
+    }
+   ]
+  },
+  {
+   "id": "C1004",
+   "company": "Elmstead Gym",
+   "contact": "Nadia Tanaka",
+   "city": "Bristol",
+   "email": "accounts@elmsteadgym.test",
+   "tier": "Silver",
+   "since": "2021-10-15",
+   "account_manager": "E116",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Elmstead Gym",
+     "line1": "103 Queen Square",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 4NE"
+    }
+   ]
+  },
+  {
+   "id": "C1005",
+   "company": "Foxhollow Studio",
+   "contact": "Ines Rahman",
+   "city": "Leeds",
+   "email": "accounts@foxhollowstudio.test",
+   "tier": "Gold",
+   "since": "2026-02-22",
+   "account_manager": "E117",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Foxhollow Studio",
+     "line1": "9 Park Row",
+     "line2": "",
+     "city": "Leeds",
+     "postcode": "LS1 5QW"
+    }
+   ]
+  },
+  {
+   "id": "C1006",
+   "company": "Greystone Clinic",
+   "contact": "Yusuf Ivers",
+   "city": "Aberdeen",
+   "email": "accounts@greystoneclinic.test",
+   "tier": "Silver",
+   "since": "2016-05-14",
+   "account_manager": "E105",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Greystone Clinic",
+     "line1": "11 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 2UL"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Greystone Clinic",
+     "line1": "Unit 16, Station Trading Estate",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 1FY"
+    }
+   ]
+  },
+  {
+   "id": "C1007",
+   "company": "Harrowgate Books",
+   "contact": "Oskar Abbott",
+   "city": "Norwich",
+   "email": "accounts@harrowgatebooks.test",
+   "tier": "Gold",
+   "since": "2019-09-25",
+   "account_manager": "E105",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Harrowgate Books",
+     "line1": "168 Prince of Wales Road",
+     "line2": "",
+     "city": "Norwich",
+     "postcode": "NR1 6FR"
+    }
+   ]
+  },
+  {
+   "id": "C1008",
+   "company": "Ironbridge Hotel",
+   "contact": "Quinn Dahl",
+   "city": "Aberdeen",
+   "email": "accounts@ironbridgehotel.test",
+   "tier": "Silver",
+   "since": "2025-09-20",
+   "account_manager": "E106",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Ironbridge Hotel",
+     "line1": "34 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 4QR"
+    }
+   ]
+  },
+  {
+   "id": "C1009",
+   "company": "Juniper Cafe",
+   "contact": "Elena Lindqvist",
+   "city": "Glasgow",
+   "email": "accounts@junipercafe.test",
+   "tier": "Gold",
+   "since": "2023-01-20",
+   "account_manager": "E110",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Juniper Cafe",
+     "line1": "70 Ingram Street",
+     "line2": "",
+     "city": "Glasgow",
+     "postcode": "G1 8ZQ"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Juniper Cafe",
+     "line1": "Unit 11, Mill Trading Estate",
+     "line2": "",
+     "city": "Glasgow",
+     "postcode": "G1 3GA"
+    }
+   ]
+  },
+  {
+   "id": "C1010",
+   "company": "Kestrel Bakery",
+   "contact": "Priya Abbott",
+   "city": "Bristol",
+   "email": "accounts@kestrelbakery.test",
+   "tier": "Silver",
+   "since": "2019-04-02",
+   "account_manager": "E107",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Kestrel Bakery",
+     "line1": "149 Queen Square",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 1SU"
+    }
+   ]
+  },
+  {
+   "id": "C1011",
+   "company": "Larkspur Florist",
+   "contact": "Sami Castillo",
+   "city": "Bristol",
+   "email": "accounts@larkspurflorist.test",
+   "tier": "Gold",
+   "since": "2022-02-25",
+   "account_manager": "E117",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Larkspur Florist",
+     "line1": "117 Queen Square",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 8XT"
+    }
+   ]
+  },
+  {
+   "id": "C1012",
+   "company": "Millbrook Garage",
+   "contact": "Yusuf Eriksen",
+   "city": "Glasgow",
+   "email": "accounts@millbrookgarage.test",
+   "tier": "Gold",
+   "since": "2022-09-06",
+   "account_manager": "E108",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Millbrook Garage",
+     "line1": "172 Ingram Street",
+     "line2": "",
+     "city": "Glasgow",
+     "postcode": "G1 8LW"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Millbrook Garage",
+     "line1": "Unit 1, Station Trading Estate",
+     "line2": "",
+     "city": "Glasgow",
+     "postcode": "G1 6FR"
+    }
+   ]
+  },
+  {
+   "id": "C1013",
+   "company": "Northgate Builders",
+   "contact": "Quinn Tanaka",
+   "city": "Derry",
+   "email": "accounts@northgatebuilders.test",
+   "tier": "Bronze",
+   "since": "2023-12-23",
+   "account_manager": "E106",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Northgate Builders",
+     "line1": "168 Strand Road",
+     "line2": "",
+     "city": "Derry",
+     "postcode": "BT48 5NG"
+    }
+   ]
+  },
+  {
+   "id": "C1014",
+   "company": "Oakhaven Gym",
+   "contact": "Wes Jansen",
+   "city": "Derry",
+   "email": "accounts@oakhavengym.test",
+   "tier": "Gold",
+   "since": "2025-06-15",
+   "account_manager": "E116",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Oakhaven Gym",
+     "line1": "65 Strand Road",
+     "line2": "",
+     "city": "Derry",
+     "postcode": "BT48 2ZW"
+    }
+   ]
+  },
+  {
+   "id": "C1015",
+   "company": "Pinecrest Studio",
+   "contact": "Oskar Dahl",
+   "city": "Cardiff",
+   "email": "accounts@pinecreststudio.test",
+   "tier": "Bronze",
+   "since": "2016-06-01",
+   "account_manager": "E118",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Pinecrest Studio",
+     "line1": "11 Westgate Street",
+     "line2": "",
+     "city": "Cardiff",
+     "postcode": "CF10 4AW"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Pinecrest Studio",
+     "line1": "Unit 2, Canal Trading Estate",
+     "line2": "",
+     "city": "Cardiff",
+     "postcode": "CF10 3JA"
+    }
+   ]
+  },
+  {
+   "id": "C1016",
+   "company": "Quarrystone Clinic",
+   "contact": "Rosa Haddad",
+   "city": "Oxford",
+   "email": "accounts@quarrystoneclinic.test",
+   "tier": "Bronze",
+   "since": "2015-02-23",
+   "account_manager": "E120",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Quarrystone Clinic",
+     "line1": "74 Turl Street",
+     "line2": "",
+     "city": "Oxford",
+     "postcode": "OX1 6UU"
+    }
+   ]
+  },
+  {
+   "id": "C1017",
+   "company": "Redfern Books",
+   "contact": "Ben Haddad",
+   "city": "Bristol",
+   "email": "accounts@redfernbooks.test",
+   "tier": "Bronze",
+   "since": "2020-02-17",
+   "account_manager": "E107",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Redfern Books",
+     "line1": "95 Queen Square",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 9SN"
+    }
+   ]
+  },
+  {
+   "id": "C1018",
+   "company": "Saltmarsh Hotel",
+   "contact": "Ines Varga",
+   "city": "Exeter",
+   "email": "accounts@saltmarshhotel.test",
+   "tier": "Bronze",
+   "since": "2023-03-24",
+   "account_manager": "E118",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Saltmarsh Hotel",
+     "line1": "87 Sidwell Street",
+     "line2": "",
+     "city": "Exeter",
+     "postcode": "EX1 3ET"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Saltmarsh Hotel",
+     "line1": "Unit 21, Mill Trading Estate",
+     "line2": "",
+     "city": "Exeter",
+     "postcode": "EX1 4HU"
+    }
+   ]
+  },
+  {
+   "id": "C1019",
+   "company": "Thornbury Cafe",
+   "contact": "Sami Petrov",
+   "city": "Cardiff",
+   "email": "accounts@thornburycafe.test",
+   "tier": "Silver",
+   "since": "2021-04-04",
+   "account_manager": "E103",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Thornbury Cafe",
+     "line1": "132 Westgate Street",
+     "line2": "",
+     "city": "Cardiff",
+     "postcode": "CF10 1WE"
+    }
+   ]
+  },
+  {
+   "id": "C1020",
+   "company": "Ashgrove Bakery Group",
+   "contact": "Vera Novak",
+   "city": "Bath",
+   "email": "accounts@ashgrovebakerygroup.test",
+   "tier": "Silver",
+   "since": "2021-08-28",
+   "account_manager": "E123",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Ashgrove Bakery Group",
+     "line1": "85 Walcot Street",
+     "line2": "",
+     "city": "Bath",
+     "postcode": "BA1 3LE"
+    }
+   ]
+  },
+  {
+   "id": "C1021",
+   "company": "Birchfield Florist Ltd",
+   "contact": "Ben Varga",
+   "city": "Aberdeen",
+   "email": "accounts@birchfieldfloristltd.test",
+   "tier": "Gold",
+   "since": "2016-01-13",
+   "account_manager": "E123",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Birchfield Florist Ltd",
+     "line1": "164 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 3SS"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Birchfield Florist Ltd",
+     "line1": "Unit 26, Mill Trading Estate",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 5UH"
+    }
+   ]
+  },
+  {
+   "id": "C1022",
+   "company": "Copperline Garage & Co",
+   "contact": "Kaito Dahl",
+   "city": "Cardiff",
+   "email": "accounts@copperlinegarageandco.test",
+   "tier": "Bronze",
+   "since": "2018-09-15",
+   "account_manager": "E104",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Copperline Garage & Co",
+     "line1": "158 Westgate Street",
+     "line2": "",
+     "city": "Cardiff",
+     "postcode": "CF10 3JA"
+    }
+   ]
+  },
+  {
+   "id": "C1023",
+   "company": "Driftwood Builders Group",
+   "contact": "Nadia Fontaine",
+   "city": "York",
+   "email": "accounts@driftwoodbuildersgroup.test",
+   "tier": "Silver",
+   "since": "2018-02-15",
+   "account_manager": "E117",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Driftwood Builders Group",
+     "line1": "153 Micklegate",
+     "line2": "",
+     "city": "York",
+     "postcode": "YO1 5DA"
+    }
+   ]
+  },
+  {
+   "id": "C1024",
+   "company": "Elmstead Gym Ltd",
+   "contact": "Dmitri Brennan",
+   "city": "Aberdeen",
+   "email": "accounts@elmsteadgymltd.test",
+   "tier": "Gold",
+   "since": "2015-02-25",
+   "account_manager": "E107",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Elmstead Gym Ltd",
+     "line1": "57 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 7YG"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Elmstead Gym Ltd",
+     "line1": "Unit 22, Riverside Trading Estate",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 3HG"
+    }
+   ]
+  },
+  {
+   "id": "C1025",
+   "company": "Foxhollow Studio & Co",
+   "contact": "Farid Novak",
+   "city": "Exeter",
+   "email": "accounts@foxhollowstudioandco.test",
+   "tier": "Silver",
+   "since": "2018-07-02",
+   "account_manager": "E105",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Foxhollow Studio & Co",
+     "line1": "80 Sidwell Street",
+     "line2": "",
+     "city": "Exeter",
+     "postcode": "EX1 7AH"
+    }
+   ]
+  },
+  {
+   "id": "C1026",
+   "company": "Greystone Clinic Group",
+   "contact": "Milo Abbott",
+   "city": "Derry",
+   "email": "accounts@greystoneclinicgroup.test",
+   "tier": "Silver",
+   "since": "2022-05-14",
+   "account_manager": "E122",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Greystone Clinic Group",
+     "line1": "155 Strand Road",
+     "line2": "",
+     "city": "Derry",
+     "postcode": "BT48 4HS"
+    }
+   ]
+  },
+  {
+   "id": "C1027",
+   "company": "Harrowgate Books Ltd",
+   "contact": "Xenia Rahman",
+   "city": "Aberdeen",
+   "email": "accounts@harrowgatebooksltd.test",
+   "tier": "Gold",
+   "since": "2022-03-07",
+   "account_manager": "E109",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Harrowgate Books Ltd",
+     "line1": "52 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 8LN"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Harrowgate Books Ltd",
+     "line1": "Unit 27, Station Trading Estate",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 2DL"
+    }
+   ]
+  },
+  {
+   "id": "C1028",
+   "company": "Ironbridge Hotel & Co",
+   "contact": "Greta Brennan",
+   "city": "Oxford",
+   "email": "accounts@ironbridgehotelandco.test",
+   "tier": "Gold",
+   "since": "2023-01-24",
+   "account_manager": "E110",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Ironbridge Hotel & Co",
+     "line1": "154 Turl Street",
+     "line2": "",
+     "city": "Oxford",
+     "postcode": "OX1 2FX"
+    }
+   ]
+  },
+  {
+   "id": "C1029",
+   "company": "Juniper Cafe Group",
+   "contact": "Ben Brennan",
+   "city": "Oxford",
+   "email": "accounts@junipercafegroup.test",
+   "tier": "Silver",
+   "since": "2023-09-06",
+   "account_manager": "E101",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Juniper Cafe Group",
+     "line1": "155 Turl Street",
+     "line2": "",
+     "city": "Oxford",
+     "postcode": "OX1 9DQ"
+    }
+   ]
+  },
+  {
+   "id": "C1030",
+   "company": "Kestrel Bakery Ltd",
+   "contact": "Quinn Castillo",
+   "city": "Glasgow",
+   "email": "accounts@kestrelbakeryltd.test",
+   "tier": "Bronze",
+   "since": "2024-02-22",
+   "account_manager": "E107",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Kestrel Bakery Ltd",
+     "line1": "9 Ingram Street",
+     "line2": "",
+     "city": "Glasgow",
+     "postcode": "G1 9NZ"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Kestrel Bakery Ltd",
+     "line1": "Unit 13, Mill Trading Estate",
+     "line2": "",
+     "city": "Glasgow",
+     "postcode": "G1 4LB"
+    }
+   ]
+  },
+  {
+   "id": "C1031",
+   "company": "Larkspur Florist & Co",
+   "contact": "Milo Dahl",
+   "city": "Oxford",
+   "email": "accounts@larkspurfloristandco.test",
+   "tier": "Bronze",
+   "since": "2024-10-02",
+   "account_manager": "E119",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Larkspur Florist & Co",
+     "line1": "102 Turl Street",
+     "line2": "",
+     "city": "Oxford",
+     "postcode": "OX1 1UE"
+    }
+   ]
+  },
+  {
+   "id": "C1032",
+   "company": "Millbrook Garage Group",
+   "contact": "Cora Novak",
+   "city": "Aberdeen",
+   "email": "accounts@millbrookgaragegroup.test",
+   "tier": "Gold",
+   "since": "2024-09-11",
+   "account_manager": "E108",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Millbrook Garage Group",
+     "line1": "79 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 2HF"
+    }
+   ]
+  },
+  {
+   "id": "C1033",
+   "company": "Northgate Builders Ltd",
+   "contact": "Greta Varga",
+   "city": "Norwich",
+   "email": "accounts@northgatebuildersltd.test",
+   "tier": "Silver",
+   "since": "2018-05-13",
+   "account_manager": "E104",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Northgate Builders Ltd",
+     "line1": "124 Prince of Wales Road",
+     "line2": "",
+     "city": "Norwich",
+     "postcode": "NR1 3JL"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Northgate Builders Ltd",
+     "line1": "Unit 21, Station Trading Estate",
+     "line2": "",
+     "city": "Norwich",
+     "postcode": "NR1 9WG"
+    }
+   ]
+  },
+  {
+   "id": "C1034",
+   "company": "Oakhaven Gym & Co",
+   "contact": "Vera Ueda",
+   "city": "York",
+   "email": "accounts@oakhavengymandco.test",
+   "tier": "Silver",
+   "since": "2020-02-01",
+   "account_manager": "E114",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Oakhaven Gym & Co",
+     "line1": "9 Micklegate",
+     "line2": "",
+     "city": "York",
+     "postcode": "YO1 9QY"
+    }
+   ]
+  },
+  {
+   "id": "C1035",
+   "company": "Pinecrest Studio Group",
+   "contact": "Tara Silva",
+   "city": "Bristol",
+   "email": "accounts@pinecreststudiogroup.test",
+   "tier": "Bronze",
+   "since": "2023-04-17",
+   "account_manager": "E108",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Pinecrest Studio Group",
+     "line1": "89 Queen Square",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 9PF"
+    }
+   ]
+  },
+  {
+   "id": "C1036",
+   "company": "Quarrystone Clinic Ltd",
+   "contact": "Elena Lindqvist",
+   "city": "Bristol",
+   "email": "accounts@quarrystoneclinicltd.test",
+   "tier": "Bronze",
+   "since": "2020-05-06",
+   "account_manager": "E114",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Quarrystone Clinic Ltd",
+     "line1": "74 Queen Square",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 6BA"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Quarrystone Clinic Ltd",
+     "line1": "Unit 21, Canal Trading Estate",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 2AW"
+    }
+   ]
+  },
+  {
+   "id": "C1037",
+   "company": "Redfern Books & Co",
+   "contact": "Rosa Weller",
+   "city": "York",
+   "email": "accounts@redfernbooksandco.test",
+   "tier": "Gold",
+   "since": "2025-09-01",
+   "account_manager": "E121",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Redfern Books & Co",
+     "line1": "11 Micklegate",
+     "line2": "",
+     "city": "York",
+     "postcode": "YO1 2ZW"
+    }
+   ]
+  },
+  {
+   "id": "C1038",
+   "company": "Saltmarsh Hotel Group",
+   "contact": "Rosa Jansen",
+   "city": "Aberdeen",
+   "email": "accounts@saltmarshhotelgroup.test",
+   "tier": "Bronze",
+   "since": "2017-05-04",
+   "account_manager": "E103",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Saltmarsh Hotel Group",
+     "line1": "18 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 7SE"
+    }
+   ]
+  },
+  {
+   "id": "C1039",
+   "company": "Thornbury Cafe Ltd",
+   "contact": "Xenia Rahman",
+   "city": "Glasgow",
+   "email": "accounts@thornburycafeltd.test",
+   "tier": "Silver",
+   "since": "2019-10-07",
+   "account_manager": "E122",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Thornbury Cafe Ltd",
+     "line1": "8 Ingram Street",
+     "line2": "",
+     "city": "Glasgow",
+     "postcode": "G1 4LR"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Thornbury Cafe Ltd",
+     "line1": "Unit 24, Riverside Trading Estate",
+     "line2": "",
+     "city": "Glasgow",
+     "postcode": "G1 4JR"
+    }
+   ]
+  },
+  {
+   "id": "C1040",
+   "company": "Ashgrove Bakery & Co",
+   "contact": "Kaito Gallo",
+   "city": "Aberdeen",
+   "email": "accounts@ashgrovebakeryandco.test",
+   "tier": "Gold",
+   "since": "2019-09-16",
+   "account_manager": "E108",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Ashgrove Bakery & Co",
+     "line1": "10 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 8YW"
+    }
+   ]
+  },
+  {
+   "id": "C1041",
+   "company": "Birchfield Florist Group",
+   "contact": "Ben Castillo",
+   "city": "Aberdeen",
+   "email": "accounts@birchfieldfloristgroup.test",
+   "tier": "Silver",
+   "since": "2019-01-01",
+   "account_manager": "E110",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Birchfield Florist Group",
+     "line1": "44 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 7PJ"
+    }
+   ]
+  },
+  {
+   "id": "C1042",
+   "company": "Copperline Garage Ltd",
+   "contact": "Yusuf Eriksen",
+   "city": "Aberdeen",
+   "email": "accounts@copperlinegarageltd.test",
+   "tier": "Silver",
+   "since": "2017-12-15",
+   "account_manager": "E117",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Copperline Garage Ltd",
+     "line1": "64 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 2AL"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Copperline Garage Ltd",
+     "line1": "Unit 22, Riverside Trading Estate",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 4FE"
+    }
+   ]
+  },
+  {
+   "id": "C1043",
+   "company": "Driftwood Builders & Co",
+   "contact": "Wes Novak",
+   "city": "Hull",
+   "email": "accounts@driftwoodbuildersandco.test",
+   "tier": "Bronze",
+   "since": "2016-02-23",
+   "account_manager": "E104",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Driftwood Builders & Co",
+     "line1": "120 Humber Street",
+     "line2": "",
+     "city": "Hull",
+     "postcode": "HU1 1NF"
+    }
+   ]
+  },
+  {
+   "id": "C1044",
+   "company": "Elmstead Gym Group",
+   "contact": "Rosa Brennan",
+   "city": "Bath",
+   "email": "accounts@elmsteadgymgroup.test",
+   "tier": "Gold",
+   "since": "2023-03-14",
+   "account_manager": "E104",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Elmstead Gym Group",
+     "line1": "31 Walcot Street",
+     "line2": "",
+     "city": "Bath",
+     "postcode": "BA1 7WX"
+    }
+   ]
+  },
+  {
+   "id": "C1045",
+   "company": "Foxhollow Studio Ltd",
+   "contact": "Ben Jansen",
+   "city": "Bath",
+   "email": "accounts@foxhollowstudioltd.test",
+   "tier": "Bronze",
+   "since": "2020-04-22",
+   "account_manager": "E107",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Foxhollow Studio Ltd",
+     "line1": "67 Walcot Street",
+     "line2": "",
+     "city": "Bath",
+     "postcode": "BA1 5SU"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Foxhollow Studio Ltd",
+     "line1": "Unit 1, Riverside Trading Estate",
+     "line2": "",
+     "city": "Bath",
+     "postcode": "BA1 2NP"
+    }
+   ]
+  },
+  {
+   "id": "C1046",
+   "company": "Greystone Clinic & Co",
+   "contact": "Vera Dahl",
+   "city": "Bath",
+   "email": "accounts@greystoneclinicandco.test",
+   "tier": "Gold",
+   "since": "2021-10-24",
+   "account_manager": "E104",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Greystone Clinic & Co",
+     "line1": "152 Walcot Street",
+     "line2": "",
+     "city": "Bath",
+     "postcode": "BA1 2RB"
+    }
+   ]
+  },
+  {
+   "id": "C1047",
+   "company": "Harrowgate Books Group",
+   "contact": "Hugo Fontaine",
+   "city": "Glasgow",
+   "email": "accounts@harrowgatebooksgroup.test",
+   "tier": "Silver",
+   "since": "2015-03-24",
+   "account_manager": "E110",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Harrowgate Books Group",
+     "line1": "143 Ingram Street",
+     "line2": "",
+     "city": "Glasgow",
+     "postcode": "G1 6DS"
+    }
+   ]
+  },
+  {
+   "id": "C1048",
+   "company": "Ironbridge Hotel Ltd",
+   "contact": "Zoe Novak",
+   "city": "Aberdeen",
+   "email": "accounts@ironbridgehotelltd.test",
+   "tier": "Gold",
+   "since": "2018-05-06",
+   "account_manager": "E122",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Ironbridge Hotel Ltd",
+     "line1": "144 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 9PF"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Ironbridge Hotel Ltd",
+     "line1": "Unit 7, Mill Trading Estate",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 9NW"
+    }
+   ]
+  },
+  {
+   "id": "C1049",
+   "company": "Juniper Cafe & Co",
+   "contact": "Dmitri Moreau",
+   "city": "Leeds",
+   "email": "accounts@junipercafeandco.test",
+   "tier": "Silver",
+   "since": "2018-04-27",
+   "account_manager": "E114",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Juniper Cafe & Co",
+     "line1": "30 Park Row",
+     "line2": "",
+     "city": "Leeds",
+     "postcode": "LS1 2QS"
+    }
+   ]
+  },
+  {
+   "id": "C1050",
+   "company": "Kestrel Bakery Group",
+   "contact": "Lena Jansen",
+   "city": "Cardiff",
+   "email": "accounts@kestrelbakerygroup.test",
+   "tier": "Bronze",
+   "since": "2015-11-07",
+   "account_manager": "E112",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Kestrel Bakery Group",
+     "line1": "165 Westgate Street",
+     "line2": "",
+     "city": "Cardiff",
+     "postcode": "CF10 8LQ"
+    }
+   ]
+  },
+  {
+   "id": "C1051",
+   "company": "Larkspur Florist Ltd",
+   "contact": "Kaito Ivers",
+   "city": "Bristol",
+   "email": "accounts@larkspurfloristltd.test",
+   "tier": "Silver",
+   "since": "2020-11-17",
+   "account_manager": "E112",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Larkspur Florist Ltd",
+     "line1": "43 Queen Square",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 4WX"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Larkspur Florist Ltd",
+     "line1": "Unit 9, Mill Trading Estate",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 4JX"
+    }
+   ]
+  },
+  {
+   "id": "C1052",
+   "company": "Millbrook Garage & Co",
+   "contact": "Vera Rahman",
+   "city": "Bath",
+   "email": "accounts@millbrookgarageandco.test",
+   "tier": "Bronze",
+   "since": "2016-05-06",
+   "account_manager": "E118",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Millbrook Garage & Co",
+     "line1": "125 Walcot Street",
+     "line2": "",
+     "city": "Bath",
+     "postcode": "BA1 5BW"
+    }
+   ]
+  },
+  {
+   "id": "C1053",
+   "company": "Northgate Builders Group",
+   "contact": "Ines Brennan",
+   "city": "Bristol",
+   "email": "accounts@northgatebuildersgroup.test",
+   "tier": "Gold",
+   "since": "2021-06-24",
+   "account_manager": "E110",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Northgate Builders Group",
+     "line1": "125 Queen Square",
+     "line2": "",
+     "city": "Bristol",
+     "postcode": "BS1 4TW"
+    }
+   ]
+  },
+  {
+   "id": "C1054",
+   "company": "Oakhaven Gym Ltd",
+   "contact": "Nadia Tanaka",
+   "city": "Hull",
+   "email": "accounts@oakhavengymltd.test",
+   "tier": "Bronze",
+   "since": "2021-10-07",
+   "account_manager": "E108",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Oakhaven Gym Ltd",
+     "line1": "78 Humber Street",
+     "line2": "",
+     "city": "Hull",
+     "postcode": "HU1 3TX"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Oakhaven Gym Ltd",
+     "line1": "Unit 8, Mill Trading Estate",
+     "line2": "",
+     "city": "Hull",
+     "postcode": "HU1 8UR"
+    }
+   ]
+  },
+  {
+   "id": "C1055",
+   "company": "Pinecrest Studio & Co",
+   "contact": "Ben Weller",
+   "city": "Derry",
+   "email": "accounts@pinecreststudioandco.test",
+   "tier": "Bronze",
+   "since": "2023-09-22",
+   "account_manager": "E123",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Pinecrest Studio & Co",
+     "line1": "79 Strand Road",
+     "line2": "",
+     "city": "Derry",
+     "postcode": "BT48 2HF"
+    }
+   ]
+  },
+  {
+   "id": "C1056",
+   "company": "Quarrystone Clinic Group",
+   "contact": "Xenia Yilmaz",
+   "city": "Aberdeen",
+   "email": "accounts@quarrystoneclinicgroup.test",
+   "tier": "Bronze",
+   "since": "2020-07-03",
+   "account_manager": "E121",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Quarrystone Clinic Group",
+     "line1": "169 Union Street",
+     "line2": "",
+     "city": "Aberdeen",
+     "postcode": "AB10 9AU"
+    }
+   ]
+  },
+  {
+   "id": "C1057",
+   "company": "Redfern Books Ltd",
+   "contact": "Kaito Tanaka",
+   "city": "Bath",
+   "email": "accounts@redfernbooksltd.test",
+   "tier": "Gold",
+   "since": "2016-12-10",
+   "account_manager": "E116",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Redfern Books Ltd",
+     "line1": "156 Walcot Street",
+     "line2": "",
+     "city": "Bath",
+     "postcode": "BA1 1QY"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Redfern Books Ltd",
+     "line1": "Unit 11, Mill Trading Estate",
+     "line2": "",
+     "city": "Bath",
+     "postcode": "BA1 1JW"
+    }
+   ]
+  },
+  {
+   "id": "C1058",
+   "company": "Saltmarsh Hotel & Co",
+   "contact": "Jonas Varga",
+   "city": "Derry",
+   "email": "accounts@saltmarshhotelandco.test",
+   "tier": "Silver",
+   "since": "2021-12-10",
+   "account_manager": "E117",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Saltmarsh Hotel & Co",
+     "line1": "12 Strand Road",
+     "line2": "",
+     "city": "Derry",
+     "postcode": "BT48 4HH"
+    }
+   ]
+  },
+  {
+   "id": "C1059",
+   "company": "Thornbury Cafe Group",
+   "contact": "Elena Gallo",
+   "city": "Derry",
+   "email": "accounts@thornburycafegroup.test",
+   "tier": "Gold",
+   "since": "2021-11-24",
+   "account_manager": "E105",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Thornbury Cafe Group",
+     "line1": "7 Strand Road",
+     "line2": "",
+     "city": "Derry",
+     "postcode": "BT48 4DT"
+    }
+   ]
+  },
+  {
+   "id": "C1060",
+   "company": "Driftwood Builders (Old account)",
+   "contact": "Yusuf Brennan",
+   "city": "Hull",
+   "email": "accounts@driftwoodbuilders.test",
+   "tier": "Bronze",
+   "since": "2025-03-26",
+   "account_manager": "E121",
+   "addresses": [
+    {
+     "label": "Head office",
+     "name": "Driftwood Builders (Old account)",
+     "line1": "41 Humber Street",
+     "line2": "",
+     "city": "Hull",
+     "postcode": "HU1 5NY"
+    },
+    {
+     "label": "Goods in (rear)",
+     "name": "Driftwood Builders (Old account)",
+     "line1": "Unit 15, Station Trading Estate",
+     "line2": "",
+     "city": "Hull",
+     "postcode": "HU1 5JU"
+    }
+   ]
+  }
+ ],
+ "coupons": [
+  {
+   "code": "WINTER10",
+   "kind": "pct",
+   "value": 10,
+   "expires": "2027-01-31",
+   "min": 0,
+   "desc": "10% off winter range"
+  },
+  {
+   "code": "AUTUMN15",
+   "kind": "pct",
+   "value": 15,
+   "expires": "2026-11-30",
+   "min": 0,
+   "desc": "15% off (autumn)"
+  },
+  {
+   "code": "TRADE50",
+   "kind": "amount",
+   "value": 50,
+   "expires": "2027-03-31",
+   "min": 500,
+   "desc": "£50 off goods over £500"
+  }
+ ],
+ "holidays": [
+  "2026-12-25",
+  "2026-12-28",
+  "2027-01-01"
+ ],
+ "cart": {
+  "lines": [],
+  "saved": [],
+  "coupon": null
+ },
+ "compare": [],
+ "notify": [],
+ "orders": [
+  {
+   "no": "WS-50201",
+   "placed_at": "2026-10-06T10:01:00",
+   "customer_id": "C1010",
+   "customer": "Kestrel Bakery",
+   "lines": [
+    {
+     "sku": "HM-GAR-129",
+     "name": "Planter large",
+     "variant": {
+      "colour": "Terracotta"
+     },
+     "qty": 6,
+     "unit_price": 12.23,
+     "bulk_pct": 0,
+     "line_total": 73.38
+    },
+    {
+     "sku": "HM-GAR-127",
+     "name": "Compost 50L",
+     "variant": {},
+     "qty": 10,
+     "unit_price": 37.91,
+     "bulk_pct": 5,
+     "line_total": 379.1
+    }
+   ],
+   "subtotal": 452.48,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 90.5,
+   "total": 542.98,
+   "address": {
+    "label": "Head office",
+    "name": "Kestrel Bakery",
+    "line1": "149 Queen Square",
+    "line2": "",
+    "city": "Bristol",
+    "postcode": "BS1 1SU"
+   },
+   "delivery_date": "2026-10-09",
+   "payment": "account",
+   "po_number": "",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50202",
+   "placed_at": "2026-10-14T10:02:00",
+   "customer_id": "C1000",
+   "customer": "Ashgrove Bakery",
+   "lines": [
+    {
+     "sku": "HM-PAI-113",
+     "name": "Roller set",
+     "variant": {},
+     "qty": 4,
+     "unit_price": 28.43,
+     "bulk_pct": 0,
+     "line_total": 113.72
+    },
+    {
+     "sku": "HM-PAI-114",
+     "name": "Brush pack",
+     "variant": {},
+     "qty": 2,
+     "unit_price": 69.97,
+     "bulk_pct": 0,
+     "line_total": 139.94
+    },
+    {
+     "sku": "HM-PAI-141",
+     "name": "Primer white 1L",
+     "variant": {},
+     "qty": 6,
+     "unit_price": 11.2,
+     "bulk_pct": 0,
+     "line_total": 67.2
+    }
+   ],
+   "subtotal": 320.86,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 64.17,
+   "total": 385.03,
+   "address": {
+    "label": "Head office",
+    "name": "Ashgrove Bakery",
+    "line1": "68 Strand Road",
+    "line2": "",
+    "city": "Derry",
+    "postcode": "BT48 7SB"
+   },
+   "delivery_date": "2026-10-19",
+   "payment": "po",
+   "po_number": "AB-2210",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50203",
+   "placed_at": "2026-10-22T10:03:00",
+   "customer_id": "C1009",
+   "customer": "Juniper Cafe",
+   "lines": [
+    {
+     "sku": "HM-ELE-146",
+     "name": "LED bulb GU10",
+     "variant": {},
+     "qty": 40,
+     "unit_price": 5.67,
+     "bulk_pct": 10,
+     "line_total": 226.8
+    },
+    {
+     "sku": "HM-ELE-116",
+     "name": "Socket double",
+     "variant": {},
+     "qty": 2,
+     "unit_price": 109.31,
+     "bulk_pct": 0,
+     "line_total": 218.62
+    }
+   ],
+   "subtotal": 445.42,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 89.08,
+   "total": 534.5,
+   "address": {
+    "label": "Head office",
+    "name": "Juniper Cafe",
+    "line1": "70 Ingram Street",
+    "line2": "",
+    "city": "Glasgow",
+    "postcode": "G1 8ZQ"
+   },
+   "delivery_date": "2026-10-26",
+   "payment": "account",
+   "po_number": "",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50204",
+   "placed_at": "2026-11-03T10:04:00",
+   "customer_id": "C1020",
+   "customer": "Ashgrove Bakery Group",
+   "lines": [
+    {
+     "sku": "HM-SAF-120",
+     "name": "Hard hat",
+     "variant": {
+      "colour": "Yellow"
+     },
+     "qty": 10,
+     "unit_price": 18.97,
+     "bulk_pct": 5,
+     "line_total": 189.7
+    },
+    {
+     "sku": "HM-SAF-122",
+     "name": "Hi-vis vest",
+     "variant": {
+      "size": "L",
+      "colour": "Yellow"
+     },
+     "qty": 10,
+     "unit_price": 43.18,
+     "bulk_pct": 5,
+     "line_total": 431.8
+    }
+   ],
+   "subtotal": 621.5,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 124.3,
+   "total": 745.8,
+   "address": {
+    "label": "Head office",
+    "name": "Ashgrove Bakery Group",
+    "line1": "85 Walcot Street",
+    "line2": "",
+    "city": "Bath",
+    "postcode": "BA1 3LE"
+   },
+   "delivery_date": "2026-11-06",
+   "payment": "po",
+   "po_number": "ABG-5531",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50205",
+   "placed_at": "2026-11-10T10:05:00",
+   "customer_id": "C1003",
+   "customer": "Driftwood Builders",
+   "lines": [
+    {
+     "sku": "HM-FAS-100",
+     "name": "Hex bolt M8",
+     "variant": {},
+     "qty": 20,
+     "unit_price": 79.81,
+     "bulk_pct": 8,
+     "line_total": 1596.2
+    },
+    {
+     "sku": "HM-FAS-102",
+     "name": "Wall plug 6mm",
+     "variant": {},
+     "qty": 30,
+     "unit_price": 37.94,
+     "bulk_pct": 8,
+     "line_total": 1138.2
+    }
+   ],
+   "subtotal": 2734.4,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 546.88,
+   "total": 3281.28,
+   "address": {
+    "label": "Head office",
+    "name": "Driftwood Builders",
+    "line1": "35 Queen Square",
+    "line2": "",
+    "city": "Bristol",
+    "postcode": "BS1 4YX"
+   },
+   "delivery_date": "2026-11-13",
+   "payment": "po",
+   "po_number": "DB-7702",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50206",
+   "placed_at": "2026-11-17T10:06:00",
+   "customer_id": "C1011",
+   "customer": "Larkspur Florist",
+   "lines": [
+    {
+     "sku": "HM-GAR-126",
+     "name": "Secateurs",
+     "variant": {},
+     "qty": 3,
+     "unit_price": 63.83,
+     "bulk_pct": 0,
+     "line_total": 191.49
+    },
+    {
+     "sku": "HM-GAR-125",
+     "name": "Hose 30m",
+     "variant": {},
+     "qty": 2,
+     "unit_price": 125.76,
+     "bulk_pct": 0,
+     "line_total": 251.52
+    }
+   ],
+   "subtotal": 443.01,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 88.6,
+   "total": 531.61,
+   "address": {
+    "label": "Head office",
+    "name": "Larkspur Florist",
+    "line1": "117 Queen Square",
+    "line2": "",
+    "city": "Bristol",
+    "postcode": "BS1 8XT"
+   },
+   "delivery_date": "2026-11-20",
+   "payment": "account",
+   "po_number": "",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50207",
+   "placed_at": "2026-11-24T10:07:00",
+   "customer_id": "C1010",
+   "customer": "Kestrel Bakery",
+   "lines": [
+    {
+     "sku": "HM-GAR-126",
+     "name": "Secateurs",
+     "variant": {},
+     "qty": 2,
+     "unit_price": 63.83,
+     "bulk_pct": 0,
+     "line_total": 127.66
+    },
+    {
+     "sku": "HM-GAR-127",
+     "name": "Compost 50L",
+     "variant": {},
+     "qty": 12,
+     "unit_price": 37.91,
+     "bulk_pct": 5,
+     "line_total": 454.92
+    },
+    {
+     "sku": "HM-GAR-159",
+     "name": "Planter small",
+     "variant": {},
+     "qty": 20,
+     "unit_price": 6.41,
+     "bulk_pct": 5,
+     "line_total": 128.2
+    }
+   ],
+   "subtotal": 710.78,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 142.16,
+   "total": 852.94,
+   "address": {
+    "label": "Head office",
+    "name": "Kestrel Bakery",
+    "line1": "149 Queen Square",
+    "line2": "",
+    "city": "Bristol",
+    "postcode": "BS1 1SU"
+   },
+   "delivery_date": "2026-11-27",
+   "payment": "account",
+   "po_number": "",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50208",
+   "placed_at": "2026-11-26T10:08:00",
+   "customer_id": "C1000",
+   "customer": "Ashgrove Bakery",
+   "lines": [
+    {
+     "sku": "HM-FAS-102",
+     "name": "Wall plug 6mm",
+     "variant": {},
+     "qty": 10,
+     "unit_price": 39.59,
+     "bulk_pct": 4,
+     "line_total": 395.9
+    },
+    {
+     "sku": "HM-TOO-105",
+     "name": "Claw hammer",
+     "variant": {},
+     "qty": 1,
+     "unit_price": 72.3,
+     "bulk_pct": 0,
+     "line_total": 72.3
+    }
+   ],
+   "subtotal": 468.2,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 93.64,
+   "total": 561.84,
+   "address": {
+    "label": "Head office",
+    "name": "Ashgrove Bakery",
+    "line1": "68 Strand Road",
+    "line2": "",
+    "city": "Derry",
+    "postcode": "BT48 7SB"
+   },
+   "delivery_date": "2026-11-30",
+   "payment": "account",
+   "po_number": "",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50209",
+   "placed_at": "2026-12-02T10:09:00",
+   "customer_id": "C1020",
+   "customer": "Ashgrove Bakery Group",
+   "lines": [
+    {
+     "sku": "HM-PAI-145",
+     "name": "Dust sheet 4x5m",
+     "variant": {},
+     "qty": 15,
+     "unit_price": 7.08,
+     "bulk_pct": 5,
+     "line_total": 106.2
+    },
+    {
+     "sku": "HM-PAI-112",
+     "name": "Masonry paint 10L",
+     "variant": {
+      "colour": "Magnolia"
+     },
+     "qty": 3,
+     "unit_price": 58.9,
+     "bulk_pct": 0,
+     "line_total": 176.7
+    }
+   ],
+   "subtotal": 282.9,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 56.58,
+   "total": 339.48,
+   "address": {
+    "label": "Head office",
+    "name": "Ashgrove Bakery Group",
+    "line1": "85 Walcot Street",
+    "line2": "",
+    "city": "Bath",
+    "postcode": "BA1 3LE"
+   },
+   "delivery_date": "2026-12-07",
+   "payment": "po",
+   "po_number": "ABG-5604",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50210",
+   "placed_at": "2026-12-07T10:10:00",
+   "customer_id": "C1014",
+   "customer": "Oakhaven Gym",
+   "lines": [
+    {
+     "sku": "HM-SAF-124",
+     "name": "Ear defenders",
+     "variant": {},
+     "qty": 6,
+     "unit_price": 116.53,
+     "bulk_pct": 0,
+     "line_total": 699.18
+    }
+   ],
+   "subtotal": 699.18,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 139.84,
+   "total": 839.02,
+   "address": {
+    "label": "Head office",
+    "name": "Oakhaven Gym",
+    "line1": "65 Strand Road",
+    "line2": "",
+    "city": "Derry",
+    "postcode": "BT48 2ZW"
+   },
+   "delivery_date": "2026-12-10",
+   "payment": "account",
+   "po_number": "",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50211",
+   "placed_at": "2026-12-10T10:11:00",
+   "customer_id": "C1005",
+   "customer": "Foxhollow Studio",
+   "lines": [
+    {
+     "sku": "HM-ELE-117",
+     "name": "LED bulb E27",
+     "variant": {},
+     "qty": 4,
+     "unit_price": 112.87,
+     "bulk_pct": 0,
+     "line_total": 451.48
+    }
+   ],
+   "subtotal": 451.48,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 0.0,
+   "vat": 90.3,
+   "total": 541.78,
+   "address": {
+    "label": "Head office",
+    "name": "Foxhollow Studio",
+    "line1": "9 Park Row",
+    "line2": "",
+    "city": "Leeds",
+    "postcode": "LS1 5QW"
+   },
+   "delivery_date": "2026-12-14",
+   "payment": "account",
+   "po_number": "",
+   "notes": "",
+   "placed_by": "E199"
+  },
+  {
+   "no": "WS-50212",
+   "placed_at": "2026-12-11T10:12:00",
+   "customer_id": "C1060",
+   "customer": "Driftwood Builders (Old account)",
+   "lines": [
+    {
+     "sku": "HM-TOO-106",
+     "name": "Spirit level 60cm",
+     "variant": {},
+     "qty": 1,
+     "unit_price": 92.75,
+     "bulk_pct": 0,
+     "line_total": 92.75
+    }
+   ],
+   "subtotal": 92.75,
+   "coupon": null,
+   "discount": 0.0,
+   "delivery_fee": 9.95,
+   "vat": 20.54,
+   "total": 123.24,
+   "address": {
+    "label": "Head office",
+    "name": "Driftwood Builders (Old account)",
+    "line1": "41 Humber Street",
+    "line2": "",
+    "city": "Hull",
+    "postcode": "HU1 5NY"
+   },
+   "delivery_date": "2026-12-14",
+   "payment": "account",
+   "po_number": "",
+   "notes": "",
+   "placed_by": "E199"
+  }
+ ],
+ "next_order": 50213,
+ "checkout": {
+  "step": 1,
+  "customer_id": null,
+  "address_mode": "saved",
+  "address_index": 0,
+  "address": {
+   "name": "",
+   "line1": "",
+   "line2": "",
+   "city": "",
+   "postcode": ""
+  },
+  "delivery_date": null,
+  "payment": "account",
+  "po_number": "",
+  "notes": "",
+  "confirm": false
+ },
+ "ui": {
+  "category": "All",
+  "sort": "relevance",
+  "view": "grid",
+  "min_price": 0,
+  "max_price": 150,
+  "in_stock": false,
+  "suppliers": [],
+  "query": ""
+ }
+}

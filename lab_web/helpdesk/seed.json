@@ -1,0 +1,6182 @@
+{
+ "app": "helpdesk",
+ "today": "2026-12-14",
+ "me": "E199",
+ "agents": [
+  {
+   "id": "E101",
+   "name": "Hugo Haddad",
+   "title": "Specialist"
+  },
+  {
+   "id": "E107",
+   "name": "Yusuf Fontaine",
+   "title": "Manager"
+  },
+  {
+   "id": "E113",
+   "name": "Sami Gallo",
+   "title": "Associate"
+  },
+  {
+   "id": "E119",
+   "name": "Xenia Haddad",
+   "title": "Specialist"
+  },
+  {
+   "id": "E199",
+   "name": "Sam Rivera",
+   "title": "Operations Manager"
+  }
+ ],
+ "customers": [
+  {
+   "id": "C1000",
+   "company": "Ashgrove Bakery",
+   "contact": "Umar Petrov",
+   "email": "accounts@ashgrovebakery.test",
+   "tier": "Gold",
+   "city": "Derry"
+  },
+  {
+   "id": "C1001",
+   "company": "Birchfield Florist",
+   "contact": "Hugo Yilmaz",
+   "email": "accounts@birchfieldflorist.test",
+   "tier": "Gold",
+   "city": "Hull"
+  },
+  {
+   "id": "C1002",
+   "company": "Copperline Garage",
+   "contact": "Sami Moreau",
+   "email": "accounts@copperlinegarage.test",
+   "tier": "Bronze",
+   "city": "Bath"
+  },
+  {
+   "id": "C1003",
+   "company": "Driftwood Builders",
+   "contact": "Yusuf Brennan",
+   "email": "accounts@driftwoodbuilders.test",
+   "tier": "Bronze",
+   "city": "Bristol"
+  },
+  {
+   "id": "C1004",
+   "company": "Elmstead Gym",
+   "contact": "Nadia Tanaka",
+   "email": "accounts@elmsteadgym.test",
+   "tier": "Silver",
+   "city": "Bristol"
+  },
+  {
+   "id": "C1005",
+   "company": "Foxhollow Studio",
+   "contact": "Ines Rahman",
+   "email": "accounts@foxhollowstudio.test",
+   "tier": "Gold",
+   "city": "Leeds"
+  },
+  {
+   "id": "C1006",
+   "company": "Greystone Clinic",
+   "contact": "Yusuf Ivers",
+   "email": "accounts@greystoneclinic.test",
+   "tier": "Silver",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1007",
+   "company": "Harrowgate Books",
+   "contact": "Oskar Abbott",
+   "email": "accounts@harrowgatebooks.test",
+   "tier": "Gold",
+   "city": "Norwich"
+  },
+  {
+   "id": "C1008",
+   "company": "Ironbridge Hotel",
+   "contact": "Quinn Dahl",
+   "email": "accounts@ironbridgehotel.test",
+   "tier": "Silver",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1009",
+   "company": "Juniper Cafe",
+   "contact": "Elena Lindqvist",
+   "email": "accounts@junipercafe.test",
+   "tier": "Gold",
+   "city": "Glasgow"
+  },
+  {
+   "id": "C1010",
+   "company": "Kestrel Bakery",
+   "contact": "Priya Abbott",
+   "email": "accounts@kestrelbakery.test",
+   "tier": "Silver",
+   "city": "Bristol"
+  },
+  {
+   "id": "C1011",
+   "company": "Larkspur Florist",
+   "contact": "Sami Castillo",
+   "email": "accounts@larkspurflorist.test",
+   "tier": "Gold",
+   "city": "Bristol"
+  },
+  {
+   "id": "C1012",
+   "company": "Millbrook Garage",
+   "contact": "Yusuf Eriksen",
+   "email": "accounts@millbrookgarage.test",
+   "tier": "Gold",
+   "city": "Glasgow"
+  },
+  {
+   "id": "C1013",
+   "company": "Northgate Builders",
+   "contact": "Quinn Tanaka",
+   "email": "accounts@northgatebuilders.test",
+   "tier": "Bronze",
+   "city": "Derry"
+  },
+  {
+   "id": "C1014",
+   "company": "Oakhaven Gym",
+   "contact": "Wes Jansen",
+   "email": "accounts@oakhavengym.test",
+   "tier": "Gold",
+   "city": "Derry"
+  },
+  {
+   "id": "C1015",
+   "company": "Pinecrest Studio",
+   "contact": "Oskar Dahl",
+   "email": "accounts@pinecreststudio.test",
+   "tier": "Bronze",
+   "city": "Cardiff"
+  },
+  {
+   "id": "C1016",
+   "company": "Quarrystone Clinic",
+   "contact": "Rosa Haddad",
+   "email": "accounts@quarrystoneclinic.test",
+   "tier": "Bronze",
+   "city": "Oxford"
+  },
+  {
+   "id": "C1017",
+   "company": "Redfern Books",
+   "contact": "Ben Haddad",
+   "email": "accounts@redfernbooks.test",
+   "tier": "Bronze",
+   "city": "Bristol"
+  },
+  {
+   "id": "C1018",
+   "company": "Saltmarsh Hotel",
+   "contact": "Ines Varga",
+   "email": "accounts@saltmarshhotel.test",
+   "tier": "Bronze",
+   "city": "Exeter"
+  },
+  {
+   "id": "C1019",
+   "company": "Thornbury Cafe",
+   "contact": "Sami Petrov",
+   "email": "accounts@thornburycafe.test",
+   "tier": "Silver",
+   "city": "Cardiff"
+  },
+  {
+   "id": "C1020",
+   "company": "Ashgrove Bakery Group",
+   "contact": "Vera Novak",
+   "email": "accounts@ashgrovebakerygroup.test",
+   "tier": "Silver",
+   "city": "Bath"
+  },
+  {
+   "id": "C1021",
+   "company": "Birchfield Florist Ltd",
+   "contact": "Ben Varga",
+   "email": "accounts@birchfieldfloristltd.test",
+   "tier": "Gold",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1022",
+   "company": "Copperline Garage & Co",
+   "contact": "Kaito Dahl",
+   "email": "accounts@copperlinegarageandco.test",
+   "tier": "Bronze",
+   "city": "Cardiff"
+  },
+  {
+   "id": "C1023",
+   "company": "Driftwood Builders Group",
+   "contact": "Nadia Fontaine",
+   "email": "accounts@driftwoodbuildersgroup.test",
+   "tier": "Silver",
+   "city": "York"
+  },
+  {
+   "id": "C1024",
+   "company": "Elmstead Gym Ltd",
+   "contact": "Dmitri Brennan",
+   "email": "accounts@elmsteadgymltd.test",
+   "tier": "Gold",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1025",
+   "company": "Foxhollow Studio & Co",
+   "contact": "Farid Novak",
+   "email": "accounts@foxhollowstudioandco.test",
+   "tier": "Silver",
+   "city": "Exeter"
+  },
+  {
+   "id": "C1026",
+   "company": "Greystone Clinic Group",
+   "contact": "Milo Abbott",
+   "email": "accounts@greystoneclinicgroup.test",
+   "tier": "Silver",
+   "city": "Derry"
+  },
+  {
+   "id": "C1027",
+   "company": "Harrowgate Books Ltd",
+   "contact": "Xenia Rahman",
+   "email": "accounts@harrowgatebooksltd.test",
+   "tier": "Gold",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1028",
+   "company": "Ironbridge Hotel & Co",
+   "contact": "Greta Brennan",
+   "email": "accounts@ironbridgehotelandco.test",
+   "tier": "Gold",
+   "city": "Oxford"
+  },
+  {
+   "id": "C1029",
+   "company": "Juniper Cafe Group",
+   "contact": "Ben Brennan",
+   "email": "accounts@junipercafegroup.test",
+   "tier": "Silver",
+   "city": "Oxford"
+  },
+  {
+   "id": "C1030",
+   "company": "Kestrel Bakery Ltd",
+   "contact": "Quinn Castillo",
+   "email": "accounts@kestrelbakeryltd.test",
+   "tier": "Bronze",
+   "city": "Glasgow"
+  },
+  {
+   "id": "C1031",
+   "company": "Larkspur Florist & Co",
+   "contact": "Milo Dahl",
+   "email": "accounts@larkspurfloristandco.test",
+   "tier": "Bronze",
+   "city": "Oxford"
+  },
+  {
+   "id": "C1032",
+   "company": "Millbrook Garage Group",
+   "contact": "Cora Novak",
+   "email": "accounts@millbrookgaragegroup.test",
+   "tier": "Gold",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1033",
+   "company": "Northgate Builders Ltd",
+   "contact": "Greta Varga",
+   "email": "accounts@northgatebuildersltd.test",
+   "tier": "Silver",
+   "city": "Norwich"
+  },
+  {
+   "id": "C1034",
+   "company": "Oakhaven Gym & Co",
+   "contact": "Vera Ueda",
+   "email": "accounts@oakhavengymandco.test",
+   "tier": "Silver",
+   "city": "York"
+  },
+  {
+   "id": "C1035",
+   "company": "Pinecrest Studio Group",
+   "contact": "Tara Silva",
+   "email": "accounts@pinecreststudiogroup.test",
+   "tier": "Bronze",
+   "city": "Bristol"
+  },
+  {
+   "id": "C1036",
+   "company": "Quarrystone Clinic Ltd",
+   "contact": "Elena Lindqvist",
+   "email": "accounts@quarrystoneclinicltd.test",
+   "tier": "Bronze",
+   "city": "Bristol"
+  },
+  {
+   "id": "C1037",
+   "company": "Redfern Books & Co",
+   "contact": "Rosa Weller",
+   "email": "accounts@redfernbooksandco.test",
+   "tier": "Gold",
+   "city": "York"
+  },
+  {
+   "id": "C1038",
+   "company": "Saltmarsh Hotel Group",
+   "contact": "Rosa Jansen",
+   "email": "accounts@saltmarshhotelgroup.test",
+   "tier": "Bronze",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1039",
+   "company": "Thornbury Cafe Ltd",
+   "contact": "Xenia Rahman",
+   "email": "accounts@thornburycafeltd.test",
+   "tier": "Silver",
+   "city": "Glasgow"
+  },
+  {
+   "id": "C1040",
+   "company": "Ashgrove Bakery & Co",
+   "contact": "Kaito Gallo",
+   "email": "accounts@ashgrovebakeryandco.test",
+   "tier": "Gold",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1041",
+   "company": "Birchfield Florist Group",
+   "contact": "Ben Castillo",
+   "email": "accounts@birchfieldfloristgroup.test",
+   "tier": "Silver",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1042",
+   "company": "Copperline Garage Ltd",
+   "contact": "Yusuf Eriksen",
+   "email": "accounts@copperlinegarageltd.test",
+   "tier": "Silver",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1043",
+   "company": "Driftwood Builders & Co",
+   "contact": "Wes Novak",
+   "email": "accounts@driftwoodbuildersandco.test",
+   "tier": "Bronze",
+   "city": "Hull"
+  },
+  {
+   "id": "C1044",
+   "company": "Elmstead Gym Group",
+   "contact": "Rosa Brennan",
+   "email": "accounts@elmsteadgymgroup.test",
+   "tier": "Gold",
+   "city": "Bath"
+  },
+  {
+   "id": "C1045",
+   "company": "Foxhollow Studio Ltd",
+   "contact": "Ben Jansen",
+   "email": "accounts@foxhollowstudioltd.test",
+   "tier": "Bronze",
+   "city": "Bath"
+  },
+  {
+   "id": "C1046",
+   "company": "Greystone Clinic & Co",
+   "contact": "Vera Dahl",
+   "email": "accounts@greystoneclinicandco.test",
+   "tier": "Gold",
+   "city": "Bath"
+  },
+  {
+   "id": "C1047",
+   "company": "Harrowgate Books Group",
+   "contact": "Hugo Fontaine",
+   "email": "accounts@harrowgatebooksgroup.test",
+   "tier": "Silver",
+   "city": "Glasgow"
+  },
+  {
+   "id": "C1048",
+   "company": "Ironbridge Hotel Ltd",
+   "contact": "Zoe Novak",
+   "email": "accounts@ironbridgehotelltd.test",
+   "tier": "Gold",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1049",
+   "company": "Juniper Cafe & Co",
+   "contact": "Dmitri Moreau",
+   "email": "accounts@junipercafeandco.test",
+   "tier": "Silver",
+   "city": "Leeds"
+  },
+  {
+   "id": "C1050",
+   "company": "Kestrel Bakery Group",
+   "contact": "Lena Jansen",
+   "email": "accounts@kestrelbakerygroup.test",
+   "tier": "Bronze",
+   "city": "Cardiff"
+  },
+  {
+   "id": "C1051",
+   "company": "Larkspur Florist Ltd",
+   "contact": "Kaito Ivers",
+   "email": "accounts@larkspurfloristltd.test",
+   "tier": "Silver",
+   "city": "Bristol"
+  },
+  {
+   "id": "C1052",
+   "company": "Millbrook Garage & Co",
+   "contact": "Vera Rahman",
+   "email": "accounts@millbrookgarageandco.test",
+   "tier": "Bronze",
+   "city": "Bath"
+  },
+  {
+   "id": "C1053",
+   "company": "Northgate Builders Group",
+   "contact": "Ines Brennan",
+   "email": "accounts@northgatebuildersgroup.test",
+   "tier": "Gold",
+   "city": "Bristol"
+  },
+  {
+   "id": "C1054",
+   "company": "Oakhaven Gym Ltd",
+   "contact": "Nadia Tanaka",
+   "email": "accounts@oakhavengymltd.test",
+   "tier": "Bronze",
+   "city": "Hull"
+  },
+  {
+   "id": "C1055",
+   "company": "Pinecrest Studio & Co",
+   "contact": "Ben Weller",
+   "email": "accounts@pinecreststudioandco.test",
+   "tier": "Bronze",
+   "city": "Derry"
+  },
+  {
+   "id": "C1056",
+   "company": "Quarrystone Clinic Group",
+   "contact": "Xenia Yilmaz",
+   "email": "accounts@quarrystoneclinicgroup.test",
+   "tier": "Bronze",
+   "city": "Aberdeen"
+  },
+  {
+   "id": "C1057",
+   "company": "Redfern Books Ltd",
+   "contact": "Kaito Tanaka",
+   "email": "accounts@redfernbooksltd.test",
+   "tier": "Gold",
+   "city": "Bath"
+  },
+  {
+   "id": "C1058",
+   "company": "Saltmarsh Hotel & Co",
+   "contact": "Jonas Varga",
+   "email": "accounts@saltmarshhotelandco.test",
+   "tier": "Silver",
+   "city": "Derry"
+  },
+  {
+   "id": "C1059",
+   "company": "Thornbury Cafe Group",
+   "contact": "Elena Gallo",
+   "email": "accounts@thornburycafegroup.test",
+   "tier": "Gold",
+   "city": "Derry"
+  },
+  {
+   "id": "C1060",
+   "company": "Driftwood Builders (Old account)",
+   "contact": "Yusuf Brennan",
+   "email": "accounts@driftwoodbuilders.test",
+   "tier": "Bronze",
+   "city": "Hull"
+  }
+ ],
+ "tags": [
+  "billing",
+  "refund",
+  "delivery",
+  "damaged-goods",
+  "invoice",
+  "returns",
+  "warranty",
+  "stock",
+  "account",
+  "vip",
+  "complaint",
+  "urgent-callback",
+  "wrong-item",
+  "missing-item",
+  "installation",
+  "quote",
+  "trade-portal",
+  "vat"
+ ],
+ "canned": [
+  {
+   "id": "delay",
+   "title": "Delivery delay apology",
+   "html": "Hi {{first_name}},<br><br>I'm sorry your order is running late. Our warehouse has confirmed it will leave us within two working days, and you will get a tracking link by email as soon as it is on its way.<br><br>Kind regards,<br>{{agent}}<br>Halden &amp; Moss Supply"
+  },
+  {
+   "id": "noreply",
+   "title": "Closing - no response",
+   "html": "Hi {{first_name}},<br><br>We haven't heard back from you, so we're closing this ticket for now. If you still need help, just reply to this email and it will reopen automatically.<br><br>Best wishes,<br>{{agent}}"
+  },
+  {
+   "id": "refund",
+   "title": "Refund approved",
+   "html": "Hi {{first_name}},<br><br>Good news: your refund has been approved. It will reach the original payment method within 5 to 7 working days.<br><br>Kind regards,<br>{{agent}}"
+  },
+  {
+   "id": "ordernum",
+   "title": "Ask for order number",
+   "html": "Hi {{first_name}},<br><br>Could you send us the order number (it starts with HM-) so we can look into this?<br><br>Thanks,<br>{{agent}}"
+  },
+  {
+   "id": "returns",
+   "title": "Return instructions",
+   "html": "Hi {{first_name}},<br><br>To return items, reply with the order number and quantities and we will email a returns label. Items must be unused and in their original packaging.<br><br>Thanks,<br>{{agent}}"
+  },
+  {
+   "id": "stock",
+   "title": "Stock update",
+   "html": "Hi {{first_name}},<br><br>That item is back in stock next week. We have reserved your quantity and will dispatch it as soon as it arrives.<br><br>Best,<br>{{agent}}"
+  },
+  {
+   "id": "escalate",
+   "title": "Escalated to specialist",
+   "html": "Hi {{first_name}},<br><br>I've escalated your ticket to one of our specialists, who will contact you today.<br><br>Kind regards,<br>{{agent}}"
+  }
+ ],
+ "ui": {
+  "composer_mode": "internal",
+  "sla_anchor": null
+ },
+ "tickets": [
+  {
+   "id": "T-4001",
+   "subject": "Quote request: 100 x Rivet 4.8",
+   "customer_id": "C1055",
+   "requester": {
+    "name": "Ben Weller",
+    "email": "ben.weller@pinecreststudioandco.test"
+   },
+   "status": "Open",
+   "priority": "Low",
+   "assignee": "E113",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-11-29T07:35:00",
+   "updated_at": "2026-12-02T10:55:00",
+   "sla_due_min": 1377,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Weller",
+     "at": "2026-11-29T07:35:00",
+     "html": "Hello,<br><br>Could you quote us for 100 x Rivet 4.8, delivered to our usual address?<br><br>Best,<br>Ben Weller",
+     "id": "T-4001-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-30T18:35:00",
+     "html": "Hi Ben,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Sami Gallo",
+     "id": "T-4001-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-01T16:10:00",
+     "html": "Hi Ben,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Sami Gallo",
+     "id": "T-4001-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-02T10:55:00",
+     "html": "Hi Ben,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sami Gallo",
+     "id": "T-4001-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4002",
+   "subject": "Primer white 5L stopped working",
+   "customer_id": "C1003",
+   "requester": {
+    "name": "Yusuf Brennan",
+    "email": "yusuf.brennan@driftwoodbuilders.test"
+   },
+   "status": "Pending",
+   "priority": "High",
+   "assignee": "E107",
+   "type": "Problem",
+   "channel": "Web form",
+   "tags": [
+    "warranty"
+   ],
+   "created_at": "2026-11-25T13:30:00",
+   "updated_at": "2026-11-26T13:45:00",
+   "sla_due_min": 2224,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Brennan",
+     "at": "2026-11-25T13:30:00",
+     "html": "Hello,<br><br>The Primer white 5L we bought in October has stopped working. Is it still under warranty?<br><br>Thanks,<br>Yusuf Brennan",
+     "id": "T-4002-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-26T13:45:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4002-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4003",
+   "subject": "Update billing contact",
+   "customer_id": "C1005",
+   "requester": {
+    "name": "Ines Rahman",
+    "email": "ines.rahman@foxhollowstudio.test"
+   },
+   "status": "Closed",
+   "priority": "Low",
+   "assignee": "E107",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-12-05T14:20:00",
+   "updated_at": "2026-12-08T17:35:00",
+   "sla_due_min": null,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ines Rahman",
+     "at": "2026-12-05T14:20:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Ines Rahman",
+     "id": "T-4003-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-06T14:30:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4003-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-07T15:15:00",
+     "html": "Checked the order history - first time this customer has raised this.",
+     "id": "T-4003-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-07T16:30:00",
+     "html": "Hi Ines,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Yusuf Fontaine",
+     "id": "T-4003-m4"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-08T17:35:00",
+     "html": "Hi Ines,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4003-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4004",
+   "subject": "Refund request for Gloss black 1L",
+   "customer_id": "C1014",
+   "requester": {
+    "name": "Wes Jansen",
+    "email": "wes.jansen@oakhavengym.test"
+   },
+   "status": "New",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Task",
+   "channel": "Phone",
+   "tags": [
+    "refund",
+    "returns"
+   ],
+   "created_at": "2026-12-13T15:15:00",
+   "updated_at": "2026-12-13T15:15:00",
+   "sla_due_min": 516,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Wes Jansen",
+     "at": "2026-12-13T15:15:00",
+     "html": "Hi team,<br><br>We would like a refund for the Gloss black 1L we ordered last week. It is unopened. How do we send it back?<br><br>Wes Jansen",
+     "id": "T-4004-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4005",
+   "subject": "Quote request: 50 x Fuse 13A",
+   "customer_id": "C1035",
+   "requester": {
+    "name": "Tara Silva",
+    "email": "tara.silva@pinecreststudiogroup.test"
+   },
+   "status": "On hold",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-12-08T13:25:00",
+   "updated_at": "2026-12-10T18:05:00",
+   "sla_due_min": 2328,
+   "satisfaction": null,
+   "hold_until": "2026-12-28",
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Tara Silva",
+     "at": "2026-12-08T13:25:00",
+     "html": "Hello,<br><br>Could you quote us for 50 x Fuse 13A, delivered to our usual address?<br><br>Best,<br>Tara Silva",
+     "id": "T-4005-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-09T16:00:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4005-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Tara Silva",
+     "at": "2026-12-10T18:05:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4005-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4006",
+   "subject": "Washer M10 stopped working",
+   "customer_id": "C1042",
+   "requester": {
+    "name": "Yusuf Eriksen",
+    "email": "yusuf.eriksen@copperlinegarageltd.test"
+   },
+   "status": "Solved",
+   "priority": "Low",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "warranty"
+   ],
+   "created_at": "2026-12-09T07:40:00",
+   "updated_at": "2026-12-11T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": 5,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Eriksen",
+     "at": "2026-12-09T07:40:00",
+     "html": "Hello,<br><br>The Washer M10 we bought in October has stopped working. Is it still under warranty?<br><br>Thanks,<br>Yusuf Eriksen",
+     "id": "T-4006-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-10T11:25:00",
+     "html": "Hi Yusuf,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Xenia Haddad",
+     "id": "T-4006-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-11T16:30:00",
+     "html": "Hi Yusuf,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Xenia Haddad",
+     "id": "T-4006-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4007",
+   "subject": "Refund request for Brush pack",
+   "customer_id": "C1006",
+   "requester": {
+    "name": "Yusuf Ivers",
+    "email": "yusuf.ivers@greystoneclinic.test"
+   },
+   "status": "Closed",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Task",
+   "channel": "Chat",
+   "tags": [
+    "refund",
+    "returns"
+   ],
+   "created_at": "2026-12-03T08:50:00",
+   "updated_at": "2026-12-05T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Ivers",
+     "at": "2026-12-03T08:50:00",
+     "html": "Hi team,<br><br>We would like a refund for the Brush pack we ordered last week. It is unopened. How do we send it back?<br><br>Yusuf Ivers",
+     "id": "T-4007-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-04T10:50:00",
+     "html": "Hi Yusuf,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Sami Gallo",
+     "id": "T-4007-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-05T16:30:00",
+     "html": "Hi Yusuf,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Sami Gallo",
+     "id": "T-4007-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4008",
+   "subject": "Delivery delayed - order HM-56831",
+   "customer_id": "C1036",
+   "requester": {
+    "name": "Elena Lindqvist",
+    "email": "elena.lindqvist@quarrystoneclinicltd.test"
+   },
+   "status": "Solved",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Incident",
+   "channel": "Email",
+   "tags": [
+    "delivery"
+   ],
+   "created_at": "2026-12-08T18:40:00",
+   "updated_at": "2026-12-11T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": 5,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Elena Lindqvist",
+     "at": "2026-12-08T18:40:00",
+     "html": "Hi,<br><br>Order HM-56831 was due yesterday and has not arrived. Our site team is waiting for it. When will it come?<br><br>Elena Lindqvist",
+     "id": "T-4008-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-09T17:35:00",
+     "html": "Hi Elena,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Sami Gallo",
+     "id": "T-4008-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Elena Lindqvist",
+     "at": "2026-12-10T09:05:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4008-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-10T16:30:00",
+     "html": "Hi Elena,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Sami Gallo",
+     "id": "T-4008-m4"
+    },
+    {
+     "kind": "customer",
+     "author": "Elena Lindqvist",
+     "at": "2026-12-11T16:30:00",
+     "html": "Any update on this please?",
+     "id": "T-4008-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4009",
+   "subject": "Quote request: 50 x Fuse 13A",
+   "customer_id": "C1057",
+   "requester": {
+    "name": "Kaito Tanaka",
+    "email": "kaito.tanaka@redfernbooksltd.test"
+   },
+   "status": "Solved",
+   "priority": "Low",
+   "assignee": "E107",
+   "type": "Question",
+   "channel": "Phone",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-11-24T14:00:00",
+   "updated_at": "2026-11-27T18:15:00",
+   "sla_due_min": null,
+   "satisfaction": 5,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Kaito Tanaka",
+     "at": "2026-11-24T14:00:00",
+     "html": "Hello,<br><br>Could you quote us for 50 x Fuse 13A, delivered to our usual address?<br><br>Best,<br>Kaito Tanaka",
+     "id": "T-4009-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Kaito Tanaka",
+     "at": "2026-11-25T14:10:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4009-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Kaito Tanaka",
+     "at": "2026-11-26T13:30:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4009-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-26T16:30:00",
+     "html": "Hi Kaito,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Yusuf Fontaine",
+     "id": "T-4009-m4"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-27T18:15:00",
+     "html": "Hi Kaito,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Yusuf Fontaine",
+     "id": "T-4009-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4010",
+   "subject": "Spirit level 60cm arrived bent",
+   "customer_id": "C1007",
+   "requester": {
+    "name": "Oskar Abbott",
+    "email": "oskar.abbott@harrowgatebooks.test"
+   },
+   "status": "Solved",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "damaged-goods",
+    "returns"
+   ],
+   "created_at": "2026-12-05T09:10:00",
+   "updated_at": "2026-12-08T12:13:00",
+   "sla_due_min": null,
+   "satisfaction": 2,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Oskar Abbott",
+     "at": "2026-12-05T09:10:00",
+     "html": "Hello,<br><br>The spirit level we received is bent along the edge. Can you replace it?<br><br>Oskar Abbott",
+     "id": "T-4010-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "at": "2026-12-06T10:11:00",
+     "html": "Hi Oskar,<br><br>Sorry about that. A replacement is on its way and the courier will collect the bent one.<br><br>Hugo Haddad",
+     "author_id": "E101",
+     "id": "T-4010-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Oskar Abbott",
+     "at": "2026-12-07T11:12:00",
+     "html": "The replacement came but the courier never collected the old one. Not great.",
+     "id": "T-4010-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "at": "2026-12-08T12:13:00",
+     "html": "Hi Oskar,<br><br>Apologies again. I've rebooked the collection for Friday. Marking this as solved.<br><br>Hugo Haddad",
+     "author_id": "E101",
+     "id": "T-4010-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4011",
+   "subject": "Wrong item sent in order HM-59344",
+   "customer_id": "C1037",
+   "requester": {
+    "name": "Rosa Weller",
+    "email": "rosa.weller@redfernbooksandco.test"
+   },
+   "status": "On hold",
+   "priority": "High",
+   "assignee": "E101",
+   "type": "Problem",
+   "channel": "Chat",
+   "tags": [
+    "wrong-item",
+    "returns"
+   ],
+   "created_at": "2026-11-27T11:40:00",
+   "updated_at": "2026-11-29T08:10:00",
+   "sla_due_min": 1484,
+   "satisfaction": null,
+   "hold_until": "2026-12-25",
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Rosa Weller",
+     "at": "2026-11-27T11:40:00",
+     "html": "Hi,<br><br>We ordered Hex bolt M8 but received something else in order HM-59344. Please collect it and send the right item.<br><br>Rosa Weller",
+     "id": "T-4011-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-28T18:40:00",
+     "html": "Checked the order history - first time this customer has raised this.",
+     "id": "T-4011-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-29T08:10:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4011-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4012",
+   "subject": "Installation help for Roller set",
+   "customer_id": "C1013",
+   "requester": {
+    "name": "Quinn Tanaka",
+    "email": "quinn.tanaka@northgatebuilders.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "installation"
+   ],
+   "created_at": "2026-12-11T16:35:00",
+   "updated_at": "2026-12-13T13:35:00",
+   "sla_due_min": 1947,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Quinn Tanaka",
+     "at": "2026-12-11T16:35:00",
+     "html": "Hello,<br><br>Do you have fitting instructions for the Roller set? The leaflet was missing from the box.<br><br>Thanks,<br>Quinn Tanaka",
+     "id": "T-4012-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-12T08:50:00",
+     "html": "Hi Quinn,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Xenia Haddad",
+     "id": "T-4012-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-13T13:35:00",
+     "html": "Hi Quinn,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4012-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4013",
+   "subject": "Invoice INV-74389 shows wrong amount",
+   "customer_id": "C1021",
+   "requester": {
+    "name": "Ben Varga",
+    "email": "ben.varga@birchfieldfloristltd.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E107",
+   "type": "Question",
+   "channel": "Phone",
+   "tags": [
+    "billing",
+    "invoice"
+   ],
+   "created_at": "2026-12-14T11:45:00",
+   "updated_at": "2026-12-14T11:45:00",
+   "sla_due_min": -18,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Varga",
+     "at": "2026-12-14T10:20:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4013-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Ben Varga",
+     "at": "2026-12-14T11:45:00",
+     "html": "Hello,<br><br>Invoice INV-74389 charges us full price for the Claw hammer, but we agreed the trade discount. Can you reissue it?<br><br>Regards,<br>Ben Varga",
+     "id": "T-4013-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4014",
+   "subject": "Missing items from order HM-58226",
+   "customer_id": "C1055",
+   "requester": {
+    "name": "Ben Weller",
+    "email": "ben.weller@pinecreststudioandco.test"
+   },
+   "status": "Pending",
+   "priority": "High",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "missing-item",
+    "delivery"
+   ],
+   "created_at": "2026-12-12T15:35:00",
+   "updated_at": "2026-12-14T14:20:00",
+   "sla_due_min": 1234,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Weller",
+     "at": "2026-12-12T15:35:00",
+     "html": "Hi,<br><br>We only received part of order HM-58226. The Claw hammer is missing from the delivery. Please advise.<br><br>Ben Weller",
+     "id": "T-4014-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-13T16:00:00",
+     "html": "Hi Ben,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4014-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-14T11:40:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4014-m3"
+    },
+    {
+     "kind": "internal",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-14T14:20:00",
+     "html": "Finance confirmed the invoice was generated before the discount was applied.",
+     "id": "T-4014-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4015",
+   "subject": "Missing items from order HM-58013",
+   "customer_id": "C1034",
+   "requester": {
+    "name": "Vera Ueda",
+    "email": "vera.ueda@oakhavengymandco.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Web form",
+   "tags": [
+    "missing-item",
+    "delivery"
+   ],
+   "created_at": "2026-12-03T12:00:00",
+   "updated_at": "2026-12-04T10:35:00",
+   "sla_due_min": 813,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-03T12:00:00",
+     "html": "Hi,<br><br>We only received part of order HM-58013. The Planter large is missing from the delivery. Please advise.<br><br>Vera Ueda",
+     "id": "T-4015-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-04T10:35:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4015-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4016",
+   "subject": "When will Hex bolt M8 be back in stock?",
+   "customer_id": "C1014",
+   "requester": {
+    "name": "Wes Jansen",
+    "email": "wes.jansen@oakhavengym.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E107",
+   "type": "Question",
+   "channel": "Chat",
+   "tags": [
+    "stock"
+   ],
+   "created_at": "2026-11-25T12:30:00",
+   "updated_at": "2026-11-26T15:15:00",
+   "sla_due_min": 2157,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Wes Jansen",
+     "at": "2026-11-25T12:30:00",
+     "html": "Hello,<br><br>Your site shows the Hex bolt M8 as out of stock. When do you expect more?<br><br>Wes Jansen",
+     "id": "T-4016-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-26T15:15:00",
+     "html": "Hi Wes,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4016-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4017",
+   "subject": "Can I change my delivery address?",
+   "customer_id": "C1019",
+   "requester": {
+    "name": "Sami Petrov",
+    "email": "sami.petrov@thornburycafe.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "delivery"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-11T09:10:00",
+   "sla_due_min": 1440,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Sami Petrov",
+     "at": "2026-12-11T09:10:00",
+     "html": "Hi,<br><br>We are moving to a new unit next month. Can we change the delivery address on our account?<br><br>Sami Petrov",
+     "id": "T-4017-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4018",
+   "subject": "VAT invoice needed for order HM-58083",
+   "customer_id": "C1041",
+   "requester": {
+    "name": "Ben Castillo",
+    "email": "ben.castillo@birchfieldfloristgroup.test"
+   },
+   "status": "Open",
+   "priority": "Low",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Chat",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-12-10T12:35:00",
+   "updated_at": "2026-12-12T09:50:00",
+   "sla_due_min": 2615,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Castillo",
+     "at": "2026-12-10T12:35:00",
+     "html": "Hi,<br><br>Our accountant needs a full VAT invoice for order HM-58083. Could you email one over?<br><br>Ben Castillo",
+     "id": "T-4018-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-11T12:30:00",
+     "html": "Finance confirmed the invoice was generated before the discount was applied.",
+     "id": "T-4018-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-12T09:50:00",
+     "html": "Checked the order history - first time this customer has raised this.",
+     "id": "T-4018-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4019",
+   "subject": "Update billing contact",
+   "customer_id": "C1026",
+   "requester": {
+    "name": "Milo Abbott",
+    "email": "milo.abbott@greystoneclinicgroup.test"
+   },
+   "status": "Solved",
+   "priority": "High",
+   "assignee": "E107",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-11-30T17:55:00",
+   "updated_at": "2026-12-02T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": 4,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Milo Abbott",
+     "at": "2026-11-30T17:55:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Milo Abbott",
+     "id": "T-4019-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-01T18:00:00",
+     "html": "Hi Milo,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Yusuf Fontaine",
+     "id": "T-4019-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Milo Abbott",
+     "at": "2026-12-02T08:35:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4019-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-02T16:30:00",
+     "html": "Hi Milo,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Yusuf Fontaine",
+     "id": "T-4019-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4020",
+   "subject": "Update billing contact",
+   "customer_id": "C1010",
+   "requester": {
+    "name": "Priya Abbott",
+    "email": "priya.abbott@kestrelbakery.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E199",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-11-28T12:55:00",
+   "updated_at": "2026-11-30T09:10:00",
+   "sla_due_min": 1513,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Priya Abbott",
+     "at": "2026-11-28T12:55:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Priya Abbott",
+     "id": "T-4020-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-11-29T15:15:00",
+     "html": "Checked the order history - first time this customer has raised this.",
+     "id": "T-4020-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-11-30T09:10:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4020-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4021",
+   "subject": "Missing items from order HM-58947",
+   "customer_id": "C1054",
+   "requester": {
+    "name": "Nadia Tanaka",
+    "email": "nadia.tanaka@oakhavengymltd.test"
+   },
+   "status": "Solved",
+   "priority": "Low",
+   "assignee": "E113",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "missing-item",
+    "delivery"
+   ],
+   "created_at": "2026-11-20T07:05:00",
+   "updated_at": "2026-11-23T10:45:00",
+   "sla_due_min": null,
+   "satisfaction": 4,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Nadia Tanaka",
+     "at": "2026-11-20T07:05:00",
+     "html": "Hi,<br><br>We only received part of order HM-58947. The Wood screw 4x40 is missing from the delivery. Please advise.<br><br>Nadia Tanaka",
+     "id": "T-4021-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Nadia Tanaka",
+     "at": "2026-11-21T11:50:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4021-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Nadia Tanaka",
+     "at": "2026-11-22T09:35:00",
+     "html": "Any update on this please?",
+     "id": "T-4021-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-22T16:30:00",
+     "html": "Hi Nadia,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Sami Gallo",
+     "id": "T-4021-m4"
+    },
+    {
+     "kind": "customer",
+     "author": "Nadia Tanaka",
+     "at": "2026-11-23T10:45:00",
+     "html": "Order number is on the original email.",
+     "id": "T-4021-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4022",
+   "subject": "Update billing contact",
+   "customer_id": "C1043",
+   "requester": {
+    "name": "Wes Novak",
+    "email": "wes.novak@driftwoodbuildersandco.test"
+   },
+   "status": "New",
+   "priority": "High",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-12-02T08:50:00",
+   "updated_at": "2026-12-02T08:50:00",
+   "sla_due_min": 2629,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Wes Novak",
+     "at": "2026-12-02T08:50:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Wes Novak",
+     "id": "T-4022-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4023",
+   "subject": "Washer M10 stopped working",
+   "customer_id": "C1021",
+   "requester": {
+    "name": "Ben Varga",
+    "email": "ben.varga@birchfieldfloristltd.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "warranty"
+   ],
+   "created_at": "2026-11-29T18:30:00",
+   "updated_at": "2026-12-01T17:05:00",
+   "sla_due_min": -554,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Varga",
+     "at": "2026-11-29T18:30:00",
+     "html": "Hello,<br><br>The Washer M10 we bought in October has stopped working. Is it still under warranty?<br><br>Thanks,<br>Ben Varga",
+     "id": "T-4023-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Ben Varga",
+     "at": "2026-11-30T17:40:00",
+     "html": "Any update on this please?",
+     "id": "T-4023-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-01T17:05:00",
+     "html": "Hi Ben,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Hugo Haddad",
+     "id": "T-4023-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4024",
+   "subject": "Refund request for Washer M10",
+   "customer_id": "C1016",
+   "requester": {
+    "name": "Rosa Haddad",
+    "email": "rosa.haddad@quarrystoneclinic.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E113",
+   "type": "Task",
+   "channel": "Web form",
+   "tags": [
+    "refund",
+    "returns"
+   ],
+   "created_at": "2026-12-11T14:55:00",
+   "updated_at": "2026-12-13T08:20:00",
+   "sla_due_min": 1827,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Rosa Haddad",
+     "at": "2026-12-11T14:55:00",
+     "html": "Hi team,<br><br>We would like a refund for the Washer M10 we ordered last week. It is unopened. How do we send it back?<br><br>Rosa Haddad",
+     "id": "T-4024-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Rosa Haddad",
+     "at": "2026-12-12T08:40:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4024-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-13T08:20:00",
+     "html": "Hi Rosa,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sami Gallo",
+     "id": "T-4024-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4025",
+   "subject": "Update billing contact",
+   "customer_id": "C1030",
+   "requester": {
+    "name": "Quinn Castillo",
+    "email": "quinn.castillo@kestrelbakeryltd.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-11-25T18:05:00",
+   "updated_at": "2026-11-26T12:20:00",
+   "sla_due_min": 632,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Quinn Castillo",
+     "at": "2026-11-25T18:05:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Quinn Castillo",
+     "id": "T-4025-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-26T12:20:00",
+     "html": "Hi Quinn,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4025-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4026",
+   "subject": "Wrong item sent in order HM-56428",
+   "customer_id": "C1060",
+   "requester": {
+    "name": "Yusuf Brennan",
+    "email": "yusuf.brennan@driftwoodbuilders.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Problem",
+   "channel": "Web form",
+   "tags": [
+    "wrong-item",
+    "returns"
+   ],
+   "created_at": "2026-11-22T08:25:00",
+   "updated_at": "2026-11-25T15:00:00",
+   "sla_due_min": 3815,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Brennan",
+     "at": "2026-11-22T08:25:00",
+     "html": "Hi,<br><br>We ordered Secateurs but received something else in order HM-56428. Please collect it and send the right item.<br><br>Yusuf Brennan",
+     "id": "T-4026-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-23T17:35:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4026-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-24T15:20:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4026-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-25T15:00:00",
+     "html": "Hi Yusuf,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Sami Gallo",
+     "id": "T-4026-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4027",
+   "subject": "Order HM-56169 arrived damaged",
+   "customer_id": "C1035",
+   "requester": {
+    "name": "Tara Silva",
+    "email": "tara.silva@pinecreststudiogroup.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "damaged-goods",
+    "delivery"
+   ],
+   "created_at": "2026-12-11T07:10:00",
+   "updated_at": "2026-12-13T11:25:00",
+   "sla_due_min": -489,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Tara Silva",
+     "at": "2026-12-11T07:10:00",
+     "html": "Hello,<br><br>Our order HM-56169 came this morning and the Washer M10 box was crushed. Two units are unusable. Can you send replacements?<br><br>Thanks,<br>Tara Silva",
+     "id": "T-4027-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-12T13:05:00",
+     "html": "Hi Tara,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Yusuf Fontaine",
+     "id": "T-4027-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-13T11:25:00",
+     "html": "Hi Tara,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4027-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4028",
+   "subject": "Delivery delayed - order HM-57404",
+   "customer_id": "C1002",
+   "requester": {
+    "name": "Sami Moreau",
+    "email": "sami.moreau@copperlinegarage.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": null,
+   "type": "Incident",
+   "channel": "Web form",
+   "tags": [
+    "delivery"
+   ],
+   "created_at": "2026-12-13T14:30:00",
+   "updated_at": "2026-12-14T17:25:00",
+   "sla_due_min": 2020,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Sami Moreau",
+     "at": "2026-12-13T14:30:00",
+     "html": "Hi,<br><br>Order HM-57404 was due yesterday and has not arrived. Our site team is waiting for it. When will it come?<br><br>Sami Moreau",
+     "id": "T-4028-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-14T11:55:00",
+     "html": "Hi Sami,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Yusuf Fontaine",
+     "id": "T-4028-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-14T12:40:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4028-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-14T17:25:00",
+     "html": "Hi Sami,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Xenia Haddad",
+     "id": "T-4028-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4029",
+   "subject": "Installation help for Junction box",
+   "customer_id": "C1015",
+   "requester": {
+    "name": "Oskar Dahl",
+    "email": "oskar.dahl@pinecreststudio.test"
+   },
+   "status": "Open",
+   "priority": "Low",
+   "assignee": "E199",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "installation"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-12T10:11:00",
+   "sla_due_min": 2200,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Oskar Dahl",
+     "at": "2026-12-11T09:10:00",
+     "html": "Hello,<br><br>Do you have wiring instructions for the junction box? Our electrician is back in January.<br><br>Oskar Dahl",
+     "id": "T-4029-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Sam Rivera",
+     "at": "2026-12-12T10:11:00",
+     "html": "Customer's electrician is away until the new year - nothing to do before then.",
+     "author_id": "E199",
+     "id": "T-4029-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4030",
+   "subject": "Invoice INV-73455 shows wrong amount",
+   "customer_id": "C1049",
+   "requester": {
+    "name": "Dmitri Moreau",
+    "email": "dmitri.moreau@junipercafeandco.test"
+   },
+   "status": "Open",
+   "priority": "Low",
+   "assignee": "E113",
+   "type": "Question",
+   "channel": "Web form",
+   "tags": [
+    "billing",
+    "invoice"
+   ],
+   "created_at": "2026-12-02T10:00:00",
+   "updated_at": "2026-12-04T16:25:00",
+   "sla_due_min": 421,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Dmitri Moreau",
+     "at": "2026-12-02T10:00:00",
+     "html": "Hello,<br><br>Invoice INV-73455 charges us full price for the LED bulb E27, but we agreed the trade discount. Can you reissue it?<br><br>Regards,<br>Dmitri Moreau",
+     "id": "T-4030-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Dmitri Moreau",
+     "at": "2026-12-03T18:35:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4030-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-04T16:25:00",
+     "html": "Finance confirmed the invoice was generated before the discount was applied.",
+     "id": "T-4030-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4031",
+   "subject": "Delivery delayed - order HM-59344",
+   "customer_id": "C1037",
+   "requester": {
+    "name": "Rosa Weller",
+    "email": "rosa.weller@redfernbooksandco.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Incident",
+   "channel": "Chat",
+   "tags": [
+    "delivery"
+   ],
+   "created_at": "2026-11-22T14:45:00",
+   "updated_at": "2026-11-25T09:25:00",
+   "sla_due_min": 1665,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Rosa Weller",
+     "at": "2026-11-22T14:45:00",
+     "html": "Hi,<br><br>Order HM-59344 was due yesterday and has not arrived. Our site team is waiting for it. When will it come?<br><br>Rosa Weller",
+     "id": "T-4031-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-23T08:10:00",
+     "html": "Hi Rosa,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Xenia Haddad",
+     "id": "T-4031-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-24T09:40:00",
+     "html": "Hi Rosa,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Xenia Haddad",
+     "id": "T-4031-m3"
+    },
+    {
+     "kind": "customer",
+     "author": "Rosa Weller",
+     "at": "2026-11-25T09:25:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4031-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4032",
+   "subject": "Login to trade portal not working",
+   "customer_id": "C1037",
+   "requester": {
+    "name": "Rosa Weller",
+    "email": "rosa.weller@redfernbooksandco.test"
+   },
+   "status": "New",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Web form",
+   "tags": [
+    "account",
+    "trade-portal"
+   ],
+   "created_at": "2026-12-12T18:35:00",
+   "updated_at": "2026-12-12T18:35:00",
+   "sla_due_min": 895,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Rosa Weller",
+     "at": "2026-12-12T18:35:00",
+     "html": "Hi,<br><br>I can't sign in to the trade portal since Monday. It says my account is locked.<br><br>Rosa Weller",
+     "id": "T-4032-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4033",
+   "subject": "Cordless drill 18V stopped working",
+   "customer_id": "C1002",
+   "requester": {
+    "name": "Sami Moreau",
+    "email": "sami.moreau@copperlinegarage.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E199",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "warranty"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-13T11:12:00",
+   "sla_due_min": 980,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Sami Moreau",
+     "at": "2026-12-11T09:10:00",
+     "html": "Hello,<br><br>Our cordless drill 18V stopped charging after three weeks. Can you help?<br><br>Sami Moreau",
+     "id": "T-4033-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "at": "2026-12-12T10:11:00",
+     "html": "Hi Sami,<br><br>Sorry to hear that. It is under warranty, so we will send a replacement.<br><br>Sam Rivera",
+     "author_id": "E199",
+     "id": "T-4033-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Sam Rivera",
+     "at": "2026-12-13T11:12:00",
+     "html": "Replacement approved by Yusuf. Warehouse dispatched it by courier this morning, tracking HM-TRK-55120.",
+     "author_id": "E199",
+     "id": "T-4033-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4034",
+   "subject": "Update billing contact",
+   "customer_id": "C1017",
+   "requester": {
+    "name": "Ben Haddad",
+    "email": "ben.haddad@redfernbooks.test"
+   },
+   "status": "Solved",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Task",
+   "channel": "Web form",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-11-30T10:50:00",
+   "updated_at": "2026-12-02T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": 2,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Haddad",
+     "at": "2026-11-30T10:50:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Ben Haddad",
+     "id": "T-4034-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-01T12:15:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4034-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-02T14:05:00",
+     "html": "Finance confirmed the invoice was generated before the discount was applied.",
+     "id": "T-4034-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-02T16:30:00",
+     "html": "Hi Ben,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Yusuf Fontaine",
+     "id": "T-4034-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4035",
+   "subject": "Login to trade portal not working",
+   "customer_id": "C1004",
+   "requester": {
+    "name": "Nadia Tanaka",
+    "email": "nadia.tanaka@elmsteadgym.test"
+   },
+   "status": "Pending",
+   "priority": "High",
+   "assignee": "E113",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "trade-portal"
+   ],
+   "created_at": "2026-11-25T14:35:00",
+   "updated_at": "2026-11-28T08:00:00",
+   "sla_due_min": 3876,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Nadia Tanaka",
+     "at": "2026-11-25T14:35:00",
+     "html": "Hi,<br><br>I can't sign in to the trade portal since Monday. It says my account is locked.<br><br>Nadia Tanaka",
+     "id": "T-4035-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-26T08:45:00",
+     "html": "Hi Nadia,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sami Gallo",
+     "id": "T-4035-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-27T17:40:00",
+     "html": "Hi Nadia,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Sami Gallo",
+     "id": "T-4035-m3"
+    },
+    {
+     "kind": "customer",
+     "author": "Nadia Tanaka",
+     "at": "2026-11-28T08:00:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4035-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4036",
+   "subject": "Login to trade portal not working",
+   "customer_id": "C1000",
+   "requester": {
+    "name": "Umar Petrov",
+    "email": "umar.petrov@ashgrovebakery.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "account",
+    "trade-portal"
+   ],
+   "created_at": "2026-12-11T10:40:00",
+   "updated_at": "2026-12-13T14:40:00",
+   "sla_due_min": 1424,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Umar Petrov",
+     "at": "2026-12-11T10:40:00",
+     "html": "Hi,<br><br>I can't sign in to the trade portal since Monday. It says my account is locked.<br><br>Umar Petrov",
+     "id": "T-4036-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-12T08:40:00",
+     "html": "Hi Umar,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Yusuf Fontaine",
+     "id": "T-4036-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-13T14:40:00",
+     "html": "Hi Umar,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Yusuf Fontaine",
+     "id": "T-4036-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4037",
+   "subject": "VAT invoice needed for order HM-57308",
+   "customer_id": "C1021",
+   "requester": {
+    "name": "Ben Varga",
+    "email": "ben.varga@birchfieldfloristltd.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Web form",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-11-26T07:45:00",
+   "updated_at": "2026-11-29T12:35:00",
+   "sla_due_min": 2563,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Varga",
+     "at": "2026-11-26T07:45:00",
+     "html": "Hi,<br><br>Our accountant needs a full VAT invoice for order HM-57308. Could you email one over?<br><br>Ben Varga",
+     "id": "T-4037-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-27T13:55:00",
+     "html": "Hi Ben,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Xenia Haddad",
+     "id": "T-4037-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-28T13:00:00",
+     "html": "Hi Ben,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4037-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-29T12:35:00",
+     "html": "Hi Ben,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Xenia Haddad",
+     "id": "T-4037-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4038",
+   "subject": "VAT invoice needed for order HM-56766",
+   "customer_id": "C1024",
+   "requester": {
+    "name": "Dmitri Brennan",
+    "email": "dmitri.brennan@elmsteadgymltd.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Chat",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-11-27T14:55:00",
+   "updated_at": "2026-11-28T14:40:00",
+   "sla_due_min": 1846,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Dmitri Brennan",
+     "at": "2026-11-27T14:55:00",
+     "html": "Hi,<br><br>Our accountant needs a full VAT invoice for order HM-56766. Could you email one over?<br><br>Dmitri Brennan",
+     "id": "T-4038-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Dmitri Brennan",
+     "at": "2026-11-28T14:40:00",
+     "html": "Any update on this please?",
+     "id": "T-4038-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4039",
+   "subject": "When will Hose 30m be back in stock?",
+   "customer_id": "C1023",
+   "requester": {
+    "name": "Nadia Fontaine",
+    "email": "nadia.fontaine@driftwoodbuildersgroup.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Question",
+   "channel": "Web form",
+   "tags": [
+    "stock"
+   ],
+   "created_at": "2026-12-11T15:10:00",
+   "updated_at": "2026-12-12T17:10:00",
+   "sla_due_min": 438,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Nadia Fontaine",
+     "at": "2026-12-11T15:10:00",
+     "html": "Hello,<br><br>Your site shows the Hose 30m as out of stock. When do you expect more?<br><br>Nadia Fontaine",
+     "id": "T-4039-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-12T17:10:00",
+     "html": "Hi Nadia,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Hugo Haddad",
+     "id": "T-4039-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4040",
+   "subject": "Missing items from order HM-59483",
+   "customer_id": "C1044",
+   "requester": {
+    "name": "Rosa Brennan",
+    "email": "rosa.brennan@elmsteadgymgroup.test"
+   },
+   "status": "New",
+   "priority": "High",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "missing-item",
+    "delivery"
+   ],
+   "created_at": "2026-12-06T17:20:00",
+   "updated_at": "2026-12-06T17:20:00",
+   "sla_due_min": 793,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Rosa Brennan",
+     "at": "2026-12-06T17:20:00",
+     "html": "Hi,<br><br>We only received part of order HM-59483. The Utility knife is missing from the delivery. Please advise.<br><br>Rosa Brennan",
+     "id": "T-4040-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4041",
+   "subject": "VAT invoice needed for order HM-59747",
+   "customer_id": "C1005",
+   "requester": {
+    "name": "Ines Rahman",
+    "email": "ines.rahman@foxhollowstudio.test"
+   },
+   "status": "Pending",
+   "priority": "High",
+   "assignee": "E107",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-11-24T13:45:00",
+   "updated_at": "2026-11-25T09:45:00",
+   "sla_due_min": 3482,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ines Rahman",
+     "at": "2026-11-24T13:45:00",
+     "html": "Hi,<br><br>Our accountant needs a full VAT invoice for order HM-59747. Could you email one over?<br><br>Ines Rahman",
+     "id": "T-4041-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-25T09:45:00",
+     "html": "Hi Ines,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Yusuf Fontaine",
+     "id": "T-4041-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4042",
+   "subject": "Quote request: 10 x Claw hammer",
+   "customer_id": "C1053",
+   "requester": {
+    "name": "Ines Brennan",
+    "email": "ines.brennan@northgatebuildersgroup.test"
+   },
+   "status": "Solved",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Question",
+   "channel": "Web form",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-11-25T15:05:00",
+   "updated_at": "2026-11-27T16:50:00",
+   "sla_due_min": null,
+   "satisfaction": 5,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ines Brennan",
+     "at": "2026-11-25T15:05:00",
+     "html": "Hello,<br><br>Could you quote us for 10 x Claw hammer, delivered to our usual address?<br><br>Best,<br>Ines Brennan",
+     "id": "T-4042-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Ines Brennan",
+     "at": "2026-11-26T14:25:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4042-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-27T16:30:00",
+     "html": "Hi Ines,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Xenia Haddad",
+     "id": "T-4042-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-27T16:50:00",
+     "html": "Hi Ines,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4042-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4043",
+   "subject": "Order HM-56930 arrived damaged",
+   "customer_id": "C1037",
+   "requester": {
+    "name": "Rosa Weller",
+    "email": "rosa.weller@redfernbooksandco.test"
+   },
+   "status": "Pending",
+   "priority": "Urgent",
+   "assignee": "E107",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "damaged-goods",
+    "delivery"
+   ],
+   "created_at": "2026-12-01T09:55:00",
+   "updated_at": "2026-12-04T17:00:00",
+   "sla_due_min": 3831,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Rosa Weller",
+     "at": "2026-12-01T09:55:00",
+     "html": "Hello,<br><br>Our order HM-56930 came this morning and the Safety glasses box was crushed. Two units are unusable. Can you send replacements?<br><br>Thanks,<br>Rosa Weller",
+     "id": "T-4043-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-02T14:30:00",
+     "html": "Hi Rosa,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4043-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-03T14:50:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4043-m3"
+    },
+    {
+     "kind": "customer",
+     "author": "Rosa Weller",
+     "at": "2026-12-04T17:00:00",
+     "html": "Any update on this please?",
+     "id": "T-4043-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4044",
+   "subject": "How do I return unused rollers?",
+   "customer_id": "C1045",
+   "requester": {
+    "name": "Ben Jansen",
+    "email": "ben.jansen@foxhollowstudioltd.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "returns"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-11T09:10:00",
+   "sla_due_min": 1700,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Jansen",
+     "at": "2026-12-11T09:10:00",
+     "html": "Hi,<br><br>We have six roller sets we did not use. What are our options for returning them?<br><br>Ben Jansen",
+     "id": "T-4044-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4045",
+   "subject": "VAT invoice needed for order HM-57014",
+   "customer_id": "C1021",
+   "requester": {
+    "name": "Ben Varga",
+    "email": "ben.varga@birchfieldfloristltd.test"
+   },
+   "status": "Open",
+   "priority": "Low",
+   "assignee": "E199",
+   "type": "Task",
+   "channel": "Phone",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-11-27T13:40:00",
+   "updated_at": "2026-11-28T08:55:00",
+   "sla_due_min": 831,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Varga",
+     "at": "2026-11-27T13:40:00",
+     "html": "Hi,<br><br>Our accountant needs a full VAT invoice for order HM-57014. Could you email one over?<br><br>Ben Varga",
+     "id": "T-4045-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-11-28T08:55:00",
+     "html": "Hi Ben,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sam Rivera",
+     "id": "T-4045-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4046",
+   "subject": "Installation help for Utility knife",
+   "customer_id": "C1005",
+   "requester": {
+    "name": "Ines Rahman",
+    "email": "ines.rahman@foxhollowstudio.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "installation"
+   ],
+   "created_at": "2026-11-29T10:50:00",
+   "updated_at": "2026-12-02T11:20:00",
+   "sla_due_min": 1973,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ines Rahman",
+     "at": "2026-11-29T10:50:00",
+     "html": "Hello,<br><br>Do you have fitting instructions for the Utility knife? The leaflet was missing from the box.<br><br>Thanks,<br>Ines Rahman",
+     "id": "T-4046-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Ines Rahman",
+     "at": "2026-11-30T10:20:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4046-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-01T17:10:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4046-m3"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-02T11:20:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4046-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4047",
+   "subject": "Invoice INV-78639 shows wrong amount",
+   "customer_id": "C1031",
+   "requester": {
+    "name": "Milo Dahl",
+    "email": "milo.dahl@larkspurfloristandco.test"
+   },
+   "status": "Solved",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "billing",
+    "invoice"
+   ],
+   "created_at": "2026-12-01T13:55:00",
+   "updated_at": "2026-12-04T14:30:00",
+   "sla_due_min": null,
+   "satisfaction": 4,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Milo Dahl",
+     "at": "2026-12-01T13:55:00",
+     "html": "Hello,<br><br>Invoice INV-78639 charges us full price for the Cable 2.5mm 50m, but we agreed the trade discount. Can you reissue it?<br><br>Regards,<br>Milo Dahl",
+     "id": "T-4047-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-02T18:55:00",
+     "html": "Hi Milo,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Yusuf Fontaine",
+     "id": "T-4047-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-03T13:30:00",
+     "html": "Hi Milo,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4047-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-03T16:30:00",
+     "html": "Hi Milo,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Yusuf Fontaine",
+     "id": "T-4047-m4"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-04T14:30:00",
+     "html": "Hi Milo,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Yusuf Fontaine",
+     "id": "T-4047-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4048",
+   "subject": "Quote request: 10 x Claw hammer",
+   "customer_id": "C1053",
+   "requester": {
+    "name": "Ines Brennan",
+    "email": "ines.brennan@northgatebuildersgroup.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E101",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-12-11T16:55:00",
+   "updated_at": "2026-12-13T17:55:00",
+   "sla_due_min": 805,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ines Brennan",
+     "at": "2026-12-11T16:55:00",
+     "html": "Hello,<br><br>Could you quote us for 10 x Claw hammer, delivered to our usual address?<br><br>Best,<br>Ines Brennan",
+     "id": "T-4048-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-12T09:50:00",
+     "html": "Hi Ines,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Hugo Haddad",
+     "id": "T-4048-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-13T17:55:00",
+     "html": "Checked the order history - first time this customer has raised this.",
+     "id": "T-4048-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4049",
+   "subject": "Refund request for Cordless drill 18V",
+   "customer_id": "C1011",
+   "requester": {
+    "name": "Sami Castillo",
+    "email": "sami.castillo@larkspurflorist.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Phone",
+   "tags": [
+    "refund",
+    "returns"
+   ],
+   "created_at": "2026-12-03T16:40:00",
+   "updated_at": "2026-12-04T14:40:00",
+   "sla_due_min": 808,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Sami Castillo",
+     "at": "2026-12-03T16:40:00",
+     "html": "Hi team,<br><br>We would like a refund for the Cordless drill 18V we ordered last week. It is unopened. How do we send it back?<br><br>Sami Castillo",
+     "id": "T-4049-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-04T14:40:00",
+     "html": "Hi Sami,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4049-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4050",
+   "subject": "When will Wood screw 4x40 be back in stock?",
+   "customer_id": "C1013",
+   "requester": {
+    "name": "Quinn Tanaka",
+    "email": "quinn.tanaka@northgatebuilders.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "stock"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-12T10:11:00",
+   "sla_due_min": 3000,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Quinn Tanaka",
+     "at": "2026-12-11T09:10:00",
+     "html": "Hello,<br><br>When will the 4x40 wood screws be back? We need 20 boxes.<br><br>Quinn Tanaka",
+     "id": "T-4050-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "at": "2026-12-12T10:11:00",
+     "html": "Hi Quinn,<br><br>I'm checking with the warehouse and will come back to you.<br><br>Sami Gallo",
+     "author_id": "E113",
+     "id": "T-4050-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4051",
+   "subject": "Login to trade portal not working",
+   "customer_id": "C1020",
+   "requester": {
+    "name": "Vera Novak",
+    "email": "vera.novak@ashgrovebakerygroup.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "account",
+    "trade-portal"
+   ],
+   "created_at": "2026-12-14T10:15:00",
+   "updated_at": "2026-12-14T16:40:00",
+   "sla_due_min": 1072,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-14T09:00:00",
+     "html": "Hi Vera,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4051-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Vera Novak",
+     "at": "2026-12-14T10:15:00",
+     "html": "Hi,<br><br>I can't sign in to the trade portal since Monday. It says my account is locked.<br><br>Vera Novak",
+     "id": "T-4051-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Vera Novak",
+     "at": "2026-12-14T12:35:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4051-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-14T16:40:00",
+     "html": "Hi Vera,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4051-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4052",
+   "subject": "Update billing contact",
+   "customer_id": "C1042",
+   "requester": {
+    "name": "Yusuf Eriksen",
+    "email": "yusuf.eriksen@copperlinegarageltd.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Task",
+   "channel": "Chat",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-12-13T07:25:00",
+   "updated_at": "2026-12-14T16:30:00",
+   "sla_due_min": 1437,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Eriksen",
+     "at": "2026-12-13T07:25:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Yusuf Eriksen",
+     "id": "T-4052-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-14T16:30:00",
+     "html": "Hi Yusuf,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Sami Gallo",
+     "id": "T-4052-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4053",
+   "subject": "Delivery delayed - order HM-56925",
+   "customer_id": "C1013",
+   "requester": {
+    "name": "Quinn Tanaka",
+    "email": "quinn.tanaka@northgatebuilders.test"
+   },
+   "status": "Solved",
+   "priority": "High",
+   "assignee": "E119",
+   "type": "Incident",
+   "channel": "Chat",
+   "tags": [
+    "delivery"
+   ],
+   "created_at": "2026-12-01T18:15:00",
+   "updated_at": "2026-12-03T18:50:00",
+   "sla_due_min": null,
+   "satisfaction": 5,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Quinn Tanaka",
+     "at": "2026-12-01T18:15:00",
+     "html": "Hi,<br><br>Order HM-56925 was due yesterday and has not arrived. Our site team is waiting for it. When will it come?<br><br>Quinn Tanaka",
+     "id": "T-4053-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-02T15:35:00",
+     "html": "Hi Quinn,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Xenia Haddad",
+     "id": "T-4053-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-03T16:30:00",
+     "html": "Hi Quinn,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Xenia Haddad",
+     "id": "T-4053-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-03T18:50:00",
+     "html": "Hi Quinn,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Xenia Haddad",
+     "id": "T-4053-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4054",
+   "subject": "Update billing contact",
+   "customer_id": "C1048",
+   "requester": {
+    "name": "Zoe Novak",
+    "email": "zoe.novak@ironbridgehotelltd.test"
+   },
+   "status": "Solved",
+   "priority": "Urgent",
+   "assignee": "E101",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-12-04T09:05:00",
+   "updated_at": "2026-12-06T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": 5,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Zoe Novak",
+     "at": "2026-12-04T09:05:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Zoe Novak",
+     "id": "T-4054-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-05T17:55:00",
+     "html": "Hi Zoe,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Hugo Haddad",
+     "id": "T-4054-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-06T11:50:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4054-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-06T16:30:00",
+     "html": "Hi Zoe,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Hugo Haddad",
+     "id": "T-4054-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4055",
+   "subject": "Compost 50L stopped working",
+   "customer_id": "C1006",
+   "requester": {
+    "name": "Yusuf Ivers",
+    "email": "yusuf.ivers@greystoneclinic.test"
+   },
+   "status": "On hold",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Web form",
+   "tags": [
+    "warranty"
+   ],
+   "created_at": "2026-12-14T12:15:00",
+   "updated_at": "2026-12-14T12:15:00",
+   "sla_due_min": 3099,
+   "satisfaction": null,
+   "hold_until": "2027-01-06",
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Ivers",
+     "at": "2026-12-14T10:30:00",
+     "html": "Any update on this please?",
+     "id": "T-4055-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Yusuf Ivers",
+     "at": "2026-12-14T12:15:00",
+     "html": "Hello,<br><br>The Compost 50L we bought in October has stopped working. Is it still under warranty?<br><br>Thanks,<br>Yusuf Ivers",
+     "id": "T-4055-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4056",
+   "subject": "Spirit level 60cm stopped working",
+   "customer_id": "C1050",
+   "requester": {
+    "name": "Lena Jansen",
+    "email": "lena.jansen@kestrelbakerygroup.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E199",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "warranty"
+   ],
+   "created_at": "2026-12-06T16:35:00",
+   "updated_at": "2026-12-08T14:10:00",
+   "sla_due_min": 700,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Lena Jansen",
+     "at": "2026-12-06T16:35:00",
+     "html": "Hello,<br><br>The Spirit level 60cm we bought in October has stopped working. Is it still under warranty?<br><br>Thanks,<br>Lena Jansen",
+     "id": "T-4056-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-07T12:35:00",
+     "html": "Hi Lena,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sam Rivera",
+     "id": "T-4056-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-08T14:10:00",
+     "html": "Hi Lena,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sam Rivera",
+     "id": "T-4056-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4057",
+   "subject": "Update billing contact",
+   "customer_id": "C1023",
+   "requester": {
+    "name": "Nadia Fontaine",
+    "email": "nadia.fontaine@driftwoodbuildersgroup.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-11-23T09:35:00",
+   "updated_at": "2026-11-26T13:25:00",
+   "sla_due_min": 516,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Nadia Fontaine",
+     "at": "2026-11-23T09:35:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Nadia Fontaine",
+     "id": "T-4057-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-24T15:55:00",
+     "html": "Hi Nadia,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Sami Gallo",
+     "id": "T-4057-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Nadia Fontaine",
+     "at": "2026-11-25T17:10:00",
+     "html": "Any update on this please?",
+     "id": "T-4057-m3"
+    },
+    {
+     "kind": "customer",
+     "author": "Nadia Fontaine",
+     "at": "2026-11-26T13:25:00",
+     "html": "Order number is on the original email.",
+     "id": "T-4057-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4058",
+   "subject": "Login to trade portal not working",
+   "customer_id": "C1050",
+   "requester": {
+    "name": "Lena Jansen",
+    "email": "lena.jansen@kestrelbakerygroup.test"
+   },
+   "status": "New",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "trade-portal"
+   ],
+   "created_at": "2026-12-14T09:10:00",
+   "updated_at": "2026-12-14T09:10:00",
+   "sla_due_min": 2600,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Lena Jansen",
+     "at": "2026-12-14T09:10:00",
+     "html": "Hi,<br><br>I can't sign in to the trade portal. It says my account is locked.<br><br>Lena Jansen",
+     "id": "T-4058-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4059",
+   "subject": "Order HM-58386 arrived damaged",
+   "customer_id": "C1058",
+   "requester": {
+    "name": "Jonas Varga",
+    "email": "jonas.varga@saltmarshhotelandco.test"
+   },
+   "status": "Solved",
+   "priority": "Urgent",
+   "assignee": "E101",
+   "type": "Problem",
+   "channel": "Chat",
+   "tags": [
+    "damaged-goods",
+    "delivery"
+   ],
+   "created_at": "2026-12-14T18:50:00",
+   "updated_at": "2026-12-14T18:50:00",
+   "sla_due_min": null,
+   "satisfaction": 2,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Jonas Varga",
+     "at": "2026-12-14T08:25:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4059-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Jonas Varga",
+     "at": "2026-12-14T10:50:00",
+     "html": "Order number is on the original email.",
+     "id": "T-4059-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Jonas Varga",
+     "at": "2026-12-14T13:30:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4059-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-14T16:30:00",
+     "html": "Hi Jonas,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Hugo Haddad",
+     "id": "T-4059-m4"
+    },
+    {
+     "kind": "customer",
+     "author": "Jonas Varga",
+     "at": "2026-12-14T18:50:00",
+     "html": "Hello,<br><br>Our order HM-58386 came this morning and the Spirit level 60cm box was crushed. Two units are unusable. Can you send replacements?<br><br>Thanks,<br>Jonas Varga",
+     "id": "T-4059-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4060",
+   "subject": "When will Hex bolt M8 be back in stock?",
+   "customer_id": "C1022",
+   "requester": {
+    "name": "Kaito Dahl",
+    "email": "kaito.dahl@copperlinegarageandco.test"
+   },
+   "status": "Open",
+   "priority": "Urgent",
+   "assignee": "E107",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "stock"
+   ],
+   "created_at": "2026-12-13T08:25:00",
+   "updated_at": "2026-12-14T16:15:00",
+   "sla_due_min": 2429,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Kaito Dahl",
+     "at": "2026-12-13T08:25:00",
+     "html": "Hello,<br><br>Your site shows the Hex bolt M8 as out of stock. When do you expect more?<br><br>Kaito Dahl",
+     "id": "T-4060-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Kaito Dahl",
+     "at": "2026-12-14T16:00:00",
+     "html": "Order number is on the original email.",
+     "id": "T-4060-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-14T16:15:00",
+     "html": "Hi Kaito,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4060-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4061",
+   "subject": "Charged twice for order HM-58213",
+   "customer_id": "C1033",
+   "requester": {
+    "name": "Greta Varga",
+    "email": "greta.varga@northgatebuildersltd.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E107",
+   "type": "Incident",
+   "channel": "Email",
+   "tags": [
+    "billing",
+    "delivery"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-12T10:11:00",
+   "sla_due_min": 1900,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Greta Varga",
+     "at": "2026-12-11T09:10:00",
+     "html": "Hello,<br><br>Our card was charged twice for order HM-58213, and one parcel arrived late. Please refund the duplicate payment.<br><br>Greta Varga",
+     "id": "T-4061-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "at": "2026-12-12T10:11:00",
+     "html": "Payments confirms a duplicate charge of \u00a3412.60.",
+     "author_id": "E107",
+     "id": "T-4061-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4062",
+   "subject": "Wrong item sent in order HM-60996",
+   "customer_id": "C1009",
+   "requester": {
+    "name": "Elena Lindqvist",
+    "email": "elena.lindqvist@junipercafe.test"
+   },
+   "status": "Open",
+   "priority": "Urgent",
+   "assignee": "E113",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "wrong-item",
+    "returns"
+   ],
+   "created_at": "2026-12-07T12:35:00",
+   "updated_at": "2026-12-08T11:25:00",
+   "sla_due_min": 2647,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Elena Lindqvist",
+     "at": "2026-12-07T12:35:00",
+     "html": "Hi,<br><br>We ordered Rivet 4.8 but received something else in order HM-60996. Please collect it and send the right item.<br><br>Elena Lindqvist",
+     "id": "T-4062-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-08T11:25:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4062-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4063",
+   "subject": "Wrong item sent in order HM-59736",
+   "customer_id": "C1008",
+   "requester": {
+    "name": "Quinn Dahl",
+    "email": "quinn.dahl@ironbridgehotel.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Problem",
+   "channel": "Web form",
+   "tags": [
+    "wrong-item",
+    "returns"
+   ],
+   "created_at": "2026-12-02T07:50:00",
+   "updated_at": "2026-12-04T11:50:00",
+   "sla_due_min": 2155,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Quinn Dahl",
+     "at": "2026-12-02T07:50:00",
+     "html": "Hi,<br><br>We ordered Spirit level 60cm but received something else in order HM-59736. Please collect it and send the right item.<br><br>Quinn Dahl",
+     "id": "T-4063-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Quinn Dahl",
+     "at": "2026-12-03T08:10:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4063-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-12-04T11:50:00",
+     "html": "Finance confirmed the invoice was generated before the discount was applied.",
+     "id": "T-4063-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4064",
+   "subject": "When will Socket double be back in stock?",
+   "customer_id": "C1060",
+   "requester": {
+    "name": "Yusuf Brennan",
+    "email": "yusuf.brennan@driftwoodbuilders.test"
+   },
+   "status": "Solved",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Question",
+   "channel": "Web form",
+   "tags": [
+    "stock"
+   ],
+   "created_at": "2026-11-21T11:25:00",
+   "updated_at": "2026-11-23T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": 2,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Brennan",
+     "at": "2026-11-21T11:25:00",
+     "html": "Hello,<br><br>Your site shows the Socket double as out of stock. When do you expect more?<br><br>Yusuf Brennan",
+     "id": "T-4064-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-22T13:10:00",
+     "html": "Hi Yusuf,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Hugo Haddad",
+     "id": "T-4064-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-23T10:50:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4064-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-23T16:30:00",
+     "html": "Hi Yusuf,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Hugo Haddad",
+     "id": "T-4064-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4065",
+   "subject": "Update billing contact",
+   "customer_id": "C1020",
+   "requester": {
+    "name": "Vera Novak",
+    "email": "vera.novak@ashgrovebakerygroup.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "billing"
+   ],
+   "created_at": "2026-12-13T07:45:00",
+   "updated_at": "2026-12-14T12:10:00",
+   "sla_due_min": 2023,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Vera Novak",
+     "at": "2026-12-13T07:45:00",
+     "html": "Hello,<br><br>Please send all invoices to our new finance manager from January.<br><br>Regards,<br>Vera Novak",
+     "id": "T-4065-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-14T12:10:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4065-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4066",
+   "subject": "Hi-vis vest stopped working",
+   "customer_id": "C1030",
+   "requester": {
+    "name": "Quinn Castillo",
+    "email": "quinn.castillo@kestrelbakeryltd.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "warranty"
+   ],
+   "created_at": "2026-11-26T11:50:00",
+   "updated_at": "2026-11-28T10:25:00",
+   "sla_due_min": 1993,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Quinn Castillo",
+     "at": "2026-11-26T11:50:00",
+     "html": "Hello,<br><br>The Hi-vis vest we bought in October has stopped working. Is it still under warranty?<br><br>Thanks,<br>Quinn Castillo",
+     "id": "T-4066-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Quinn Castillo",
+     "at": "2026-11-27T09:55:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4066-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-28T10:25:00",
+     "html": "Hi Quinn,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Xenia Haddad",
+     "id": "T-4066-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4067",
+   "subject": "Delivery delayed - order HM-57851",
+   "customer_id": "C1034",
+   "requester": {
+    "name": "Vera Ueda",
+    "email": "vera.ueda@oakhavengymandco.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E101",
+   "type": "Incident",
+   "channel": "Chat",
+   "tags": [
+    "delivery"
+   ],
+   "created_at": "2026-12-11T14:20:00",
+   "updated_at": "2026-12-14T10:55:00",
+   "sla_due_min": 978,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-11T14:20:00",
+     "html": "Hi,<br><br>Order HM-57851 was due yesterday and has not arrived. Our site team is waiting for it. When will it come?<br><br>Vera Ueda",
+     "id": "T-4067-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-12T13:30:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4067-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-13T09:20:00",
+     "html": "Hi Vera,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Hugo Haddad",
+     "id": "T-4067-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-14T10:55:00",
+     "html": "Hi Vera,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Hugo Haddad",
+     "id": "T-4067-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4068",
+   "subject": "Delivery delayed - order HM-58457",
+   "customer_id": "C1012",
+   "requester": {
+    "name": "Yusuf Eriksen",
+    "email": "yusuf.eriksen@millbrookgarage.test"
+   },
+   "status": "New",
+   "priority": "Low",
+   "assignee": "E101",
+   "type": "Incident",
+   "channel": "Phone",
+   "tags": [
+    "delivery"
+   ],
+   "created_at": "2026-12-07T14:30:00",
+   "updated_at": "2026-12-07T14:30:00",
+   "sla_due_min": -424,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Eriksen",
+     "at": "2026-12-07T14:30:00",
+     "html": "Hi,<br><br>Order HM-58457 was due yesterday and has not arrived. Our site team is waiting for it. When will it come?<br><br>Yusuf Eriksen",
+     "id": "T-4068-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4069",
+   "subject": "Wrong item sent in order HM-56450",
+   "customer_id": "C1015",
+   "requester": {
+    "name": "Oskar Dahl",
+    "email": "oskar.dahl@pinecreststudio.test"
+   },
+   "status": "Closed",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "wrong-item",
+    "returns"
+   ],
+   "created_at": "2026-12-05T17:05:00",
+   "updated_at": "2026-12-07T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Oskar Dahl",
+     "at": "2026-12-05T17:05:00",
+     "html": "Hi,<br><br>We ordered Masonry paint 10L but received something else in order HM-56450. Please collect it and send the right item.<br><br>Oskar Dahl",
+     "id": "T-4069-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Oskar Dahl",
+     "at": "2026-12-06T11:10:00",
+     "html": "Order number is on the original email.",
+     "id": "T-4069-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-07T16:30:00",
+     "html": "Hi Oskar,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Hugo Haddad",
+     "id": "T-4069-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4070",
+   "subject": "Refund request for Hex bolt M8",
+   "customer_id": "C1035",
+   "requester": {
+    "name": "Tara Silva",
+    "email": "tara.silva@pinecreststudiogroup.test"
+   },
+   "status": "Pending",
+   "priority": "High",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Chat",
+   "tags": [
+    "refund",
+    "returns"
+   ],
+   "created_at": "2026-11-27T07:20:00",
+   "updated_at": "2026-11-28T18:50:00",
+   "sla_due_min": 2599,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Tara Silva",
+     "at": "2026-11-27T07:20:00",
+     "html": "Hi team,<br><br>We would like a refund for the Hex bolt M8 we ordered last week. It is unopened. How do we send it back?<br><br>Tara Silva",
+     "id": "T-4070-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-28T18:50:00",
+     "html": "Hi Tara,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Xenia Haddad",
+     "id": "T-4070-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4071",
+   "subject": "Login to trade portal not working",
+   "customer_id": "C1026",
+   "requester": {
+    "name": "Milo Abbott",
+    "email": "milo.abbott@greystoneclinicgroup.test"
+   },
+   "status": "Open",
+   "priority": "Low",
+   "assignee": "E101",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "account",
+    "trade-portal"
+   ],
+   "created_at": "2026-12-11T07:35:00",
+   "updated_at": "2026-12-13T18:35:00",
+   "sla_due_min": 2084,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Milo Abbott",
+     "at": "2026-12-11T07:35:00",
+     "html": "Hi,<br><br>I can't sign in to the trade portal since Monday. It says my account is locked.<br><br>Milo Abbott",
+     "id": "T-4071-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-12T13:25:00",
+     "html": "Hi Milo,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Hugo Haddad",
+     "id": "T-4071-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-13T18:35:00",
+     "html": "Hi Milo,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Hugo Haddad",
+     "id": "T-4071-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4072",
+   "subject": "Complaint about driver conduct",
+   "customer_id": "C1018",
+   "requester": {
+    "name": "Ines Varga",
+    "email": "ines.varga@saltmarshhotel.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Incident",
+   "channel": "Email",
+   "tags": [
+    "complaint",
+    "delivery"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-11T09:10:00",
+   "sla_due_min": 2100,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ines Varga",
+     "at": "2026-12-11T09:10:00",
+     "html": "Hello,<br><br>Your driver was rude to our reception staff this morning and left the pallet blocking the fire exit.<br><br>Ines Varga",
+     "id": "T-4072-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4073",
+   "subject": "Quote request: 100 x LED bulb E27",
+   "customer_id": "C1039",
+   "requester": {
+    "name": "Xenia Rahman",
+    "email": "xenia.rahman@thornburycafeltd.test"
+   },
+   "status": "Solved",
+   "priority": "Normal",
+   "assignee": "E199",
+   "type": "Question",
+   "channel": "Chat",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-12-06T09:55:00",
+   "updated_at": "2026-12-08T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": 4,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Xenia Rahman",
+     "at": "2026-12-06T09:55:00",
+     "html": "Hello,<br><br>Could you quote us for 100 x LED bulb E27, delivered to our usual address?<br><br>Best,<br>Xenia Rahman",
+     "id": "T-4073-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-07T16:35:00",
+     "html": "Hi Xenia,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sam Rivera",
+     "id": "T-4073-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Xenia Rahman",
+     "at": "2026-12-08T13:50:00",
+     "html": "Any update on this please?",
+     "id": "T-4073-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-08T16:30:00",
+     "html": "Hi Xenia,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Sam Rivera",
+     "id": "T-4073-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4074",
+   "subject": "When will Rivet 4.8 be back in stock?",
+   "customer_id": "C1057",
+   "requester": {
+    "name": "Kaito Tanaka",
+    "email": "kaito.tanaka@redfernbooksltd.test"
+   },
+   "status": "Closed",
+   "priority": "Normal",
+   "assignee": "E199",
+   "type": "Question",
+   "channel": "Web form",
+   "tags": [
+    "stock"
+   ],
+   "created_at": "2026-12-14T15:20:00",
+   "updated_at": "2026-12-14T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Kaito Tanaka",
+     "at": "2026-12-14T11:40:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4074-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-14T13:15:00",
+     "html": "Hi Kaito,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sam Rivera",
+     "id": "T-4074-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Kaito Tanaka",
+     "at": "2026-12-14T13:30:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4074-m3"
+    },
+    {
+     "kind": "customer",
+     "author": "Kaito Tanaka",
+     "at": "2026-12-14T15:20:00",
+     "html": "Hello,<br><br>Your site shows the Rivet 4.8 as out of stock. When do you expect more?<br><br>Kaito Tanaka",
+     "id": "T-4074-m4"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-14T16:30:00",
+     "html": "Hi Kaito,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Sam Rivera",
+     "id": "T-4074-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4075",
+   "subject": "Missing items from order HM-58149",
+   "customer_id": "C1006",
+   "requester": {
+    "name": "Yusuf Ivers",
+    "email": "yusuf.ivers@greystoneclinic.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Problem",
+   "channel": "Web form",
+   "tags": [
+    "missing-item",
+    "delivery"
+   ],
+   "created_at": "2026-11-23T15:20:00",
+   "updated_at": "2026-11-25T15:50:00",
+   "sla_due_min": 1179,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Ivers",
+     "at": "2026-11-23T15:20:00",
+     "html": "Hi,<br><br>We only received part of order HM-58149. The LED bulb E27 is missing from the delivery. Please advise.<br><br>Yusuf Ivers",
+     "id": "T-4075-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-24T12:30:00",
+     "html": "Hi Yusuf,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Yusuf Fontaine",
+     "id": "T-4075-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Yusuf Ivers",
+     "at": "2026-11-25T15:50:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4075-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4076",
+   "subject": "Order HM-57687 arrived damaged",
+   "customer_id": "C1044",
+   "requester": {
+    "name": "Rosa Brennan",
+    "email": "rosa.brennan@elmsteadgymgroup.test"
+   },
+   "status": "Closed",
+   "priority": "Low",
+   "assignee": "E199",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "damaged-goods",
+    "delivery"
+   ],
+   "created_at": "2026-12-05T08:00:00",
+   "updated_at": "2026-12-08T16:50:00",
+   "sla_due_min": null,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Rosa Brennan",
+     "at": "2026-12-05T08:00:00",
+     "html": "Hello,<br><br>Our order HM-57687 came this morning and the Washer M10 box was crushed. Two units are unusable. Can you send replacements?<br><br>Thanks,<br>Rosa Brennan",
+     "id": "T-4076-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Rosa Brennan",
+     "at": "2026-12-06T18:50:00",
+     "html": "Any update on this please?",
+     "id": "T-4076-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-07T11:20:00",
+     "html": "Hi Rosa,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Sam Rivera",
+     "id": "T-4076-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-07T16:30:00",
+     "html": "Hi Rosa,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Sam Rivera",
+     "id": "T-4076-m4"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-08T16:50:00",
+     "html": "Hi Rosa,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Sam Rivera",
+     "id": "T-4076-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4077",
+   "subject": "Order HM-60177 not delivered - site waiting",
+   "customer_id": "C1012",
+   "requester": {
+    "name": "Yusuf Eriksen",
+    "email": "yusuf.eriksen@millbrookgarage.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E119",
+   "type": "Incident",
+   "channel": "Email",
+   "tags": [
+    "delivery",
+    "urgent-callback"
+   ],
+   "created_at": "2026-12-13T09:10:00",
+   "updated_at": "2026-12-14T11:12:00",
+   "sla_due_min": 95,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Eriksen",
+     "at": "2026-12-13T09:10:00",
+     "html": "Hello,<br><br>Order HM-60177 was promised for this morning. We have a crew on site waiting for the fixings. Please call me.<br><br>Yusuf Eriksen",
+     "id": "T-4077-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "at": "2026-12-14T10:11:00",
+     "html": "Hi Yusuf,<br><br>I'm chasing the courier now.<br><br>Xenia Haddad",
+     "author_id": "E119",
+     "id": "T-4077-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Yusuf Eriksen",
+     "at": "2026-12-14T11:12:00",
+     "html": "It is now past midday and still nothing. This is costing us money.",
+     "id": "T-4077-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4078",
+   "subject": "Wrong item sent in order HM-59034",
+   "customer_id": "C1036",
+   "requester": {
+    "name": "Elena Lindqvist",
+    "email": "elena.lindqvist@quarrystoneclinicltd.test"
+   },
+   "status": "Open",
+   "priority": "Urgent",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "wrong-item"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-11T09:10:00",
+   "sla_due_min": 1500,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Elena Lindqvist",
+     "at": "2026-12-11T09:10:00",
+     "html": "We ordered ear defenders but got hard hats. We need the right ones for an inspection on Monday.",
+     "id": "T-4078-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4079",
+   "subject": "Refund request for Hose 30m",
+   "customer_id": "C1053",
+   "requester": {
+    "name": "Ines Brennan",
+    "email": "ines.brennan@northgatebuildersgroup.test"
+   },
+   "status": "Pending",
+   "priority": "High",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "refund"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-12T10:11:00",
+   "sla_due_min": 3100,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ines Brennan",
+     "at": "2026-12-11T09:10:00",
+     "html": "Please refund the two hoses we returned last week.",
+     "id": "T-4079-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "at": "2026-12-12T10:11:00",
+     "html": "Hi Ines, we're waiting for the warehouse to confirm receipt.",
+     "author_id": "E119",
+     "id": "T-4079-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4080",
+   "subject": "Quote request: 50 x LED bulb E27",
+   "customer_id": "C1009",
+   "requester": {
+    "name": "Elena Lindqvist",
+    "email": "elena.lindqvist@junipercafe.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-11T09:10:00",
+   "sla_due_min": 2400,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Elena Lindqvist",
+     "at": "2026-12-11T09:10:00",
+     "html": "Could you quote 50 LED bulbs E27 delivered to Glasgow?",
+     "id": "T-4080-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4081",
+   "subject": "VAT invoice needed for order HM-57001",
+   "customer_id": "C1025",
+   "requester": {
+    "name": "Farid Novak",
+    "email": "farid.novak@foxhollowstudioandco.test"
+   },
+   "status": "Open",
+   "priority": "Low",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-11T09:10:00",
+   "sla_due_min": 2800,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Farid Novak",
+     "at": "2026-12-11T09:10:00",
+     "html": "Our accountant needs a VAT invoice for order HM-57001.",
+     "id": "T-4081-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4082",
+   "subject": "Order HM-56650 arrived damaged",
+   "customer_id": "C1031",
+   "requester": {
+    "name": "Milo Dahl",
+    "email": "milo.dahl@larkspurfloristandco.test"
+   },
+   "status": "Solved",
+   "priority": "Urgent",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "damaged-goods"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-12T10:11:00",
+   "sla_due_min": null,
+   "satisfaction": 4,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Milo Dahl",
+     "at": "2026-12-11T09:10:00",
+     "html": "The paint tins leaked all over the pallet.",
+     "id": "T-4082-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "at": "2026-12-12T10:11:00",
+     "html": "Replacement sent, sorry about that.",
+     "author_id": "E119",
+     "id": "T-4082-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4083",
+   "subject": "Missing items from order HM-56584",
+   "customer_id": "C1042",
+   "requester": {
+    "name": "Yusuf Eriksen",
+    "email": "yusuf.eriksen@copperlinegarageltd.test"
+   },
+   "status": "Solved",
+   "priority": "Urgent",
+   "assignee": "E101",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "missing-item",
+    "delivery"
+   ],
+   "created_at": "2026-11-21T09:00:00",
+   "updated_at": "2026-11-24T13:10:00",
+   "sla_due_min": null,
+   "satisfaction": 4,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Eriksen",
+     "at": "2026-11-21T09:00:00",
+     "html": "Hi,<br><br>We only received part of order HM-56584. The Fuse 13A is missing from the delivery. Please advise.<br><br>Yusuf Eriksen",
+     "id": "T-4083-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-22T13:05:00",
+     "html": "Hi Yusuf,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Hugo Haddad",
+     "id": "T-4083-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-23T16:30:00",
+     "html": "Hi Yusuf,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Hugo Haddad",
+     "id": "T-4083-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-23T16:55:00",
+     "html": "Hi Yusuf,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Hugo Haddad",
+     "id": "T-4083-m4"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-24T13:10:00",
+     "html": "Hi Yusuf,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Hugo Haddad",
+     "id": "T-4083-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4084",
+   "subject": "Quote request: 10 x Washer M10",
+   "customer_id": "C1019",
+   "requester": {
+    "name": "Sami Petrov",
+    "email": "sami.petrov@thornburycafe.test"
+   },
+   "status": "On hold",
+   "priority": "Urgent",
+   "assignee": "E113",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-12-03T11:45:00",
+   "updated_at": "2026-12-05T13:40:00",
+   "sla_due_min": 2876,
+   "satisfaction": null,
+   "hold_until": "2026-12-22",
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Sami Petrov",
+     "at": "2026-12-03T11:45:00",
+     "html": "Hello,<br><br>Could you quote us for 10 x Washer M10, delivered to our usual address?<br><br>Best,<br>Sami Petrov",
+     "id": "T-4084-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Sami Petrov",
+     "at": "2026-12-04T08:50:00",
+     "html": "Any update on this please?",
+     "id": "T-4084-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Sami Petrov",
+     "at": "2026-12-05T13:40:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4084-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4085",
+   "subject": "LED bulb E27 stopped working",
+   "customer_id": "C1016",
+   "requester": {
+    "name": "Rosa Haddad",
+    "email": "rosa.haddad@quarrystoneclinic.test"
+   },
+   "status": "Pending",
+   "priority": "Urgent",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "warranty"
+   ],
+   "created_at": "2026-11-22T17:15:00",
+   "updated_at": "2026-11-25T17:20:00",
+   "sla_due_min": 780,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Rosa Haddad",
+     "at": "2026-11-22T17:15:00",
+     "html": "Hello,<br><br>The LED bulb E27 we bought in October has stopped working. Is it still under warranty?<br><br>Thanks,<br>Rosa Haddad",
+     "id": "T-4085-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Rosa Haddad",
+     "at": "2026-11-23T10:55:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4085-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Rosa Haddad",
+     "at": "2026-11-24T09:00:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4085-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-25T17:20:00",
+     "html": "Hi Rosa,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4085-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4086",
+   "subject": "Invoice INV-72806 shows wrong amount",
+   "customer_id": "C1010",
+   "requester": {
+    "name": "Priya Abbott",
+    "email": "priya.abbott@kestrelbakery.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Question",
+   "channel": "Phone",
+   "tags": [
+    "billing",
+    "invoice"
+   ],
+   "created_at": "2026-12-07T08:10:00",
+   "updated_at": "2026-12-08T09:30:00",
+   "sla_due_min": 3128,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Priya Abbott",
+     "at": "2026-12-07T08:10:00",
+     "html": "Hello,<br><br>Invoice INV-72806 charges us full price for the Work gloves L, but we agreed the trade discount. Can you reissue it?<br><br>Regards,<br>Priya Abbott",
+     "id": "T-4086-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-08T09:30:00",
+     "html": "Hi Priya,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4086-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4087",
+   "subject": "VAT invoice needed for order HM-58175",
+   "customer_id": "C1006",
+   "requester": {
+    "name": "Yusuf Ivers",
+    "email": "yusuf.ivers@greystoneclinic.test"
+   },
+   "status": "On hold",
+   "priority": "Urgent",
+   "assignee": "E101",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-11-27T11:25:00",
+   "updated_at": "2026-11-29T15:45:00",
+   "sla_due_min": 1834,
+   "satisfaction": null,
+   "hold_until": "2026-12-18",
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Yusuf Ivers",
+     "at": "2026-11-27T11:25:00",
+     "html": "Hi,<br><br>Our accountant needs a full VAT invoice for order HM-58175. Could you email one over?<br><br>Yusuf Ivers",
+     "id": "T-4087-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-28T18:30:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4087-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-29T15:45:00",
+     "html": "Warehouse says next stock arrives Thursday.",
+     "id": "T-4087-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4088",
+   "subject": "Delivery delayed - order HM-59920",
+   "customer_id": "C1046",
+   "requester": {
+    "name": "Vera Dahl",
+    "email": "vera.dahl@greystoneclinicandco.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E199",
+   "type": "Incident",
+   "channel": "Email",
+   "tags": [
+    "delivery"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-11T09:10:00",
+   "sla_due_min": 1100,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Vera Dahl",
+     "at": "2026-12-11T09:10:00",
+     "html": "Hi,<br><br>Order HM-59920 was due on Friday and has not arrived. When will it come?<br><br>Vera Dahl",
+     "id": "T-4088-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4089",
+   "subject": "Refund request for Socket double",
+   "customer_id": "C1034",
+   "requester": {
+    "name": "Vera Ueda",
+    "email": "vera.ueda@oakhavengymandco.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Task",
+   "channel": "Phone",
+   "tags": [
+    "refund",
+    "returns"
+   ],
+   "created_at": "2026-12-14T12:35:00",
+   "updated_at": "2026-12-14T17:35:00",
+   "sla_due_min": 2642,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-14T10:05:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4089-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-14T12:35:00",
+     "html": "Hi team,<br><br>We would like a refund for the Socket double we ordered last week. It is unopened. How do we send it back?<br><br>Vera Ueda",
+     "id": "T-4089-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-14T15:50:00",
+     "html": "Hi Vera,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Xenia Haddad",
+     "id": "T-4089-m3"
+    },
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-14T17:35:00",
+     "html": "Order number is on the original email.",
+     "id": "T-4089-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4090",
+   "subject": "Refund request for Rake",
+   "customer_id": "C1021",
+   "requester": {
+    "name": "Ben Varga",
+    "email": "ben.varga@birchfieldfloristltd.test"
+   },
+   "status": "Solved",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "refund",
+    "returns"
+   ],
+   "created_at": "2026-12-02T12:20:00",
+   "updated_at": "2026-12-04T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": 4,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Varga",
+     "at": "2026-12-02T12:20:00",
+     "html": "Hi team,<br><br>We would like a refund for the Rake we ordered last week. It is unopened. How do we send it back?<br><br>Ben Varga",
+     "id": "T-4090-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Ben Varga",
+     "at": "2026-12-03T16:55:00",
+     "html": "Any update on this please?",
+     "id": "T-4090-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Ben Varga",
+     "at": "2026-12-04T08:05:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4090-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-04T16:30:00",
+     "html": "Hi Ben,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Xenia Haddad",
+     "id": "T-4090-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4091",
+   "subject": "Installation help for Hex bolt M8",
+   "customer_id": "C1045",
+   "requester": {
+    "name": "Ben Jansen",
+    "email": "ben.jansen@foxhollowstudioltd.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Question",
+   "channel": "Phone",
+   "tags": [
+    "installation"
+   ],
+   "created_at": "2026-12-05T10:45:00",
+   "updated_at": "2026-12-06T13:55:00",
+   "sla_due_min": 2601,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Jansen",
+     "at": "2026-12-05T10:45:00",
+     "html": "Hello,<br><br>Do you have fitting instructions for the Hex bolt M8? The leaflet was missing from the box.<br><br>Thanks,<br>Ben Jansen",
+     "id": "T-4091-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-06T13:55:00",
+     "html": "Hi Ben,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Xenia Haddad",
+     "id": "T-4091-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4092",
+   "subject": "Installation help for Primer white 5L",
+   "customer_id": "C1002",
+   "requester": {
+    "name": "Sami Moreau",
+    "email": "sami.moreau@copperlinegarage.test"
+   },
+   "status": "Solved",
+   "priority": "Low",
+   "assignee": "E101",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "installation"
+   ],
+   "created_at": "2026-12-10T14:45:00",
+   "updated_at": "2026-12-13T09:45:00",
+   "sla_due_min": null,
+   "satisfaction": 5,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Sami Moreau",
+     "at": "2026-12-10T14:45:00",
+     "html": "Hello,<br><br>Do you have fitting instructions for the Primer white 5L? The leaflet was missing from the box.<br><br>Thanks,<br>Sami Moreau",
+     "id": "T-4092-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-11T12:25:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4092-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-12T16:20:00",
+     "html": "Hi Sami,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Hugo Haddad",
+     "id": "T-4092-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-12-12T16:30:00",
+     "html": "Hi Sami,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Hugo Haddad",
+     "id": "T-4092-m4"
+    },
+    {
+     "kind": "customer",
+     "author": "Sami Moreau",
+     "at": "2026-12-13T09:45:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4092-m5"
+    }
+   ]
+  },
+  {
+   "id": "T-4093",
+   "subject": "Refund request for Spirit level 60cm",
+   "customer_id": "C1050",
+   "requester": {
+    "name": "Lena Jansen",
+    "email": "lena.jansen@kestrelbakerygroup.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Task",
+   "channel": "Chat",
+   "tags": [
+    "refund",
+    "returns"
+   ],
+   "created_at": "2026-11-27T09:10:00",
+   "updated_at": "2026-11-29T14:35:00",
+   "sla_due_min": 1527,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Lena Jansen",
+     "at": "2026-11-27T09:10:00",
+     "html": "Hi team,<br><br>We would like a refund for the Spirit level 60cm we ordered last week. It is unopened. How do we send it back?<br><br>Lena Jansen",
+     "id": "T-4093-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-28T09:35:00",
+     "html": "Checked the order history - first time this customer has raised this.",
+     "id": "T-4093-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-29T14:35:00",
+     "html": "Hi Lena,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Hugo Haddad",
+     "id": "T-4093-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4094",
+   "subject": "Invoice INV-77188 shows wrong amount",
+   "customer_id": "C1050",
+   "requester": {
+    "name": "Lena Jansen",
+    "email": "lena.jansen@kestrelbakerygroup.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "billing",
+    "invoice"
+   ],
+   "created_at": "2026-12-11T09:10:00",
+   "updated_at": "2026-12-11T09:10:00",
+   "sla_due_min": 2000,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Lena Jansen",
+     "at": "2026-12-11T09:10:00",
+     "html": "Invoice INV-77188 is missing our trade discount.",
+     "id": "T-4094-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4095",
+   "subject": "Invoice INV-77120 shows wrong amount",
+   "customer_id": "C1010",
+   "requester": {
+    "name": "Priya Abbott",
+    "email": "priya.abbott@kestrelbakery.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "billing",
+    "invoice"
+   ],
+   "created_at": "2026-12-10T09:10:00",
+   "updated_at": "2026-12-10T09:10:00",
+   "sla_due_min": 1600,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Priya Abbott",
+     "at": "2026-12-10T09:10:00",
+     "html": "Hello,<br><br>Invoice INV-77120 charges us for 12 brush packs, but we only ordered 2.<br><br>Priya Abbott",
+     "id": "T-4095-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4096",
+   "subject": "Re: Invoice INV-77120 wrong amount",
+   "customer_id": "C1010",
+   "requester": {
+    "name": "Priya Abbott",
+    "email": "priya.abbott@kestrelbakery.test"
+   },
+   "status": "New",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "billing"
+   ],
+   "created_at": "2026-12-13T09:10:00",
+   "updated_at": "2026-12-13T09:10:00",
+   "sla_due_min": 2300,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Priya Abbott",
+     "at": "2026-12-13T09:10:00",
+     "html": "Hi again,<br><br>Following up on my email about INV-77120 - we were charged for 12 brush packs instead of 2.<br><br>Priya Abbott",
+     "id": "T-4096-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4097",
+   "subject": "When will Hose 30m be back in stock?",
+   "customer_id": "C1057",
+   "requester": {
+    "name": "Kaito Tanaka",
+    "email": "kaito.tanaka@redfernbooksltd.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Question",
+   "channel": "Phone",
+   "tags": [
+    "stock"
+   ],
+   "created_at": "2026-12-12T08:45:00",
+   "updated_at": "2026-12-14T08:05:00",
+   "sla_due_min": 1246,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Kaito Tanaka",
+     "at": "2026-12-12T08:45:00",
+     "html": "Hello,<br><br>Your site shows the Hose 30m as out of stock. When do you expect more?<br><br>Kaito Tanaka",
+     "id": "T-4097-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-13T11:10:00",
+     "html": "Hi Kaito,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Yusuf Fontaine",
+     "id": "T-4097-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Kaito Tanaka",
+     "at": "2026-12-14T08:05:00",
+     "html": "Any update on this please?",
+     "id": "T-4097-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4098",
+   "subject": "Order HM-60152 arrived damaged",
+   "customer_id": "C1011",
+   "requester": {
+    "name": "Sami Castillo",
+    "email": "sami.castillo@larkspurflorist.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Chat",
+   "tags": [
+    "damaged-goods",
+    "delivery"
+   ],
+   "created_at": "2026-11-29T17:20:00",
+   "updated_at": "2026-12-02T18:20:00",
+   "sla_due_min": 3161,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Sami Castillo",
+     "at": "2026-11-29T17:20:00",
+     "html": "Hello,<br><br>Our order HM-60152 came this morning and the Roller set box was crushed. Two units are unusable. Can you send replacements?<br><br>Thanks,<br>Sami Castillo",
+     "id": "T-4098-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Sami Castillo",
+     "at": "2026-11-30T11:10:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4098-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-01T15:35:00",
+     "html": "Hi Sami,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Xenia Haddad",
+     "id": "T-4098-m3"
+    },
+    {
+     "kind": "customer",
+     "author": "Sami Castillo",
+     "at": "2026-12-02T18:20:00",
+     "html": "Order number is on the original email.",
+     "id": "T-4098-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4099",
+   "subject": "Order HM-57517 arrived damaged",
+   "customer_id": "C1011",
+   "requester": {
+    "name": "Sami Castillo",
+    "email": "sami.castillo@larkspurflorist.test"
+   },
+   "status": "New",
+   "priority": "Urgent",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "damaged-goods",
+    "delivery"
+   ],
+   "created_at": "2026-11-27T16:45:00",
+   "updated_at": "2026-11-27T16:45:00",
+   "sla_due_min": -256,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Sami Castillo",
+     "at": "2026-11-27T16:45:00",
+     "html": "Hello,<br><br>Our order HM-57517 came this morning and the Wood screw 4x40 box was crushed. Two units are unusable. Can you send replacements?<br><br>Thanks,<br>Sami Castillo",
+     "id": "T-4099-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4100",
+   "subject": "VAT invoice needed for order HM-58652",
+   "customer_id": "C1017",
+   "requester": {
+    "name": "Ben Haddad",
+    "email": "ben.haddad@redfernbooks.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Task",
+   "channel": "Chat",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-11-28T16:50:00",
+   "updated_at": "2026-11-30T14:00:00",
+   "sla_due_min": 2536,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ben Haddad",
+     "at": "2026-11-28T16:50:00",
+     "html": "Hi,<br><br>Our accountant needs a full VAT invoice for order HM-58652. Could you email one over?<br><br>Ben Haddad",
+     "id": "T-4100-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-29T14:50:00",
+     "html": "Finance confirmed the invoice was generated before the discount was applied.",
+     "id": "T-4100-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Ben Haddad",
+     "at": "2026-11-30T14:00:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4100-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4101",
+   "subject": "Quote request: 20 x Tape measure 8m",
+   "customer_id": "C1007",
+   "requester": {
+    "name": "Oskar Abbott",
+    "email": "oskar.abbott@harrowgatebooks.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-12-02T09:10:00",
+   "updated_at": "2026-12-03T10:11:00",
+   "sla_due_min": 3200,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Oskar Abbott",
+     "at": "2026-12-02T09:10:00",
+     "html": "Hello, could you help with this? Oskar Abbott",
+     "id": "T-4101-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "at": "2026-12-03T10:11:00",
+     "html": "Hi Oskar, could you confirm the order number for us?",
+     "author_id": "E101",
+     "id": "T-4101-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4102",
+   "subject": "Installation help for Socket double",
+   "customer_id": "C1007",
+   "requester": {
+    "name": "Oskar Abbott",
+    "email": "oskar.abbott@harrowgatebooks.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "installation"
+   ],
+   "created_at": "2026-12-01T09:10:00",
+   "updated_at": "2026-12-02T10:11:00",
+   "sla_due_min": 3210,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Oskar Abbott",
+     "at": "2026-12-01T09:10:00",
+     "html": "Hello, could you help with this? Oskar Abbott",
+     "id": "T-4102-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "at": "2026-12-02T10:11:00",
+     "html": "Hi Oskar, could you confirm the order number for us?",
+     "author_id": "E113",
+     "id": "T-4102-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4103",
+   "subject": "Refund request for Secateurs",
+   "customer_id": "C1007",
+   "requester": {
+    "name": "Oskar Abbott",
+    "email": "oskar.abbott@harrowgatebooks.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E199",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "refund"
+   ],
+   "created_at": "2026-11-30T09:10:00",
+   "updated_at": "2026-12-01T10:11:00",
+   "sla_due_min": 3220,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Oskar Abbott",
+     "at": "2026-11-30T09:10:00",
+     "html": "Hello, could you help with this? Oskar Abbott",
+     "id": "T-4103-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "at": "2026-12-01T10:11:00",
+     "html": "Hi Oskar, could you confirm the order number for us?",
+     "author_id": "E199",
+     "id": "T-4103-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4104",
+   "subject": "Quote request: 10 x Rake",
+   "customer_id": "C1027",
+   "requester": {
+    "name": "Xenia Rahman",
+    "email": "xenia.rahman@harrowgatebooksltd.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "quote"
+   ],
+   "created_at": "2026-12-03T09:10:00",
+   "updated_at": "2026-12-04T10:11:00",
+   "sla_due_min": 3300,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Xenia Rahman",
+     "at": "2026-12-03T09:10:00",
+     "html": "Could you quote 10 rakes?",
+     "id": "T-4104-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "at": "2026-12-04T10:11:00",
+     "html": "Hi Xenia, which handle length would you like?",
+     "author_id": "E101",
+     "id": "T-4104-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4105",
+   "subject": "Missing items from order HM-58800",
+   "customer_id": "C1047",
+   "requester": {
+    "name": "Hugo Fontaine",
+    "email": "hugo.fontaine@harrowgatebooksgroup.test"
+   },
+   "status": "Pending",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "missing-item"
+   ],
+   "created_at": "2026-12-04T09:10:00",
+   "updated_at": "2026-12-05T10:11:00",
+   "sla_due_min": 3400,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Hugo Fontaine",
+     "at": "2026-12-04T09:10:00",
+     "html": "The planters were missing from our order.",
+     "id": "T-4105-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "at": "2026-12-05T10:11:00",
+     "html": "Hi Hugo, could you send the delivery note?",
+     "author_id": "E113",
+     "id": "T-4105-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4106",
+   "subject": "Invoice INV-75510 shows wrong amount",
+   "customer_id": "C1007",
+   "requester": {
+    "name": "Oskar Abbott",
+    "email": "oskar.abbott@harrowgatebooks.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "billing"
+   ],
+   "created_at": "2026-12-12T09:10:00",
+   "updated_at": "2026-12-12T09:10:00",
+   "sla_due_min": 1800,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Oskar Abbott",
+     "at": "2026-12-12T09:10:00",
+     "html": "Invoice INV-75510 has the wrong VAT rate.",
+     "id": "T-4106-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4107",
+   "subject": "Missing items from order HM-59348",
+   "customer_id": "C1034",
+   "requester": {
+    "name": "Vera Ueda",
+    "email": "vera.ueda@oakhavengymandco.test"
+   },
+   "status": "On hold",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "missing-item",
+    "delivery"
+   ],
+   "created_at": "2026-12-01T13:40:00",
+   "updated_at": "2026-12-04T08:50:00",
+   "sla_due_min": 471,
+   "satisfaction": null,
+   "hold_until": "2026-12-23",
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-01T13:40:00",
+     "html": "Hi,<br><br>We only received part of order HM-59348. The Safety glasses is missing from the delivery. Please advise.<br><br>Vera Ueda",
+     "id": "T-4107-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-02T13:50:00",
+     "html": "Hi Vera,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4107-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-03T18:40:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4107-m3"
+    },
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-12-04T08:50:00",
+     "html": "Order number is on the original email.",
+     "id": "T-4107-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4108",
+   "subject": "Delivery delayed - order HM-58793",
+   "customer_id": "C1010",
+   "requester": {
+    "name": "Priya Abbott",
+    "email": "priya.abbott@kestrelbakery.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E199",
+   "type": "Incident",
+   "channel": "Chat",
+   "tags": [
+    "delivery"
+   ],
+   "created_at": "2026-12-05T18:00:00",
+   "updated_at": "2026-12-07T17:00:00",
+   "sla_due_min": 521,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Priya Abbott",
+     "at": "2026-12-05T18:00:00",
+     "html": "Hi,<br><br>Order HM-58793 was due yesterday and has not arrived. Our site team is waiting for it. When will it come?<br><br>Priya Abbott",
+     "id": "T-4108-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-06T08:20:00",
+     "html": "Warehouse says next stock arrives Thursday.",
+     "id": "T-4108-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Sam Rivera",
+     "author_id": "E199",
+     "at": "2026-12-07T17:00:00",
+     "html": "Hi Priya,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sam Rivera",
+     "id": "T-4108-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4109",
+   "subject": "Order HM-60065 arrived damaged",
+   "customer_id": "C1038",
+   "requester": {
+    "name": "Rosa Jansen",
+    "email": "rosa.jansen@saltmarshhotelgroup.test"
+   },
+   "status": "Solved",
+   "priority": "Low",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "damaged-goods",
+    "delivery"
+   ],
+   "created_at": "2026-12-04T18:20:00",
+   "updated_at": "2026-12-06T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": 4,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Rosa Jansen",
+     "at": "2026-12-04T18:20:00",
+     "html": "Hello,<br><br>Our order HM-60065 came this morning and the Junction box box was crushed. Two units are unusable. Can you send replacements?<br><br>Thanks,<br>Rosa Jansen",
+     "id": "T-4109-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Rosa Jansen",
+     "at": "2026-12-05T09:40:00",
+     "html": "We still need this sorted by Friday.",
+     "id": "T-4109-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-06T16:30:00",
+     "html": "Hi Rosa,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Xenia Haddad",
+     "id": "T-4109-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4110",
+   "subject": "Missing items from order HM-56914",
+   "customer_id": "C1022",
+   "requester": {
+    "name": "Kaito Dahl",
+    "email": "kaito.dahl@copperlinegarageandco.test"
+   },
+   "status": "New",
+   "priority": "Low",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "missing-item",
+    "delivery"
+   ],
+   "created_at": "2026-12-13T12:35:00",
+   "updated_at": "2026-12-13T12:35:00",
+   "sla_due_min": 2487,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Kaito Dahl",
+     "at": "2026-12-13T12:35:00",
+     "html": "Hi,<br><br>We only received part of order HM-56914. The Claw hammer is missing from the delivery. Please advise.<br><br>Kaito Dahl",
+     "id": "T-4110-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4111",
+   "subject": "Wrong item sent in order HM-60417",
+   "customer_id": "C1034",
+   "requester": {
+    "name": "Vera Ueda",
+    "email": "vera.ueda@oakhavengymandco.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Problem",
+   "channel": "Chat",
+   "tags": [
+    "wrong-item",
+    "returns"
+   ],
+   "created_at": "2026-11-24T18:55:00",
+   "updated_at": "2026-11-26T08:30:00",
+   "sla_due_min": 2458,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Vera Ueda",
+     "at": "2026-11-24T18:55:00",
+     "html": "Hi,<br><br>We ordered Utility knife but received something else in order HM-60417. Please collect it and send the right item.<br><br>Vera Ueda",
+     "id": "T-4111-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-25T14:10:00",
+     "html": "Hi Vera,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4111-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-11-26T08:30:00",
+     "html": "Hi Vera,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Xenia Haddad",
+     "id": "T-4111-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4112",
+   "subject": "Wrong item sent in order HM-58405",
+   "customer_id": "C1030",
+   "requester": {
+    "name": "Quinn Castillo",
+    "email": "quinn.castillo@kestrelbakeryltd.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Email",
+   "tags": [
+    "wrong-item",
+    "returns"
+   ],
+   "created_at": "2026-11-21T13:40:00",
+   "updated_at": "2026-11-23T15:15:00",
+   "sla_due_min": 819,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Quinn Castillo",
+     "at": "2026-11-21T13:40:00",
+     "html": "Hi,<br><br>We ordered Hose 30m but received something else in order HM-58405. Please collect it and send the right item.<br><br>Quinn Castillo",
+     "id": "T-4112-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-22T10:45:00",
+     "html": "Hi Quinn,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4112-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-23T15:15:00",
+     "html": "Hi Quinn,<br><br>Could you send us a photo and your order number so we can check this?<br><br>Thanks,<br>Yusuf Fontaine",
+     "id": "T-4112-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4113",
+   "subject": "Installation help for Hard hat",
+   "customer_id": "C1018",
+   "requester": {
+    "name": "Ines Varga",
+    "email": "ines.varga@saltmarshhotel.test"
+   },
+   "status": "Closed",
+   "priority": "Low",
+   "assignee": "E107",
+   "type": "Question",
+   "channel": "Email",
+   "tags": [
+    "installation"
+   ],
+   "created_at": "2026-11-23T12:20:00",
+   "updated_at": "2026-11-25T16:30:00",
+   "sla_due_min": null,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Ines Varga",
+     "at": "2026-11-23T12:20:00",
+     "html": "Hello,<br><br>Do you have fitting instructions for the Hard hat? The leaflet was missing from the box.<br><br>Thanks,<br>Ines Varga",
+     "id": "T-4113-m1"
+    },
+    {
+     "kind": "customer",
+     "author": "Ines Varga",
+     "at": "2026-11-24T13:40:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4113-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-25T16:30:00",
+     "html": "Hi Ines,<br><br>This should now be sorted. I'm marking the ticket as solved; just reply if anything else comes up.<br><br>Yusuf Fontaine",
+     "id": "T-4113-m3"
+    }
+   ]
+  },
+  {
+   "id": "T-4114",
+   "subject": "VAT invoice needed for order HM-60314",
+   "customer_id": "C1040",
+   "requester": {
+    "name": "Kaito Gallo",
+    "email": "kaito.gallo@ashgrovebakeryandco.test"
+   },
+   "status": "Pending",
+   "priority": "High",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Web form",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-12-09T08:20:00",
+   "updated_at": "2026-12-12T13:50:00",
+   "sla_due_min": 1575,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Kaito Gallo",
+     "at": "2026-12-09T08:20:00",
+     "html": "Hi,<br><br>Our accountant needs a full VAT invoice for order HM-60314. Could you email one over?<br><br>Kaito Gallo",
+     "id": "T-4114-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-10T09:05:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4114-m2"
+    },
+    {
+     "kind": "internal",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-11T16:25:00",
+     "html": "Spoke to courier, they have no scan after the depot.",
+     "id": "T-4114-m3"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-12T13:50:00",
+     "html": "Hi Kaito,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Xenia Haddad",
+     "id": "T-4114-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4115",
+   "subject": "Invoice INV-77934 shows wrong amount",
+   "customer_id": "C1036",
+   "requester": {
+    "name": "Elena Lindqvist",
+    "email": "elena.lindqvist@quarrystoneclinicltd.test"
+   },
+   "status": "New",
+   "priority": "Normal",
+   "assignee": "E101",
+   "type": "Question",
+   "channel": "Chat",
+   "tags": [
+    "billing",
+    "invoice"
+   ],
+   "created_at": "2026-11-20T16:20:00",
+   "updated_at": "2026-11-20T16:20:00",
+   "sla_due_min": 2195,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Elena Lindqvist",
+     "at": "2026-11-20T16:20:00",
+     "html": "Hello,<br><br>Invoice INV-77934 charges us full price for the Cordless drill 18V, but we agreed the trade discount. Can you reissue it?<br><br>Regards,<br>Elena Lindqvist",
+     "id": "T-4115-m1"
+    }
+   ]
+  },
+  {
+   "id": "T-4116",
+   "subject": "Wrong item sent in order HM-57900",
+   "customer_id": "C1031",
+   "requester": {
+    "name": "Milo Dahl",
+    "email": "milo.dahl@larkspurfloristandco.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E113",
+   "type": "Problem",
+   "channel": "Chat",
+   "tags": [
+    "wrong-item",
+    "returns"
+   ],
+   "created_at": "2026-11-25T17:55:00",
+   "updated_at": "2026-11-28T10:40:00",
+   "sla_due_min": 1062,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Milo Dahl",
+     "at": "2026-11-25T17:55:00",
+     "html": "Hi,<br><br>We ordered Planter large but received something else in order HM-57900. Please collect it and send the right item.<br><br>Milo Dahl",
+     "id": "T-4116-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-26T18:30:00",
+     "html": "Hi Milo,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Sami Gallo",
+     "id": "T-4116-m2"
+    },
+    {
+     "kind": "customer",
+     "author": "Milo Dahl",
+     "at": "2026-11-27T14:35:00",
+     "html": "Thanks - photo attached.",
+     "id": "T-4116-m3"
+    },
+    {
+     "kind": "internal",
+     "author": "Sami Gallo",
+     "author_id": "E113",
+     "at": "2026-11-28T10:40:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4116-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4117",
+   "subject": "VAT invoice needed for order HM-56147",
+   "customer_id": "C1058",
+   "requester": {
+    "name": "Jonas Varga",
+    "email": "jonas.varga@saltmarshhotelandco.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E119",
+   "type": "Task",
+   "channel": "Email",
+   "tags": [
+    "invoice",
+    "vat"
+   ],
+   "created_at": "2026-12-14T08:55:00",
+   "updated_at": "2026-12-14T16:35:00",
+   "sla_due_min": 1152,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Jonas Varga",
+     "at": "2026-12-14T08:55:00",
+     "html": "Hi,<br><br>Our accountant needs a full VAT invoice for order HM-56147. Could you email one over?<br><br>Jonas Varga",
+     "id": "T-4117-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Xenia Haddad",
+     "author_id": "E119",
+     "at": "2026-12-14T16:35:00",
+     "html": "Hi Jonas,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Xenia Haddad",
+     "id": "T-4117-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4118",
+   "subject": "Hi-vis vest stopped working",
+   "customer_id": "C1015",
+   "requester": {
+    "name": "Oskar Dahl",
+    "email": "oskar.dahl@pinecreststudio.test"
+   },
+   "status": "Open",
+   "priority": "High",
+   "assignee": "E107",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "warranty"
+   ],
+   "created_at": "2026-12-13T16:00:00",
+   "updated_at": "2026-12-14T11:20:00",
+   "sla_due_min": 2481,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Oskar Dahl",
+     "at": "2026-12-13T16:00:00",
+     "html": "Hello,<br><br>The Hi-vis vest we bought in October has stopped working. Is it still under warranty?<br><br>Thanks,<br>Oskar Dahl",
+     "id": "T-4118-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-12-14T11:20:00",
+     "html": "Hi Oskar,<br><br>Thanks for getting in touch. I'm looking into this now and will update you shortly.<br><br>Kind regards,<br>Yusuf Fontaine",
+     "id": "T-4118-m2"
+    }
+   ]
+  },
+  {
+   "id": "T-4119",
+   "subject": "Login to trade portal not working",
+   "customer_id": "C1019",
+   "requester": {
+    "name": "Sami Petrov",
+    "email": "sami.petrov@thornburycafe.test"
+   },
+   "status": "Open",
+   "priority": "Urgent",
+   "assignee": null,
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "account",
+    "trade-portal"
+   ],
+   "created_at": "2026-11-20T11:20:00",
+   "updated_at": "2026-11-23T16:35:00",
+   "sla_due_min": 1700,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Sami Petrov",
+     "at": "2026-11-20T11:20:00",
+     "html": "Hi,<br><br>I can't sign in to the trade portal since Monday. It says my account is locked.<br><br>Sami Petrov",
+     "id": "T-4119-m1"
+    },
+    {
+     "kind": "internal",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-21T16:05:00",
+     "html": "Customer is on trade terms, discount should apply.",
+     "id": "T-4119-m2"
+    },
+    {
+     "kind": "public",
+     "author": "Hugo Haddad",
+     "author_id": "E101",
+     "at": "2026-11-22T11:15:00",
+     "html": "Hi Sami,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Hugo Haddad",
+     "id": "T-4119-m3"
+    },
+    {
+     "kind": "customer",
+     "author": "Sami Petrov",
+     "at": "2026-11-23T16:35:00",
+     "html": "Any update on this please?",
+     "id": "T-4119-m4"
+    }
+   ]
+  },
+  {
+   "id": "T-4120",
+   "subject": "Order HM-58073 arrived damaged",
+   "customer_id": "C1020",
+   "requester": {
+    "name": "Vera Novak",
+    "email": "vera.novak@ashgrovebakerygroup.test"
+   },
+   "status": "Open",
+   "priority": "Normal",
+   "assignee": "E107",
+   "type": "Problem",
+   "channel": "Phone",
+   "tags": [
+    "damaged-goods",
+    "delivery"
+   ],
+   "created_at": "2026-11-21T18:10:00",
+   "updated_at": "2026-11-22T18:15:00",
+   "sla_due_min": 557,
+   "satisfaction": null,
+   "hold_until": null,
+   "merged_into": null,
+   "messages": [
+    {
+     "kind": "customer",
+     "author": "Vera Novak",
+     "at": "2026-11-21T18:10:00",
+     "html": "Hello,<br><br>Our order HM-58073 came this morning and the Planter large box was crushed. Two units are unusable. Can you send replacements?<br><br>Thanks,<br>Vera Novak",
+     "id": "T-4120-m1"
+    },
+    {
+     "kind": "public",
+     "author": "Yusuf Fontaine",
+     "author_id": "E107",
+     "at": "2026-11-22T18:15:00",
+     "html": "Hi Vera,<br><br>I've passed this to our warehouse team and asked them to prioritise it.<br><br>Best,<br>Yusuf Fontaine",
+     "id": "T-4120-m2"
+    }
+   ]
+  }
+ ]
+}

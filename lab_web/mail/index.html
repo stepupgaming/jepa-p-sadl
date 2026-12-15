@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Wharf Mail - Halden &amp; Moss</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/inbox">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    <span>Wharf Mail</span>
+  </a>
+  <form class="search" role="search" id="search-form">
+    <label for="search-input" class="sr-only">Search mail</label>
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2"/></svg>
+    <input id="search-input" type="search" placeholder="Search mail (try from:dmitri or has:attachment)" autocomplete="off">
+    <button type="submit" class="btn ghost">Search</button>
+  </form>
+  <div class="top-right">
+    <a class="icon-btn" href="#/settings" aria-label="Settings" title="Settings">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2"/></svg>
+    </a>
+    <span class="avatar" title="Sam Rivera">SR</span>
+  </div>
+</header>
+<div class="shell">
+  <nav class="sidebar" aria-label="Mail folders" id="sidebar"></nav>
+  <main class="list-pane" id="list-pane"></main>
+  <section class="reader" id="reader" aria-label="Reading pane"></section>
+</div>
+<div id="compose-root"></div>
+<div id="modal-root"></div>
+<div id="toast-root" class="toast-root" aria-live="polite"></div>
+<div id="drag-ghost" class="drag-ghost" hidden></div>
+<script src="/lab.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

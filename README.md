@@ -105,8 +105,7 @@ python jepa_p.py
 python plan_experiment.py
 python run_mm_jepa_v2.py
 
-# 4. Run live Chromium GUI POC (point CUA_LAB_WEB_DIR to local web apps)
-export CUA_LAB_WEB_DIR=/path/to/offline/web/apps
+# 4. Run live Chromium GUI POC (uses bundled offline web apps in ./lab_web out of the box!)
 python adapters/gui_collect_v2.py --episodes 500 --steps 2
 python adapters/train_gui_hands.py
 python adapters/gui_hands_demo.py --tasks 15

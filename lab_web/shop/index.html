@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden &amp; Moss Trade Store</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/" aria-label="Halden and Moss Trade Store home"><span class="logo" aria-hidden="true">H&amp;M</span><span class="bname">Halden &amp; Moss<small>Trade Store</small></span></a>
+  <div class="search" role="search">
+    <label for="q" class="sr">Search products</label>
+    <input id="q" type="search" placeholder="Search products or SKUs" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
+    <ul id="sugg" role="listbox" aria-label="Suggestions" hidden></ul>
+  </div>
+  <nav class="mainnav" aria-label="Main">
+    <a href="#/" data-nav="cat">Catalogue</a>
+    <a href="#/compare" data-nav="compare">Compare <span id="cmpn" class="pill">0</span></a>
+    <a href="#/orders" data-nav="orders">Order history</a>
+  </nav>
+  <span class="who" title="Signed in">Sam Rivera <small>staff account</small></span>
+  <button id="cartbtn" class="cartbtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="mini">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2l2-8H7" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg>
+    Basket <span id="cartn" class="pill">0</span>
+  </button>
+</header>
+<div id="mini" class="mini" role="dialog" aria-label="Basket preview" hidden></div>
+<main id="main" tabindex="-1"></main>
+<div id="cmpbar"></div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<div id="tip" class="tip" hidden></div>
+<div id="chat"></div>
+<div id="consent"></div>
+<footer class="foot">Halden &amp; Moss Supply · 14 Wharf Lane, Leeds LS1 4AB · Trade prices exclude VAT · Orders before 2pm leave the next working day</footer>
+<script src="/lab.js"></script>
+<script src="pics.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>

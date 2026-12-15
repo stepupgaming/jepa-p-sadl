@@ -1,0 +1,3843 @@
+{
+ "today": "2026-12-14",
+ "me": {
+  "name": "Sam Rivera",
+  "email": "sam.rivera@haldenmoss.test"
+ },
+ "consent": null,
+ "notice": "storage",
+ "settings": {
+  "signature": "Sam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+  "density": "comfortable",
+  "ooo": {
+   "enabled": false,
+   "from": "",
+   "to": "",
+   "message": ""
+  }
+ },
+ "labels": [
+  {
+   "id": "L-customers",
+   "name": "Customers",
+   "color": "#3fb68b"
+  },
+  {
+   "id": "L-finance",
+   "name": "Finance",
+   "color": "#4f8cff"
+  },
+  {
+   "id": "L-urgent",
+   "name": "Urgent",
+   "color": "#e5484d"
+  },
+  {
+   "id": "L-suppliers",
+   "name": "Suppliers",
+   "color": "#f0a030"
+  },
+  {
+   "id": "L-team",
+   "name": "Team",
+   "color": "#a77bf3"
+  }
+ ],
+ "contacts": [
+  {
+   "name": "Umar Dahl",
+   "email": "umar.dahl@haldenmoss.test",
+   "org": "Sales, Halden & Moss"
+  },
+  {
+   "name": "Hugo Haddad",
+   "email": "hugo.haddad@haldenmoss.test",
+   "org": "Support, Halden & Moss"
+  },
+  {
+   "name": "Vera Yilmaz",
+   "email": "vera.yilmaz@haldenmoss.test",
+   "org": "Warehouse, Halden & Moss"
+  },
+  {
+   "name": "Ben Abbott",
+   "email": "ben.abbott@haldenmoss.test",
+   "org": "Finance, Halden & Moss"
+  },
+  {
+   "name": "Hugo Quist",
+   "email": "hugo.quist@haldenmoss.test",
+   "org": "HR, Halden & Moss"
+  },
+  {
+   "name": "Wes Ueda",
+   "email": "wes.ueda@haldenmoss.test",
+   "org": "Engineering, Halden & Moss"
+  },
+  {
+   "name": "Oskar Silva",
+   "email": "oskar.silva@haldenmoss.test",
+   "org": "Sales, Halden & Moss"
+  },
+  {
+   "name": "Yusuf Fontaine",
+   "email": "yusuf.fontaine@haldenmoss.test",
+   "org": "Support, Halden & Moss"
+  },
+  {
+   "name": "Ines Eriksen",
+   "email": "ines.eriksen@haldenmoss.test",
+   "org": "Warehouse, Halden & Moss"
+  },
+  {
+   "name": "Dmitri Castillo",
+   "email": "dmitri.castillo@haldenmoss.test",
+   "org": "Finance, Halden & Moss"
+  },
+  {
+   "name": "Lena Lindqvist",
+   "email": "lena.lindqvist@haldenmoss.test",
+   "org": "HR, Halden & Moss"
+  },
+  {
+   "name": "Xenia Okafor",
+   "email": "xenia.okafor@haldenmoss.test",
+   "org": "Engineering, Halden & Moss"
+  },
+  {
+   "name": "Cora Rahman",
+   "email": "cora.rahman@haldenmoss.test",
+   "org": "Sales, Halden & Moss"
+  },
+  {
+   "name": "Sami Gallo",
+   "email": "sami.gallo@haldenmoss.test",
+   "org": "Support, Halden & Moss"
+  },
+  {
+   "name": "Vera Haddad",
+   "email": "vera.haddad@haldenmoss.test",
+   "org": "Warehouse, Halden & Moss"
+  },
+  {
+   "name": "Hugo Dahl",
+   "email": "hugo.dahl@haldenmoss.test",
+   "org": "Finance, Halden & Moss"
+  },
+  {
+   "name": "Oskar Ueda",
+   "email": "oskar.ueda@haldenmoss.test",
+   "org": "HR, Halden & Moss"
+  },
+  {
+   "name": "Greta Varga",
+   "email": "greta.varga@haldenmoss.test",
+   "org": "Engineering, Halden & Moss"
+  },
+  {
+   "name": "Tara Ueda",
+   "email": "tara.ueda@haldenmoss.test",
+   "org": "Sales, Halden & Moss"
+  },
+  {
+   "name": "Xenia Haddad",
+   "email": "xenia.haddad@haldenmoss.test",
+   "org": "Support, Halden & Moss"
+  },
+  {
+   "name": "Milo Ivers",
+   "email": "milo.ivers@haldenmoss.test",
+   "org": "Warehouse, Halden & Moss"
+  },
+  {
+   "name": "Yusuf Zeller",
+   "email": "yusuf.zeller@haldenmoss.test",
+   "org": "Finance, Halden & Moss"
+  },
+  {
+   "name": "Ben Kowalski",
+   "email": "ben.kowalski@haldenmoss.test",
+   "org": "HR, Halden & Moss"
+  },
+  {
+   "name": "Cora Gallo",
+   "email": "cora.gallo@haldenmoss.test",
+   "org": "Engineering, Halden & Moss"
+  },
+  {
+   "name": "Umar Petrov",
+   "email": "accounts@ashgrovebakery.test",
+   "org": "Ashgrove Bakery"
+  },
+  {
+   "name": "Hugo Yilmaz",
+   "email": "accounts@birchfieldflorist.test",
+   "org": "Birchfield Florist"
+  },
+  {
+   "name": "Sami Moreau",
+   "email": "accounts@copperlinegarage.test",
+   "org": "Copperline Garage"
+  },
+  {
+   "name": "Yusuf Brennan",
+   "email": "accounts@driftwoodbuilders.test",
+   "org": "Driftwood Builders"
+  },
+  {
+   "name": "Nadia Tanaka",
+   "email": "accounts@elmsteadgym.test",
+   "org": "Elmstead Gym"
+  },
+  {
+   "name": "Ines Rahman",
+   "email": "accounts@foxhollowstudio.test",
+   "org": "Foxhollow Studio"
+  },
+  {
+   "name": "Yusuf Ivers",
+   "email": "accounts@greystoneclinic.test",
+   "org": "Greystone Clinic"
+  },
+  {
+   "name": "Oskar Abbott",
+   "email": "accounts@harrowgatebooks.test",
+   "org": "Harrowgate Books"
+  },
+  {
+   "name": "Quinn Dahl",
+   "email": "accounts@ironbridgehotel.test",
+   "org": "Ironbridge Hotel"
+  },
+  {
+   "name": "Elena Lindqvist",
+   "email": "accounts@junipercafe.test",
+   "org": "Juniper Cafe"
+  },
+  {
+   "name": "Priya Abbott",
+   "email": "accounts@kestrelbakery.test",
+   "org": "Kestrel Bakery"
+  },
+  {
+   "name": "Sami Castillo",
+   "email": "accounts@larkspurflorist.test",
+   "org": "Larkspur Florist"
+  },
+  {
+   "name": "Yusuf Eriksen",
+   "email": "accounts@millbrookgarage.test",
+   "org": "Millbrook Garage"
+  },
+  {
+   "name": "Quinn Tanaka",
+   "email": "accounts@northgatebuilders.test",
+   "org": "Northgate Builders"
+  },
+  {
+   "name": "Wes Jansen",
+   "email": "accounts@oakhavengym.test",
+   "org": "Oakhaven Gym"
+  },
+  {
+   "name": "Oskar Dahl",
+   "email": "accounts@pinecreststudio.test",
+   "org": "Pinecrest Studio"
+  },
+  {
+   "name": "Rosa Haddad",
+   "email": "accounts@quarrystoneclinic.test",
+   "org": "Quarrystone Clinic"
+  },
+  {
+   "name": "Ben Haddad",
+   "email": "accounts@redfernbooks.test",
+   "org": "Redfern Books"
+  },
+  {
+   "name": "Ines Varga",
+   "email": "accounts@saltmarshhotel.test",
+   "org": "Saltmarsh Hotel"
+  },
+  {
+   "name": "Sami Petrov",
+   "email": "accounts@thornburycafe.test",
+   "org": "Thornbury Cafe"
+  },
+  {
+   "name": "Vera Novak",
+   "email": "accounts@ashgrovebakerygroup.test",
+   "org": "Ashgrove Bakery Group"
+  },
+  {
+   "name": "Ben Varga",
+   "email": "accounts@birchfieldfloristltd.test",
+   "org": "Birchfield Florist Ltd"
+  },
+  {
+   "name": "Kaito Dahl",
+   "email": "accounts@copperlinegarageandco.test",
+   "org": "Copperline Garage & Co"
+  },
+  {
+   "name": "Nadia Fontaine",
+   "email": "accounts@driftwoodbuildersgroup.test",
+   "org": "Driftwood Builders Group"
+  },
+  {
+   "name": "Dmitri Brennan",
+   "email": "accounts@elmsteadgymltd.test",
+   "org": "Elmstead Gym Ltd"
+  },
+  {
+   "name": "Farid Novak",
+   "email": "accounts@foxhollowstudioandco.test",
+   "org": "Foxhollow Studio & Co"
+  },
+  {
+   "name": "Milo Abbott",
+   "email": "accounts@greystoneclinicgroup.test",
+   "org": "Greystone Clinic Group"
+  },
+  {
+   "name": "Xenia Rahman",
+   "email": "accounts@harrowgatebooksltd.test",
+   "org": "Harrowgate Books Ltd"
+  },
+  {
+   "name": "Greta Brennan",
+   "email": "accounts@ironbridgehotelandco.test",
+   "org": "Ironbridge Hotel & Co"
+  },
+  {
+   "name": "Ben Brennan",
+   "email": "accounts@junipercafegroup.test",
+   "org": "Juniper Cafe Group"
+  },
+  {
+   "name": "Quinn Castillo",
+   "email": "accounts@kestrelbakeryltd.test",
+   "org": "Kestrel Bakery Ltd"
+  },
+  {
+   "name": "Milo Dahl",
+   "email": "accounts@larkspurfloristandco.test",
+   "org": "Larkspur Florist & Co"
+  },
+  {
+   "name": "Cora Novak",
+   "email": "accounts@millbrookgaragegroup.test",
+   "org": "Millbrook Garage Group"
+  },
+  {
+   "name": "Greta Varga",
+   "email": "accounts@northgatebuildersltd.test",
+   "org": "Northgate Builders Ltd"
+  },
+  {
+   "name": "Vera Ueda",
+   "email": "accounts@oakhavengymandco.test",
+   "org": "Oakhaven Gym & Co"
+  },
+  {
+   "name": "Tara Silva",
+   "email": "accounts@pinecreststudiogroup.test",
+   "org": "Pinecrest Studio Group"
+  },
+  {
+   "name": "Elena Lindqvist",
+   "email": "accounts@quarrystoneclinicltd.test",
+   "org": "Quarrystone Clinic Ltd"
+  },
+  {
+   "name": "Rosa Weller",
+   "email": "accounts@redfernbooksandco.test",
+   "org": "Redfern Books & Co"
+  },
+  {
+   "name": "Rosa Jansen",
+   "email": "accounts@saltmarshhotelgroup.test",
+   "org": "Saltmarsh Hotel Group"
+  },
+  {
+   "name": "Xenia Rahman",
+   "email": "accounts@thornburycafeltd.test",
+   "org": "Thornbury Cafe Ltd"
+  },
+  {
+   "name": "Kaito Gallo",
+   "email": "accounts@ashgrovebakeryandco.test",
+   "org": "Ashgrove Bakery & Co"
+  },
+  {
+   "name": "Ben Castillo",
+   "email": "accounts@birchfieldfloristgroup.test",
+   "org": "Birchfield Florist Group"
+  },
+  {
+   "name": "Yusuf Eriksen",
+   "email": "accounts@copperlinegarageltd.test",
+   "org": "Copperline Garage Ltd"
+  },
+  {
+   "name": "Wes Novak",
+   "email": "accounts@driftwoodbuildersandco.test",
+   "org": "Driftwood Builders & Co"
+  },
+  {
+   "name": "Rosa Brennan",
+   "email": "accounts@elmsteadgymgroup.test",
+   "org": "Elmstead Gym Group"
+  },
+  {
+   "name": "Ben Jansen",
+   "email": "accounts@foxhollowstudioltd.test",
+   "org": "Foxhollow Studio Ltd"
+  },
+  {
+   "name": "Vera Dahl",
+   "email": "accounts@greystoneclinicandco.test",
+   "org": "Greystone Clinic & Co"
+  },
+  {
+   "name": "Hugo Fontaine",
+   "email": "accounts@harrowgatebooksgroup.test",
+   "org": "Harrowgate Books Group"
+  },
+  {
+   "name": "Zoe Novak",
+   "email": "accounts@ironbridgehotelltd.test",
+   "org": "Ironbridge Hotel Ltd"
+  },
+  {
+   "name": "Dmitri Moreau",
+   "email": "accounts@junipercafeandco.test",
+   "org": "Juniper Cafe & Co"
+  },
+  {
+   "name": "Lena Jansen",
+   "email": "accounts@kestrelbakerygroup.test",
+   "org": "Kestrel Bakery Group"
+  },
+  {
+   "name": "Kaito Ivers",
+   "email": "accounts@larkspurfloristltd.test",
+   "org": "Larkspur Florist Ltd"
+  },
+  {
+   "name": "Vera Rahman",
+   "email": "accounts@millbrookgarageandco.test",
+   "org": "Millbrook Garage & Co"
+  },
+  {
+   "name": "Ines Brennan",
+   "email": "accounts@northgatebuildersgroup.test",
+   "org": "Northgate Builders Group"
+  },
+  {
+   "name": "Nadia Tanaka",
+   "email": "accounts@oakhavengymltd.test",
+   "org": "Oakhaven Gym Ltd"
+  },
+  {
+   "name": "Ben Weller",
+   "email": "accounts@pinecreststudioandco.test",
+   "org": "Pinecrest Studio & Co"
+  },
+  {
+   "name": "Xenia Yilmaz",
+   "email": "accounts@quarrystoneclinicgroup.test",
+   "org": "Quarrystone Clinic Group"
+  },
+  {
+   "name": "Kaito Tanaka",
+   "email": "accounts@redfernbooksltd.test",
+   "org": "Redfern Books Ltd"
+  },
+  {
+   "name": "Jonas Varga",
+   "email": "accounts@saltmarshhotelandco.test",
+   "org": "Saltmarsh Hotel & Co"
+  },
+  {
+   "name": "Elena Gallo",
+   "email": "accounts@thornburycafegroup.test",
+   "org": "Thornbury Cafe Group"
+  },
+  {
+   "name": "Yusuf Brennan",
+   "email": "accounts@driftwoodbuilders.test",
+   "org": "Driftwood Builders (Old account)"
+  }
+ ],
+ "files": [
+  {
+   "name": "Saltmarsh_supply_contract_DRAFT.pdf",
+   "size": "631 KB"
+  },
+  {
+   "name": "Saltmarsh_supply_contract_SIGNED.pdf",
+   "size": "190 KB"
+  },
+  {
+   "name": "Saltmarsh_Hotel_Group_contract_SIGNED.pdf",
+   "size": "318 KB"
+  },
+  {
+   "name": "Weekend_rota_January.xlsx",
+   "size": "450 KB"
+  },
+  {
+   "name": "Weekend_rota_December.xlsx",
+   "size": "373 KB"
+  },
+  {
+   "name": "Depot_floor_plan.pdf",
+   "size": "533 KB"
+  },
+  {
+   "name": "Racking_bays_14-22.png",
+   "size": "778 KB"
+  },
+  {
+   "name": "Q1_warehouse_budget.xlsx",
+   "size": "431 KB"
+  },
+  {
+   "name": "Holiday_hours_notice.docx",
+   "size": "803 KB"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m-copperline",
+   "folder": "inbox",
+   "from": {
+    "name": "Sami Moreau (Copperline Garage)",
+    "email": "accounts@copperlinegarage.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-55120 - urgent restock",
+   "body": "Hi Sam,\n\nPlease find our order PO-55120 attached:\n\n  20 x Cordless drill 18V (HM-TOO-107)\n  10 x Junction box (HM-ELE-118)\n  6 x Spirit level 60cm (HM-TOO-106)\n\nWe need these on site in Bath by Wednesday if at all possible; two of our bays are down.\n\nThanks,\nSami Moreau\nCopperline Garage",
+   "date": "2026-12-14T08:31:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [
+    {
+     "name": "PO-55120.pdf",
+     "size": "58 KB"
+    }
+   ],
+   "threadId": "m-copperline",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-dmitri-expenses",
+   "folder": "inbox",
+   "from": {
+    "name": "Dmitri Castillo",
+    "email": "dmitri.castillo@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Expense claims portal down until Wednesday",
+   "body": "Hi all,\n\nThe expense claims portal is down for maintenance until Wednesday morning. Keep your receipts and submit them after that.\n\nDmitri",
+   "date": "2026-12-14T08:05:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-dmitri-expenses",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-phish",
+   "folder": "inbox",
+   "from": {
+    "name": "Halden & Moss IT Service Desk",
+    "email": "it-servicedesk@haldenmoss-secure.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "ACTION REQUIRED: Your password expires today",
+   "body": "Dear user,\n\nYour Halden & Moss mailbox password EXPIRES TODAY at 17:00. After this time your mailbox will be suspended and incoming mail will be rejected.\n\nTo keep your current password, verify your account within 4 hours:\n\n[[Verify my password now]]\n\nFailure to verify will result in permanent loss of email data.\n\nIT Service Desk\nHalden & Moss Supply\nThis is an automated message, do not reply.",
+   "date": "2026-12-14T07:58:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-phish",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-pellham-news-51",
+   "folder": "inbox",
+   "from": {
+    "name": "Pellham Supplies",
+    "email": "news@pellhamsupplies.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Pellham Supplies Weekly - issue 51",
+   "body": "PELLHAM SUPPLIES WEEKLY - issue 51\n\nThis week: winter safety kit offers, new hi-vis lines, and our Christmas opening hours.\n\n- 15% off Hard hats and Hi-vis vests for trade accounts\n- Wall plug 6mm back in stock\n- Last orders for Christmas delivery: 18 December\n\nYou are receiving this because you have a trade account with Pellham Supplies.\nUnsubscribe | Manage preferences",
+   "date": "2026-12-14T06:00:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-pellham-news-51",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-juniper",
+   "folder": "inbox",
+   "from": {
+    "name": "Elena Lindqvist (Juniper Cafe)",
+    "email": "accounts@junipercafe.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Christmas order - confirmation needed",
+   "body": "Hi Sam,\n\nCould you confirm our Christmas order will arrive before we close on 23 December? It's 4 x LED bulb E27 and 2 x Socket double for the new counter.\n\nMerry Christmas to the team!\nElena Lindqvist\nJuniper Cafe, Glasgow",
+   "date": "2026-12-13T19:05:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-juniper",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-cable-out",
+   "folder": "inbox",
+   "from": {
+    "name": "Ines Eriksen",
+    "email": "ines.eriksen@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Stock alert: Cable 2.5mm 50m out of stock",
+   "body": "Hi Sam,\n\nWe're out of Cable 2.5mm 50m (HM-ELE-115) and have three open orders waiting on it. Brightwell say next delivery is 18 December.\n\nShould I tell the customers or wait?\n\nInes Eriksen\nWarehouse",
+   "date": "2026-12-13T08:15:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-urgent"
+   ],
+   "attachments": [],
+   "threadId": "m-cable-out",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-spam-3",
+   "folder": "spam",
+   "from": {
+    "name": "SEO Experts",
+    "email": "hello@rank1-seo.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Get halden-moss to page 1 of Google",
+   "body": "We noticed your website is not ranking.",
+   "date": "2026-12-12T16:45:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-spam-3",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-rollout",
+   "folder": "inbox",
+   "from": {
+    "name": "Wes Ueda",
+    "email": "wes.ueda@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Warehouse system rollout - can we meet Thursday?",
+   "body": "Hi Sam,\n\nWe are ready to plan the go-live for the new warehouse management system at the Leeds depot. I'd like an hour with you to go through the cut-over plan and the training schedule for the pickers.\n\nHow about Thursday 17 December at 2pm, in Meeting Room 1? Xenia and Greta will join from my team. I've sent a calendar invite.\n\nCheers,\nWes Ueda\nEngineering Manager",
+   "date": "2026-12-12T16:20:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-team"
+   ],
+   "attachments": [],
+   "threadId": "m-rollout",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-05",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Ines Eriksen",
+     "email": "ines.eriksen@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Re: Stock alert: Fuse 13A out of stock",
+   "body": "Thanks Ines, please book the Monday delivery.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-12T16:16:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-05",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-saltmarsh",
+   "folder": "spam",
+   "from": {
+    "name": "Ines Varga (Saltmarsh Hotel)",
+    "email": "accounts@saltmarshhotel.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Re: Delivery window for 16 December",
+   "body": "Hi Sam,\n\nThanks for the update. A delivery between 07:00 and 09:00 on Wednesday 16 December is fine for us; please send the driver to the service entrance on Harbour Road, not the main door.\n\nKind regards,\nInes Varga\nSaltmarsh Hotel, Exeter",
+   "date": "2026-12-12T13:48:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-saltmarsh",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-09",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Ben Abbott",
+     "email": "ben.abbott@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Stock valuation report",
+   "body": "Hi Ben,\n\nI'll ask Ines to run the valuation report on the 22nd.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-12T11:52:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-09",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-close-3",
+   "folder": "inbox",
+   "from": {
+    "name": "Dmitri Castillo",
+    "email": "dmitri.castillo@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Month-end close: final checklist",
+   "body": "Hi Sam,\n\nAttached is the final checklist for the December close. The warehouse items are on page 2.\n\nDmitri Castillo\nFinance Manager",
+   "date": "2026-12-12T10:05:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-finance"
+   ],
+   "attachments": [
+    {
+     "name": "Dec_close_checklist.xlsx",
+     "size": "36 KB"
+    }
+   ],
+   "threadId": "m-close-3",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-greystone",
+   "folder": "inbox",
+   "from": {
+    "name": "Yusuf Ivers (Greystone Clinic)",
+    "email": "accounts@greystoneclinic.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order received - PO-60218",
+   "body": "Hi Sam,\n\nJust confirming we placed PO-60218 this morning: 30 x Safety glasses and 30 x Work gloves L for the Aberdeen clinic.\n\nRegards,\nYusuf Ivers\nGreystone Clinic",
+   "date": "2026-12-12T09:44:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-greystone",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-rack-3",
+   "folder": "inbox",
+   "from": {
+    "name": "Vera Haddad",
+    "email": "vera.haddad@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [
+    {
+     "name": "Vera Yilmaz",
+     "email": "vera.yilmaz@haldenmoss.test"
+    },
+    {
+     "name": "Milo Ivers",
+     "email": "milo.ivers@haldenmoss.test"
+    },
+    {
+     "name": "Ines Eriksen",
+     "email": "ines.eriksen@haldenmoss.test"
+    }
+   ],
+   "bcc": [],
+   "subject": "Re: Pallet racking delivery - Leeds depot",
+   "body": "Hi Sam,\n\nThe installers can do Thursday at 8am or Friday at 1pm. I've copied Ines as she'll be on shift to sign for the delivery.\n\nWhich one works for you? I need to tell them by Tuesday.\n\nVera\n\n> Thursday or Friday this week would suit me. Can you check with the installers which they prefer?",
+   "date": "2026-12-11T14:15:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "t-racking",
+   "inReplyTo": "m-rack-2",
+   "answered": false
+  },
+  {
+   "id": "m-sent-02",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Dmitri Castillo",
+     "email": "dmitri.castillo@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Re: Month-end close timetable - December",
+   "body": "Hi Dmitri,\n\nNoted, the depot will post everything by the 21st.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-11T13:14:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-02",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-rota",
+   "folder": "inbox",
+   "from": {
+    "name": "Yusuf Fontaine",
+    "email": "yusuf.fontaine@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Weekend cover rota for January?",
+   "body": "Hi Sam,\n\nCould you send me the updated weekend cover rota for January when it's ready? I need to tell the support team who's on call.\n\nThanks,\nYusuf Fontaine\nSupport Manager",
+   "date": "2026-12-11T12:30:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-rota",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-inv-ironbridge",
+   "folder": "inbox",
+   "from": {
+    "name": "Quinn Dahl (Ironbridge Hotel)",
+    "email": "accounts@ironbridgehotel.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Invoice INV-20431 - payment query",
+   "body": "Hi Sam,\n\nWe have received invoice INV-20431 for £1,284.60 (40 x Hi-vis vest, 12 x Hard hat), delivered to our Aberdeen site on 2 December.\n\nOur goods-in sheet shows the hard hats were two short on delivery. Before I release payment, could you confirm whether a credit note will follow, or whether the invoice has already been settled from our side? Our finance system shows a pending transfer but I can't see a remittance.\n\nThe invoice is attached for reference.\n\nKind regards,\nQuinn Dahl\nAccounts, Ironbridge Hotel, Aberdeen",
+   "date": "2026-12-11T10:42:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [
+    {
+     "name": "INV-20431.pdf",
+     "size": "84 KB"
+    }
+   ],
+   "threadId": "m-inv-ironbridge",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-spam-0",
+   "folder": "spam",
+   "from": {
+    "name": "Prize Desk",
+    "email": "winner@luckydraw-uk.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "You have WON a £500 gift card",
+   "body": "Click to claim your prize before midnight!",
+   "date": "2026-12-11T10:12:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-spam-0",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-alarm-new",
+   "folder": "inbox",
+   "from": {
+    "name": "Vera Yilmaz",
+    "email": "vera.yilmaz@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Depot alarm code - updated",
+   "body": "Hi Sam,\n\nSecurity asked us to rotate the code again after the contractor visit. From Saturday 12 December the alarm code for the Leeds depot side door is 8236.\n\nThe old code stops working on Saturday morning.\n\nVera Yilmaz\nWarehouse",
+   "date": "2026-12-10T17:31:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-alarm-new",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-spam-1",
+   "folder": "spam",
+   "from": {
+    "name": "Crypto Growth",
+    "email": "invest@fastcoin-returns.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Turn £250 into £9,000 this month",
+   "body": "Our AI trading bot guarantees returns.",
+   "date": "2026-12-10T16:35:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-spam-1",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-c3",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sami Petrov (Thornbury Cafe)",
+     "email": "accounts@thornburycafe.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Your order with Halden & Moss",
+   "body": "Dear Sami,\n\nThanks for your order. It will be dispatched within two working days.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-10T16:18:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-c3",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-01",
+   "folder": "inbox",
+   "from": {
+    "name": "Hugo Yilmaz (Birchfield Florist)",
+    "email": "accounts@birchfieldflorist.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61062",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61062 will be delivered? We placed it on 2 December and haven't had a dispatch note yet.\n\n  25 x Rivet 4.8 (HM-FAS-104)\n\nKind regards,\nHugo Yilmaz\nBirchfield Florist",
+   "date": "2026-12-10T15:51:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-01",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-inv-ironbridge-ltd",
+   "folder": "inbox",
+   "from": {
+    "name": "Zoe Novak (Ironbridge Hotel Ltd)",
+    "email": "accounts@ironbridgehotelltd.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Invoice INV-20413 - payment query",
+   "body": "Hello Sam,\n\nQuick one on invoice INV-20413 (£642.10, 8 x Ear defenders). Our PO number is missing from the invoice, so our system has put it on hold.\n\nCould you reissue it with PO IH-5521 on it?\n\nThanks,\nZoe Novak\nIronbridge Hotel Ltd, Aberdeen",
+   "date": "2026-12-10T15:05:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [
+    {
+     "name": "INV-20413.pdf",
+     "size": "79 KB"
+    }
+   ],
+   "threadId": "m-inv-ironbridge-ltd",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sup-03",
+   "folder": "archive",
+   "from": {
+    "name": "Brightwell Trading",
+    "email": "orders@brightwelltrading.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Racking installation team confirmed",
+   "body": "Dear Sam,\n\nOur installation team is confirmed for the Leeds depot. Please confirm the slot with your warehouse lead.\n\nRegards,\nBrightwell Trading",
+   "date": "2026-12-10T13:46:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-suppliers"
+   ],
+   "attachments": [],
+   "threadId": "m-sup-03",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-17",
+   "folder": "archive",
+   "from": {
+    "name": "Ben Abbott",
+    "email": "ben.abbott@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Updated org chart",
+   "body": "Hi all,\n\nThe updated org chart is on the intranet. Please check your details.\n\nBen Abbott\nFinance",
+   "date": "2026-12-10T11:15:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-team"
+   ],
+   "attachments": [],
+   "threadId": "m-int-17",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-kestrel",
+   "folder": "inbox",
+   "from": {
+    "name": "Priya Abbott (Kestrel Bakery)",
+    "email": "accounts@kestrelbakery.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Complaint: damaged delivery on 9 December",
+   "body": "Dear Sam,\n\nTwo of the five Brush packs delivered on 9 December arrived with the boxes crushed and the brushes bent. Photos are attached.\n\nWe'd like a replacement, not a refund. Please let me know when one can be sent.\n\nPriya Abbott\nKestrel Bakery, Bristol",
+   "date": "2026-12-10T08:20:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers",
+    "L-urgent"
+   ],
+   "attachments": [
+    {
+     "name": "damaged_1.jpg",
+     "size": "1.4 MB"
+    },
+    {
+     "name": "damaged_2.jpg",
+     "size": "1.2 MB"
+    }
+   ],
+   "threadId": "m-kestrel",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-close-ben",
+   "folder": "inbox",
+   "from": {
+    "name": "Ben Abbott",
+    "email": "ben.abbott@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Month-end close - stock valuation",
+   "body": "Hi Sam,\n\nFor the close I need the stock valuation report from the WMS by 23 December. Can someone in the warehouse run it?\n\nBen Abbott\nFinance",
+   "date": "2026-12-09T16:40:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-finance"
+   ],
+   "attachments": [],
+   "threadId": "m-close-ben",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-06",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Greta Varga",
+     "email": "greta.varga@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Laptop for new starter",
+   "body": "Hi Greta,\n\nCould IT set up a laptop for the new warehouse associate starting 4 January?\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-09T12:08:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-06",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-rack-2",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Vera Haddad",
+     "email": "vera.haddad@haldenmoss.test"
+    }
+   ],
+   "cc": [
+    {
+     "name": "Vera Yilmaz",
+     "email": "vera.yilmaz@haldenmoss.test"
+    },
+    {
+     "name": "Milo Ivers",
+     "email": "milo.ivers@haldenmoss.test"
+    }
+   ],
+   "bcc": [],
+   "subject": "Re: Pallet racking delivery - Leeds depot",
+   "body": "Hi Vera,\n\nThanks. Thursday or Friday this week would suit me. Can you check with the installers which they prefer?\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-09T11:02:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "t-racking",
+   "inReplyTo": "m-rack-1",
+   "answered": false
+  },
+  {
+   "id": "m-copperline-co",
+   "folder": "inbox",
+   "from": {
+    "name": "Kaito Dahl (Copperline Garage & Co)",
+    "email": "accounts@copperlinegarageandco.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-55102",
+   "body": "Hello,\n\nOrder PO-55102 attached: 50 x Wall plug 6mm, 10 x Rivet 4.8. No rush, standard delivery to Cardiff is fine.\n\nKaito Dahl\nCopperline Garage & Co",
+   "date": "2026-12-09T09:02:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [
+    {
+     "name": "PO-55102.pdf",
+     "size": "41 KB"
+    }
+   ],
+   "threadId": "m-copperline-co",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-rack-1",
+   "folder": "archive",
+   "from": {
+    "name": "Vera Haddad",
+    "email": "vera.haddad@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [
+    {
+     "name": "Vera Yilmaz",
+     "email": "vera.yilmaz@haldenmoss.test"
+    },
+    {
+     "name": "Milo Ivers",
+     "email": "milo.ivers@haldenmoss.test"
+    }
+   ],
+   "bcc": [],
+   "subject": "Pallet racking delivery - Leeds depot",
+   "body": "Hi Sam,\n\nBrightwell have confirmed the new pallet racking (bays 14 to 22) ships this week. We need a two-hour slot for the installers and the aisle has to be clear the evening before.\n\nCan you pick a day?\n\nVera Haddad\nWarehouse Lead",
+   "date": "2026-12-09T08:47:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "t-racking",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-close-2",
+   "folder": "inbox",
+   "from": {
+    "name": "Dmitri Castillo",
+    "email": "dmitri.castillo@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Re: Month-end close - accruals deadline",
+   "body": "Sam,\n\nOne change: accruals are now locked on 5 January, not the 4th, because of the bank holiday. Everything else stands.\n\nDmitri",
+   "date": "2026-12-08T14:02:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-finance"
+   ],
+   "attachments": [],
+   "threadId": "t-close",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "d-racking",
+   "folder": "drafts",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Oskar Silva",
+     "email": "oskar.silva@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Re: Racking quote from Brightwell",
+   "body": "Hi Oskar,\n\nThanks for pulling the quote together.",
+   "date": "2026-12-08T11:40:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "t-quote",
+   "inReplyTo": "m-oskar-quote",
+   "answered": false
+  },
+  {
+   "id": "m-oskar-quote",
+   "folder": "inbox",
+   "from": {
+    "name": "Oskar Silva",
+    "email": "oskar.silva@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Racking quote from Brightwell",
+   "body": "Hi Sam,\n\nBrightwell's quote for the extra racking is attached: £18,420 for nine bays including installation. That's 6% below last year's price list.\n\nIf you're happy I'll raise the PO today. Can you approve?\n\nOskar Silva\nSales Lead",
+   "date": "2026-12-08T10:12:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [
+    {
+     "name": "Brightwell_racking_quote.pdf",
+     "size": "212 KB"
+    }
+   ],
+   "threadId": "t-quote",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-spam-2",
+   "folder": "spam",
+   "from": {
+    "name": "Parcel Notice",
+    "email": "tracking@parcel-redelivery.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Your parcel could not be delivered",
+   "body": "Pay a £1.99 redelivery fee to reschedule.",
+   "date": "2026-12-07T17:00:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-spam-2",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sup-04",
+   "folder": "archive",
+   "from": {
+    "name": "Pellham Supplies",
+    "email": "orders@pellhamsupplies.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery delayed: order PS-2291",
+   "body": "Dear Sam,\n\nOrder PS-2291 (Hi-vis vests) is delayed by two days because of weather.\n\nRegards,\nPellham Supplies",
+   "date": "2026-12-07T12:05:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-suppliers"
+   ],
+   "attachments": [],
+   "threadId": "m-sup-04",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-kestrel-ltd",
+   "folder": "inbox",
+   "from": {
+    "name": "Quinn Castillo (Kestrel Bakery Ltd)",
+    "email": "accounts@kestrelbakeryltd.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery note for order KB-883",
+   "body": "Hi,\n\nCould you resend the delivery note for order KB-883? Our copy was lost.\n\nQuinn Castillo\nKestrel Bakery Ltd, Glasgow",
+   "date": "2026-12-07T11:11:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-kestrel-ltd",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-party",
+   "folder": "inbox",
+   "from": {
+    "name": "Lena Lindqvist",
+    "email": "lena.lindqvist@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "All staff",
+     "email": "allstaff@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Holiday party - Friday 18 December",
+   "body": "Hello everyone,\n\nThe Halden & Moss holiday party is on Friday 18 December from 18:00 at The Corn Exchange, Leeds. Food from 18:30, music until 22:00.\n\nPlease accept the calendar invite so we can give the caterers numbers by Wednesday. Partners are welcome; let me know dietary needs.\n\nLena Lindqvist\nHR Lead",
+   "date": "2026-12-07T09:30:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-team"
+   ],
+   "attachments": [],
+   "threadId": "m-party",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-11",
+   "folder": "inbox",
+   "from": {
+    "name": "Rosa Haddad (Quarrystone Clinic)",
+    "email": "accounts@quarrystoneclinic.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Rake",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  5 x Rake (HM-GAR-128)\n\nMany thanks,\nRosa Haddad\nQuarrystone Clinic, Oxford",
+   "date": "2026-12-07T09:13:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-11",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-pellham-news-50",
+   "folder": "inbox",
+   "from": {
+    "name": "Pellham Supplies",
+    "email": "news@pellhamsupplies.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Pellham Supplies Weekly - issue 50",
+   "body": "PELLHAM SUPPLIES WEEKLY - issue 50\n\nThis week: winter safety kit offers, new hi-vis lines, and our Christmas opening hours.\n\n- 15% off Hard hats and Hi-vis vests for trade accounts\n- Wall plug 6mm back in stock\n- Last orders for Christmas delivery: 18 December\n\nYou are receiving this because you have a trade account with Pellham Supplies.\nUnsubscribe | Manage preferences",
+   "date": "2026-12-07T06:00:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-pellham-news-50",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sup-01",
+   "folder": "inbox",
+   "from": {
+    "name": "Brightwell Trading",
+    "email": "orders@brightwelltrading.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Backorder update: Cable 2.5mm 50m",
+   "body": "Dear Sam,\n\nCable 2.5mm 50m remains on backorder. Revised date: 18 December.\n\nRegards,\nBrightwell Trading",
+   "date": "2026-12-06T12:04:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-suppliers"
+   ],
+   "attachments": [],
+   "threadId": "m-sup-01",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-08",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Vera Haddad",
+     "email": "vera.haddad@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Racking labels",
+   "body": "Hi Vera,\n\nCan we relabel bays 14 to 22 once the new racking is in?\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-05T16:00:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-08",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-08",
+   "folder": "archive",
+   "from": {
+    "name": "Ben Kowalski",
+    "email": "ben.kowalski@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Secret Santa: names drawn",
+   "body": "Hi everyone,\n\nNames are drawn! Check your envelope on your desk. Budget is £15. Gifts under the tree by Friday 18th.\n\nBen Kowalski\nHR",
+   "date": "2026-12-05T12:52:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-08",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "d-lunch",
+   "folder": "drafts",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [],
+   "cc": [],
+   "bcc": [],
+   "subject": "Team lunch before Christmas",
+   "body": "Hi all,\n\nHow about a team lunch on",
+   "date": "2026-12-04T15:22:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "d-lunch",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-spam-4",
+   "folder": "spam",
+   "from": {
+    "name": "Office Supplies Direct",
+    "email": "deals@cheap-toner.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Toner at 80% off - today only",
+   "body": "Bulk toner cartridges at clearance prices.",
+   "date": "2026-12-04T09:37:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-spam-4",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-van",
+   "folder": "archive",
+   "from": {
+    "name": "Milo Ivers",
+    "email": "milo.ivers@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Van 3 failed its inspection",
+   "body": "Sam,\n\nVan 3 failed the brake test this morning. It's off the road until the garage can fit it in, probably Thursday. I've moved its routes to van 1 and 2.\n\nMilo",
+   "date": "2026-12-04T07:40:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-urgent"
+   ],
+   "attachments": [],
+   "threadId": "m-van",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-pellham-price",
+   "folder": "inbox",
+   "from": {
+    "name": "Pellham Supplies Orders",
+    "email": "orders@pellhamsupplies.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Pellham Supplies: price changes from 1 January 2027",
+   "body": "Dear Sam Rivera,\n\nPrices for Safety and Paint lines change from 1 January 2027 (average +3.5%). The new trade price list is attached.\n\nOrders placed before 31 December are honoured at current prices.\n\nPellham Supplies, Trade Accounts",
+   "date": "2026-12-03T10:00:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-suppliers"
+   ],
+   "attachments": [
+    {
+     "name": "Pellham_price_list_2027.pdf",
+     "size": "640 KB"
+    }
+   ],
+   "threadId": "m-pellham-price",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-04",
+   "folder": "inbox",
+   "from": {
+    "name": "Ines Rahman (Foxhollow Studio)",
+    "email": "accounts@foxhollowstudio.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61088",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61088 will be delivered? We placed it on 8 December and haven't had a dispatch note yet.\n\n  25 x Fuse 13A (HM-ELE-119)\n  10 x LED bulb E27 (HM-ELE-117)\n\nKind regards,\nInes Rahman\nFoxhollow Studio",
+   "date": "2026-12-03T09:51:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-ord-04",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-10",
+   "folder": "inbox",
+   "from": {
+    "name": "Vera Yilmaz",
+    "email": "vera.yilmaz@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Pick rates after the new layout",
+   "body": "Hi Sam,\n\nSince we moved fasteners closer to dispatch, average pick time per line is down from 48s to 41s.\n\nVera Yilmaz\nWarehouse",
+   "date": "2026-12-03T09:43:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-10",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-01",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Oskar Silva",
+     "email": "oskar.silva@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Re: Juniper Cafe account",
+   "body": "Hi Oskar,\n\nYes, please extend their credit terms to 30 days.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-03T09:25:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-01",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-07",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Yusuf Zeller",
+     "email": "yusuf.zeller@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Re: Driftwood Builders duplicate account",
+   "body": "Hi Yusuf,\n\nPlease merge the old Driftwood account into the new one.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-02T13:24:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-07",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-close-1",
+   "folder": "inbox",
+   "from": {
+    "name": "Dmitri Castillo",
+    "email": "dmitri.castillo@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Month-end close timetable - December",
+   "body": "Hi Sam,\n\nHere's the December close timetable:\n  - 21 Dec: final goods-in posted\n  - 23 Dec: stock valuation from the warehouse\n  - 4 Jan: accruals locked\n  - 6 Jan: management accounts out\n\nPlease make sure the depot posts everything by the 21st.\n\nDmitri Castillo\nFinance Manager",
+   "date": "2026-12-02T09:15:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-finance"
+   ],
+   "attachments": [],
+   "threadId": "t-close",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-02",
+   "folder": "archive",
+   "from": {
+    "name": "Ines Eriksen",
+    "email": "ines.eriksen@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Leave request approved",
+   "body": "Hi Sam,\n\nYour leave request for 29 to 31 December has been approved. Enjoy the break!\n\nInes Eriksen\nWarehouse",
+   "date": "2026-12-01T14:52:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-02",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-c2",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Yusuf Eriksen (Millbrook Garage)",
+     "email": "accounts@millbrookgarage.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Your order with Halden & Moss",
+   "body": "Dear Yusuf,\n\nThanks for your order. It will be dispatched within two working days.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-12-01T12:16:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-c2",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-07",
+   "folder": "inbox",
+   "from": {
+    "name": "Yusuf Eriksen (Millbrook Garage)",
+    "email": "accounts@millbrookgarage.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61134",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61134 will be delivered? We placed it on 4 December and haven't had a dispatch note yet.\n\n  10 x Masonry paint 10L (HM-PAI-112)\n  2 x Wall plug 6mm (HM-FAS-102)\n  40 x Planter large (HM-GAR-129)\n\nKind regards,\nYusuf Eriksen\nMillbrook Garage",
+   "date": "2026-12-01T10:47:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-07",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-it-real",
+   "folder": "inbox",
+   "from": {
+    "name": "Greta Varga",
+    "email": "greta.varga@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Reminder: IT will never ask for your password",
+   "body": "Hi all,\n\nA reminder before the holidays: the IT team will never email you a link asking you to confirm or \"verify\" your password. Password changes only happen through the Windows sign-in screen.\n\nIf you get an email like that, use \"Report phishing\" in the mail menu and then delete it.\n\nThanks,\nGreta Varga\nEngineering Lead",
+   "date": "2026-12-01T09:00:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-it-real",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-01",
+   "folder": "inbox",
+   "from": {
+    "name": "Sami Gallo",
+    "email": "sami.gallo@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Parking at Wharf Lane over Christmas",
+   "body": "Hello,\n\nThe car park at Wharf Lane will be closed from 24 December to 2 January for resurfacing. Please use the NCP on Dock Street; keep your receipts.\n\nSami Gallo\nSupport",
+   "date": "2026-11-30T11:46:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-team"
+   ],
+   "attachments": [],
+   "threadId": "m-int-01",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-c0",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Umar Petrov (Ashgrove Bakery)",
+     "email": "accounts@ashgrovebakery.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Your order with Halden & Moss",
+   "body": "Dear Umar,\n\nThanks for your order. It will be dispatched within two working days.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-11-30T09:07:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-c0",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-pellham-news-49",
+   "folder": "inbox",
+   "from": {
+    "name": "Pellham Supplies",
+    "email": "news@pellhamsupplies.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Pellham Supplies Weekly - issue 49",
+   "body": "PELLHAM SUPPLIES WEEKLY - issue 49\n\nThis week: winter safety kit offers, new hi-vis lines, and our Christmas opening hours.\n\n- 15% off Hard hats and Hi-vis vests for trade accounts\n- Wall plug 6mm back in stock\n- Last orders for Christmas delivery: 18 December\n\nYou are receiving this because you have a trade account with Pellham Supplies.\nUnsubscribe | Manage preferences",
+   "date": "2026-11-30T06:00:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-pellham-news-49",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-03",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Lena Lindqvist",
+     "email": "lena.lindqvist@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Re: Leave request",
+   "body": "Thanks Lena!\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-11-28T14:12:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-03",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-00",
+   "folder": "inbox",
+   "from": {
+    "name": "Ben Abbott",
+    "email": "ben.abbott@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Fire drill on Wednesday at 11:00",
+   "body": "Hi all,\n\nThere will be a fire drill at Wharf Lane on Wednesday at 11:00. Please leave by the nearest exit and meet in the car park opposite.\n\nBen Abbott\nFinance",
+   "date": "2026-11-28T10:11:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-team"
+   ],
+   "attachments": [],
+   "threadId": "m-int-00",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-17",
+   "folder": "inbox",
+   "from": {
+    "name": "Dmitri Brennan (Elmstead Gym Ltd)",
+    "email": "accounts@elmsteadgymltd.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Compost 50L",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  10 x Compost 50L (HM-GAR-127)\n\nMany thanks,\nDmitri Brennan\nElmstead Gym Ltd, Aberdeen",
+   "date": "2026-11-27T17:42:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-ord-17",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-14",
+   "folder": "archive",
+   "from": {
+    "name": "Ben Abbott",
+    "email": "ben.abbott@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Holiday opening hours for customers",
+   "body": "Hi Sam,\n\nDraft customer notice for the holiday hours below; can you check it before I send it?\n\nClosed 25 to 28 December and 1 January. Open 9 to 3 on the other days.\n\nBen Abbott\nFinance",
+   "date": "2026-11-27T17:30:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-14",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-11",
+   "folder": "archive",
+   "from": {
+    "name": "Xenia Haddad",
+    "email": "xenia.haddad@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Can you cover the 7am briefing Tuesday?",
+   "body": "Hi Sam,\n\nI'm at the dentist first thing on Tuesday; could you run the 7am driver briefing?\n\nXenia Haddad\nSupport",
+   "date": "2026-11-27T17:00:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-team"
+   ],
+   "attachments": [],
+   "threadId": "m-int-11",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-18",
+   "folder": "inbox",
+   "from": {
+    "name": "Milo Abbott (Greystone Clinic Group)",
+    "email": "accounts@greystoneclinicgroup.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61335",
+   "body": "Hi Sam,\n\nPlease process the following order for Greystone Clinic Group, Derry:\n\n  40 x Planter large (HM-GAR-129)\n  20 x Brush pack (HM-PAI-114)\n\nDelivery to our usual address. Invoice to accounts@greystoneclinicgroup.test.\n\nThanks,\nMilo Abbott\nGreystone Clinic Group",
+   "date": "2026-11-27T15:34:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [
+    {
+     "name": "PO-61335.pdf",
+     "size": "48 KB"
+    }
+   ],
+   "threadId": "m-ord-18",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-04",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Wes Ueda",
+     "email": "wes.ueda@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "WMS training dates",
+   "body": "Hi Wes,\n\nThe pickers can do training on 5 and 6 January.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-11-27T10:54:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-04",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-arc-3",
+   "folder": "archive",
+   "from": {
+    "name": "Umar Dahl",
+    "email": "umar.dahl@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Price check for Umar's quote",
+   "body": "Hi Sam,\n\nFollowing up on price check for umar's quote. All sorted on our side; nothing more needed from you.\n\nUmar Dahl",
+   "date": "2026-11-27T10:21:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-arc-3",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-13",
+   "folder": "inbox",
+   "from": {
+    "name": "Sami Petrov (Thornbury Cafe)",
+    "email": "accounts@thornburycafe.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61238",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61238 will be delivered? We placed it on 3 December and haven't had a dispatch note yet.\n\n  12 x Utility knife (HM-TOO-108)\n  4 x Cordless drill 18V (HM-TOO-107)\n\nKind regards,\nSami Petrov\nThornbury Cafe",
+   "date": "2026-11-26T15:39:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-13",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-15",
+   "folder": "inbox",
+   "from": {
+    "name": "Oskar Ueda",
+    "email": "oskar.ueda@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Training budget 2027",
+   "body": "Hi Sam,\n\nPlease send your team's training requests for 2027 by 8 January.\n\nOskar Ueda\nHR",
+   "date": "2026-11-26T12:41:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-15",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-20",
+   "folder": "inbox",
+   "from": {
+    "name": "Ben Brennan (Juniper Cafe Group)",
+    "email": "accounts@junipercafegroup.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Secateurs",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  25 x Secateurs (HM-GAR-126)\n  20 x Wall plug 6mm (HM-FAS-102)\n\nMany thanks,\nBen Brennan\nJuniper Cafe Group, Oxford",
+   "date": "2026-11-26T12:34:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-20",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-13",
+   "folder": "inbox",
+   "from": {
+    "name": "Greta Varga",
+    "email": "greta.varga@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Returns backlog cleared",
+   "body": "Hi Sam,\n\nThe returns backlog is clear as of this afternoon. 63 items processed this week.\n\nGreta Varga\nEngineering",
+   "date": "2026-11-26T10:50:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-13",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-fuse-out",
+   "folder": "archive",
+   "from": {
+    "name": "Ines Eriksen",
+    "email": "ines.eriksen@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Stock alert: Fuse 13A out of stock",
+   "body": "Fuse 13A (HM-ELE-119) is at zero. Kerrow can deliver 400 on Monday.\n\nInes",
+   "date": "2026-11-26T09:12:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-urgent",
+    "L-suppliers"
+   ],
+   "attachments": [],
+   "threadId": "m-fuse-out",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-pellham-news-48",
+   "folder": "inbox",
+   "from": {
+    "name": "Pellham Supplies",
+    "email": "news@pellhamsupplies.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Pellham Supplies Weekly - issue 48",
+   "body": "PELLHAM SUPPLIES WEEKLY - issue 48\n\nThis week: winter safety kit offers, new hi-vis lines, and our Christmas opening hours.\n\n- 15% off Hard hats and Hi-vis vests for trade accounts\n- Wall plug 6mm back in stock\n- Last orders for Christmas delivery: 18 December\n\nYou are receiving this because you have a trade account with Pellham Supplies.\nUnsubscribe | Manage preferences",
+   "date": "2026-11-23T06:00:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-pellham-news-48",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sup-00",
+   "folder": "inbox",
+   "from": {
+    "name": "Kerrow Industrial",
+    "email": "dispatch@kerrowindustrial.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Dispatch note DN-77812",
+   "body": "Dear Sam,\n\nYour order KI-4410 has been dispatched: 400 x Fuse 13A. Expected delivery Monday.\n\nRegards,\nKerrow Industrial",
+   "date": "2026-11-20T17:21:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-suppliers"
+   ],
+   "attachments": [],
+   "threadId": "m-sup-00",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-28",
+   "folder": "archive",
+   "from": {
+    "name": "Dmitri Moreau (Juniper Cafe & Co)",
+    "email": "accounts@junipercafeandco.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61530",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61530 will be delivered? We placed it on 9 December and haven't had a dispatch note yet.\n\n  25 x Secateurs (HM-GAR-126)\n  25 x Wall plug 6mm (HM-FAS-102)\n  4 x Socket double (HM-ELE-116)\n\nKind regards,\nDmitri Moreau\nJuniper Cafe & Co",
+   "date": "2026-11-20T13:59:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-28",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-14",
+   "folder": "inbox",
+   "from": {
+    "name": "Vera Novak (Ashgrove Bakery Group)",
+    "email": "accounts@ashgrovebakerygroup.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Secateurs",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  2 x Secateurs (HM-GAR-126)\n  25 x Washer M10 (HM-FAS-103)\n\nMany thanks,\nVera Novak\nAshgrove Bakery Group, Bath",
+   "date": "2026-11-20T13:21:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-ord-14",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-12",
+   "folder": "inbox",
+   "from": {
+    "name": "Hugo Quist",
+    "email": "hugo.quist@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quarterly safety walk - checklist",
+   "body": "Hi Sam,\n\nAttached is the checklist for the quarterly safety walk. Main points: fire doors, racking labels, eye wash stations.\n\nHugo Quist\nHR",
+   "date": "2026-11-20T09:29:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [
+    {
+     "name": "Safety_walk_checklist.pdf",
+     "size": "120 KB"
+    }
+   ],
+   "threadId": "m-int-12",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-c1",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Nadia Tanaka (Elmstead Gym)",
+     "email": "accounts@elmsteadgym.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Your order with Halden & Moss",
+   "body": "Dear Nadia,\n\nThanks for your order. It will be dispatched within two working days.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-11-19T10:57:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-c1",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sup-02",
+   "folder": "inbox",
+   "from": {
+    "name": "Kerrow Industrial",
+    "email": "dispatch@kerrowindustrial.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Your account statement - November",
+   "body": "Dear Sam,\n\nYour November statement is attached. Balance due: £4,812.30 by 31 December.\n\nRegards,\nKerrow Industrial",
+   "date": "2026-11-17T10:47:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-suppliers"
+   ],
+   "attachments": [
+    {
+     "name": "Statement_Nov.pdf",
+     "size": "96 KB"
+    }
+   ],
+   "threadId": "m-sup-02",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-07",
+   "folder": "inbox",
+   "from": {
+    "name": "Ines Eriksen",
+    "email": "ines.eriksen@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Printer on floor 2 is fixed",
+   "body": "Hi all,\n\nThe printer next to the kitchen on floor 2 is working again.\n\nInes Eriksen\nWarehouse",
+   "date": "2026-11-16T14:01:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-07",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-19",
+   "folder": "inbox",
+   "from": {
+    "name": "Xenia Rahman (Harrowgate Books Ltd)",
+    "email": "accounts@harrowgatebooksltd.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61352",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61352 will be delivered? We placed it on 4 December and haven't had a dispatch note yet.\n\n  4 x Cordless drill 18V (HM-TOO-107)\n  10 x Gloss black 1L (HM-PAI-111)\n  40 x Cable 2.5mm 50m (HM-ELE-115)\n\nKind regards,\nXenia Rahman\nHarrowgate Books Ltd",
+   "date": "2026-11-16T13:18:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-19",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-09",
+   "folder": "inbox",
+   "from": {
+    "name": "Cora Rahman",
+    "email": "cora.rahman@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Customer feedback summary - November",
+   "body": "Hi Sam,\n\nNovember NPS was 47 (up from 41). Most praise for delivery speed; most complaints about packaging.\n\nCora Rahman\nSales",
+   "date": "2026-11-16T10:15:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-team"
+   ],
+   "attachments": [],
+   "threadId": "m-int-09",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-04",
+   "folder": "inbox",
+   "from": {
+    "name": "Umar Dahl",
+    "email": "umar.dahl@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Weekly operations report - week 49",
+   "body": "Hi Sam,\n\nWeek 49 numbers: 412 orders shipped, 97.6% on time, 3 damaged deliveries, 2 returns. Full report on the shared drive.\n\nUmar Dahl\nSales",
+   "date": "2026-11-15T16:33:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-04",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-c4",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Rosa Weller (Redfern Books & Co)",
+     "email": "accounts@redfernbooksandco.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Your order with Halden & Moss",
+   "body": "Dear Rosa,\n\nThanks for your order. It will be dispatched within two working days.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-11-15T13:56:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-c4",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-26",
+   "folder": "archive",
+   "from": {
+    "name": "Rosa Brennan (Elmstead Gym Group)",
+    "email": "accounts@elmsteadgymgroup.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Brush pack",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  2 x Brush pack (HM-PAI-114)\n  10 x Hex bolt M8 (HM-FAS-100)\n\nMany thanks,\nRosa Brennan\nElmstead Gym Group, Bath",
+   "date": "2026-11-15T11:34:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-26",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-sent-00",
+   "folder": "sent",
+   "from": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Vera Yilmaz",
+     "email": "vera.yilmaz@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Driver rota for next week",
+   "body": "Hi Vera,\n\nRota for next week is on the board. Van 3 is still off the road.\n\nSam Rivera\nOperations Manager | Halden & Moss Supply\n14 Wharf Lane, Leeds LS1 4AB | +44 20 7946 0001",
+   "date": "2026-11-15T09:01:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-sent-00",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-06",
+   "folder": "inbox",
+   "from": {
+    "name": "Umar Dahl",
+    "email": "umar.dahl@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "New starter on Monday",
+   "body": "Hi Sam,\n\nA new warehouse associate starts on Monday 4 January. Could someone show them round the depot at 9?\n\nUmar Dahl\nSales",
+   "date": "2026-11-14T14:15:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-06",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-arc-5",
+   "folder": "archive",
+   "from": {
+    "name": "Cora Gallo",
+    "email": "cora.gallo@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "API access for the CRM",
+   "body": "Hi Sam,\n\nFollowing up on api access for the crm. All sorted on our side; nothing more needed from you.\n\nCora Gallo",
+   "date": "2026-11-14T13:44:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-arc-5",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-02",
+   "folder": "inbox",
+   "from": {
+    "name": "Yusuf Brennan (Driftwood Builders)",
+    "email": "accounts@driftwoodbuilders.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Hi-vis vest",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  6 x Hi-vis vest (HM-SAF-122)\n\nMany thanks,\nYusuf Brennan\nDriftwood Builders, Bristol",
+   "date": "2026-11-14T10:24:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-02",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-22",
+   "folder": "archive",
+   "from": {
+    "name": "Greta Varga (Northgate Builders Ltd)",
+    "email": "accounts@northgatebuildersltd.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61414",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61414 will be delivered? We placed it on 8 December and haven't had a dispatch note yet.\n\n  25 x Socket double (HM-ELE-116)\n  40 x Wood screw 4x40 (HM-FAS-101)\n\nKind regards,\nGreta Varga\nNorthgate Builders Ltd",
+   "date": "2026-11-13T17:19:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-22",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-27",
+   "folder": "archive",
+   "from": {
+    "name": "Vera Dahl (Greystone Clinic & Co)",
+    "email": "accounts@greystoneclinicandco.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61527",
+   "body": "Hi Sam,\n\nPlease process the following order for Greystone Clinic & Co, Bath:\n\n  5 x Junction box (HM-ELE-118)\n\nDelivery to our usual address. Invoice to accounts@greystoneclinicandco.test.\n\nThanks,\nVera Dahl\nGreystone Clinic & Co",
+   "date": "2026-11-09T15:01:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [
+    {
+     "name": "PO-61527.pdf",
+     "size": "43 KB"
+    }
+   ],
+   "threadId": "m-ord-27",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-16",
+   "folder": "inbox",
+   "from": {
+    "name": "Oskar Silva",
+    "email": "oskar.silva@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Warehouse heating",
+   "body": "Sam,\n\nThe heater in bay 3 is broken again. Engineer booked for Thursday.\n\nOskar Silva\nSales",
+   "date": "2026-11-09T10:27:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-16",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-arc-0",
+   "folder": "archive",
+   "from": {
+    "name": "Xenia Okafor",
+    "email": "xenia.okafor@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Barcode scanner firmware",
+   "body": "Hi Sam,\n\nFollowing up on barcode scanner firmware. All sorted on our side; nothing more needed from you.\n\nXenia Okafor",
+   "date": "2026-11-07T17:17:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-arc-0",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-10",
+   "folder": "inbox",
+   "from": {
+    "name": "Oskar Dahl (Pinecrest Studio)",
+    "email": "accounts@pinecreststudio.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61207",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61207 will be delivered? We placed it on 6 December and haven't had a dispatch note yet.\n\n  6 x Hose 30m (HM-GAR-125)\n  25 x Fuse 13A (HM-ELE-119)\n\nKind regards,\nOskar Dahl\nPinecrest Studio",
+   "date": "2026-11-06T16:08:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-ord-10",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-03",
+   "folder": "inbox",
+   "from": {
+    "name": "Cora Rahman",
+    "email": "cora.rahman@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Lunch and learn: the new returns process",
+   "body": "Hi everyone,\n\nThursday's lunch and learn covers the new returns process. Sandwiches provided in Meeting Room 3 from 12:30.\n\nCora Rahman\nSales",
+   "date": "2026-11-06T12:39:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-team"
+   ],
+   "attachments": [],
+   "threadId": "m-int-03",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-int-05",
+   "folder": "archive",
+   "from": {
+    "name": "Umar Dahl",
+    "email": "umar.dahl@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Weekly operations report - week 50",
+   "body": "Hi Sam,\n\nWeek 50 numbers: 438 orders shipped, 96.9% on time, 1 damaged delivery, 5 returns. Full report on the shared drive.\n\nUmar Dahl\nSales",
+   "date": "2026-11-05T12:06:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-int-05",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-alarm-old",
+   "folder": "inbox",
+   "from": {
+    "name": "Vera Yilmaz",
+    "email": "vera.yilmaz@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Depot alarm code change",
+   "body": "Hi Sam,\n\nFrom Monday 9 November the alarm code for the Leeds depot side door is 4471. Please don't write it down anywhere public.\n\nVera Yilmaz\nWarehouse",
+   "date": "2026-11-03T12:10:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-alarm-old",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-25",
+   "folder": "archive",
+   "from": {
+    "name": "Kaito Gallo (Ashgrove Bakery & Co)",
+    "email": "accounts@ashgrovebakeryandco.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61452",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61452 will be delivered? We placed it on 3 December and haven't had a dispatch note yet.\n\n  25 x Cable 2.5mm 50m (HM-ELE-115)\n  12 x Gloss black 1L (HM-PAI-111)\n\nKind regards,\nKaito Gallo\nAshgrove Bakery & Co",
+   "date": "2026-11-02T16:29:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-ord-25",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-00",
+   "folder": "inbox",
+   "from": {
+    "name": "Umar Petrov (Ashgrove Bakery)",
+    "email": "accounts@ashgrovebakery.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61029",
+   "body": "Hi Sam,\n\nPlease process the following order for Ashgrove Bakery, Derry:\n\n  20 x Hex bolt M8 (HM-FAS-100)\n\nDelivery to our usual address. Invoice to accounts@ashgrovebakery.test.\n\nThanks,\nUmar Petrov\nAshgrove Bakery",
+   "date": "2026-11-02T13:19:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [
+    {
+     "name": "PO-61029.pdf",
+     "size": "62 KB"
+    }
+   ],
+   "threadId": "m-ord-00",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-03",
+   "folder": "inbox",
+   "from": {
+    "name": "Nadia Tanaka (Elmstead Gym)",
+    "email": "accounts@elmsteadgym.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61075",
+   "body": "Hi Sam,\n\nPlease process the following order for Elmstead Gym, Bristol:\n\n  40 x Rake (HM-GAR-128)\n  12 x Claw hammer (HM-TOO-105)\n\nDelivery to our usual address. Invoice to accounts@elmsteadgym.test.\n\nThanks,\nNadia Tanaka\nElmstead Gym",
+   "date": "2026-10-29T11:17:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [
+    {
+     "name": "PO-61075.pdf",
+     "size": "81 KB"
+    }
+   ],
+   "threadId": "m-ord-03",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-05",
+   "folder": "inbox",
+   "from": {
+    "name": "Oskar Abbott (Harrowgate Books)",
+    "email": "accounts@harrowgatebooks.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Cable 2.5mm 50m",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  4 x Cable 2.5mm 50m (HM-ELE-115)\n  4 x Utility knife (HM-TOO-108)\n\nMany thanks,\nOskar Abbott\nHarrowgate Books, Norwich",
+   "date": "2026-10-26T10:40:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-05",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-16",
+   "folder": "inbox",
+   "from": {
+    "name": "Nadia Fontaine (Driftwood Builders Group)",
+    "email": "accounts@driftwoodbuildersgroup.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Delivery question - order PO-61300",
+   "body": "Hello Sam,\n\nCould you tell us when order PO-61300 will be delivered? We placed it on 9 December and haven't had a dispatch note yet.\n\n  10 x Rake (HM-GAR-128)\n\nKind regards,\nNadia Fontaine\nDriftwood Builders Group",
+   "date": "2026-10-23T16:59:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-ord-16",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-24",
+   "folder": "archive",
+   "from": {
+    "name": "Rosa Weller (Redfern Books & Co)",
+    "email": "accounts@redfernbooksandco.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61446",
+   "body": "Hi Sam,\n\nPlease process the following order for Redfern Books & Co, York:\n\n  25 x Cable 2.5mm 50m (HM-ELE-115)\n  2 x Safety glasses (HM-SAF-121)\n  12 x Ear defenders (HM-SAF-124)\n\nDelivery to our usual address. Invoice to accounts@redfernbooksandco.test.\n\nThanks,\nRosa Weller\nRedfern Books & Co",
+   "date": "2026-10-23T13:24:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [
+    {
+     "name": "PO-61446.pdf",
+     "size": "38 KB"
+    }
+   ],
+   "threadId": "m-ord-24",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-06",
+   "folder": "inbox",
+   "from": {
+    "name": "Sami Castillo (Larkspur Florist)",
+    "email": "accounts@larkspurflorist.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61118",
+   "body": "Hi Sam,\n\nPlease process the following order for Larkspur Florist, Bristol:\n\n  25 x Cordless drill 18V (HM-TOO-107)\n  20 x Washer M10 (HM-FAS-103)\n\nDelivery to our usual address. Invoice to accounts@larkspurflorist.test.\n\nThanks,\nSami Castillo\nLarkspur Florist",
+   "date": "2026-10-21T14:14:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [
+    {
+     "name": "PO-61118.pdf",
+     "size": "72 KB"
+    }
+   ],
+   "threadId": "m-ord-06",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-08",
+   "folder": "inbox",
+   "from": {
+    "name": "Quinn Tanaka (Northgate Builders)",
+    "email": "accounts@northgatebuilders.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Fuse 13A",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  6 x Fuse 13A (HM-ELE-119)\n  10 x Safety glasses (HM-SAF-121)\n\nMany thanks,\nQuinn Tanaka\nNorthgate Builders, Derry",
+   "date": "2026-10-20T09:42:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-ord-08",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-15",
+   "folder": "inbox",
+   "from": {
+    "name": "Ben Varga (Birchfield Florist Ltd)",
+    "email": "accounts@birchfieldfloristltd.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61290",
+   "body": "Hi Sam,\n\nPlease process the following order for Birchfield Florist Ltd, Aberdeen:\n\n  40 x Secateurs (HM-GAR-126)\n\nDelivery to our usual address. Invoice to accounts@birchfieldfloristltd.test.\n\nThanks,\nBen Varga\nBirchfield Florist Ltd",
+   "date": "2026-10-18T11:08:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [
+    {
+     "name": "PO-61290.pdf",
+     "size": "74 KB"
+    }
+   ],
+   "threadId": "m-ord-15",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-29",
+   "folder": "archive",
+   "from": {
+    "name": "Ines Brennan (Northgate Builders Group)",
+    "email": "accounts@northgatebuildersgroup.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Planter large",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  10 x Planter large (HM-GAR-129)\n  20 x Secateurs (HM-GAR-126)\n\nMany thanks,\nInes Brennan\nNorthgate Builders Group, Bristol",
+   "date": "2026-10-17T16:55:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-ord-29",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-arc-4",
+   "folder": "archive",
+   "from": {
+    "name": "Oskar Ueda",
+    "email": "oskar.ueda@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Payroll dates for December",
+   "body": "Hi Sam,\n\nFollowing up on payroll dates for december. All sorted on our side; nothing more needed from you.\n\nOskar Ueda",
+   "date": "2026-10-17T13:28:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-arc-4",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-12",
+   "folder": "inbox",
+   "from": {
+    "name": "Ben Haddad (Redfern Books)",
+    "email": "accounts@redfernbooks.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61234",
+   "body": "Hi Sam,\n\nPlease process the following order for Redfern Books, Bristol:\n\n  12 x Hose 30m (HM-GAR-125)\n  4 x Rivet 4.8 (HM-FAS-104)\n\nDelivery to our usual address. Invoice to accounts@redfernbooks.test.\n\nThanks,\nBen Haddad\nRedfern Books",
+   "date": "2026-10-16T10:12:00",
+   "read": false,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [
+    {
+     "name": "PO-61234.pdf",
+     "size": "51 KB"
+    }
+   ],
+   "threadId": "m-ord-12",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-23",
+   "folder": "archive",
+   "from": {
+    "name": "Tara Silva (Pinecrest Studio Group)",
+    "email": "accounts@pinecreststudiogroup.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Quote request: Utility knife",
+   "body": "Hi,\n\nCould you send us a quote for the items below? We are planning our January works.\n\n  20 x Utility knife (HM-TOO-108)\n  20 x Spirit level 60cm (HM-TOO-106)\n\nMany thanks,\nTara Silva\nPinecrest Studio Group, Bristol",
+   "date": "2026-10-16T09:26:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [],
+   "threadId": "m-ord-23",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-09",
+   "folder": "inbox",
+   "from": {
+    "name": "Wes Jansen (Oakhaven Gym)",
+    "email": "accounts@oakhavengym.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61197",
+   "body": "Hi Sam,\n\nPlease process the following order for Oakhaven Gym, Derry:\n\n  20 x Claw hammer (HM-TOO-105)\n\nDelivery to our usual address. Invoice to accounts@oakhavengym.test.\n\nThanks,\nWes Jansen\nOakhaven Gym",
+   "date": "2026-10-10T17:53:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [
+    "L-customers"
+   ],
+   "attachments": [
+    {
+     "name": "PO-61197.pdf",
+     "size": "89 KB"
+    }
+   ],
+   "threadId": "m-ord-09",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-arc-2",
+   "folder": "archive",
+   "from": {
+    "name": "Xenia Haddad",
+    "email": "xenia.haddad@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Customer call notes - Larkspur",
+   "body": "Hi Sam,\n\nFollowing up on customer call notes - larkspur. All sorted on our side; nothing more needed from you.\n\nXenia Haddad",
+   "date": "2026-10-09T15:55:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-arc-2",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-arc-1",
+   "folder": "archive",
+   "from": {
+    "name": "Sami Gallo",
+    "email": "sami.gallo@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Ticket 4410 closed",
+   "body": "Hi Sam,\n\nFollowing up on ticket 4410 closed. All sorted on our side; nothing more needed from you.\n\nSami Gallo",
+   "date": "2026-10-08T17:06:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-arc-1",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-ord-21",
+   "folder": "archive",
+   "from": {
+    "name": "Milo Dahl (Larkspur Florist & Co)",
+    "email": "accounts@larkspurfloristandco.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Order PO-61377",
+   "body": "Hi Sam,\n\nPlease process the following order for Larkspur Florist & Co, Oxford:\n\n  2 x Washer M10 (HM-FAS-103)\n  12 x Cordless drill 18V (HM-TOO-107)\n  25 x Rivet 4.8 (HM-FAS-104)\n\nDelivery to our usual address. Invoice to accounts@larkspurfloristandco.test.\n\nThanks,\nMilo Dahl\nLarkspur Florist & Co",
+   "date": "2026-10-03T11:13:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [
+    {
+     "name": "PO-61377.pdf",
+     "size": "39 KB"
+    }
+   ],
+   "threadId": "m-ord-21",
+   "inReplyTo": null,
+   "answered": false
+  },
+  {
+   "id": "m-forklift",
+   "folder": "inbox",
+   "from": {
+    "name": "Lena Lindqvist",
+    "email": "lena.lindqvist@haldenmoss.test"
+   },
+   "to": [
+    {
+     "name": "Sam Rivera",
+     "email": "sam.rivera@haldenmoss.test"
+    }
+   ],
+   "cc": [],
+   "bcc": [],
+   "subject": "Your forklift licence renewal",
+   "body": "Hi Sam,\n\nOur training records show that your counterbalance forklift certificate (licence FL-20941) expires on 31 January 2027.\n\nYou'll need a one-day refresher course before then to keep operating at the depot. The next courses are on 12 and 19 January; reply to this email to book a place.\n\nBest wishes,\nLena Lindqvist\nHR Lead",
+   "date": "2026-09-08T10:00:00",
+   "read": true,
+   "starred": false,
+   "flagged": false,
+   "labels": [],
+   "attachments": [],
+   "threadId": "m-forklift",
+   "inReplyTo": null,
+   "answered": false
+  }
+ ],
+ "nextId": 1
+}

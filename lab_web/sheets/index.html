@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gridline - Halden &amp; Moss - 2026 operations workbook</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand" aria-hidden="true">
+    <svg width="26" height="26" viewBox="0 0 26 26"><rect x="1" y="1" width="24" height="24" rx="5" fill="#1f8a5b"/><path d="M6 8h14M6 13h14M6 18h14M11 5v16M17 5v16" stroke="#dff5ea" stroke-width="1.6"/></svg>
+  </div>
+  <div class="titles">
+    <h1 id="docTitle">Workbook</h1>
+    <nav class="menubar" aria-label="Menu bar">
+      <button class="menu-btn" data-menu="file" aria-haspopup="true">File</button>
+      <button class="menu-btn" data-menu="edit" aria-haspopup="true">Edit</button>
+      <button class="menu-btn" data-menu="view" aria-haspopup="true">View</button>
+      <button class="menu-btn" data-menu="insert" aria-haspopup="true">Insert</button>
+      <button class="menu-btn" data-menu="format" aria-haspopup="true">Format</button>
+      <button class="menu-btn" data-menu="data" aria-haspopup="true">Data</button>
+    </nav>
+  </div>
+  <div class="spacer"></div>
+  <div id="saveState" class="save-state" role="status">All changes saved</div>
+  <div class="avatar" title="Sam Rivera">SR</div>
+</header>
+
+<div class="toolbar" role="toolbar" aria-label="Formatting">
+  <button class="tb" id="tbUndo"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M7 4L3 8l4 4M3 8h8a4 4 0 010 8H8" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+  <button class="tb" id="tbRedo"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M11 4l4 4-4 4M15 8H7a4 4 0 000 8h3" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+  <span class="sep"></span>
+  <button class="tb txt" id="tbCurrency" aria-label="Format as currency">£</button>
+  <button class="tb txt" id="tbPercent" aria-label="Format as percent">%</button>
+  <button class="tb txt" id="tbNumber" aria-label="Format as number">.00</button>
+  <span class="sep"></span>
+  <button class="tb txt bold" id="tbBold" aria-label="Bold">B</button>
+  <button class="tb" id="tbFill"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M4 9l5-5 5 5-5 5z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 11c1 1.5 1.5 2.3 1.5 3a1.5 1.5 0 01-3 0c0-.7.5-1.5 1.5-3z" fill="currentColor"/><rect id="fillSwatch" x="2" y="15.5" width="11" height="2.2" fill="#e06666"/></svg></button>
+  <span class="sep"></span>
+  <button class="tb" id="tbSortAsc"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M5 3v12M2 12l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="10" y="8" font-size="6" fill="currentColor">A</text><text x="10" y="15" font-size="6" fill="currentColor">Z</text></svg></button>
+  <button class="tb" id="tbSortDesc"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M5 3v12M2 12l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="10" y="8" font-size="6" fill="currentColor">Z</text><text x="10" y="15" font-size="6" fill="currentColor">A</text></svg></button>
+  <button class="tb" id="tbFilter"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 3h14l-5.5 6.5V15l-3-1.5V9.5z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  <button class="tb" id="tbChart" aria-label="Insert chart"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 15h13M5 13V8M9 13V4M13 13v-6" stroke="currentColor" stroke-width="2"/></svg></button>
+</div>
+
+<div class="formula-row">
+  <input id="nameBox" class="name-box" aria-label="Name box" spellcheck="false" autocomplete="off">
+  <span class="fx" aria-hidden="true">fx</span>
+  <input id="formulaBar" class="formula-bar" aria-label="Formula bar" spellcheck="false" autocomplete="off">
+</div>
+
+<main class="grid-wrap" id="gridWrap" tabindex="0">
+  <table class="grid" id="grid"></table>
+  <div id="chartLayer" class="chart-layer"></div>
+  <input id="cellEditor" class="cell-editor" spellcheck="false" autocomplete="off" hidden>
+</main>
+
+<footer class="tabs-bar">
+  <button class="tab-add" id="addSheet" aria-label="Add sheet">+</button>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Sheets"></div>
+  <div class="spacer"></div>
+  <div class="sel-info" id="selInfo" aria-live="polite"></div>
+</footer>
+
+<div id="menuPop" class="menu-pop" role="menu" hidden></div>
+<div id="fillPop" class="fill-pop" hidden></div>
+<div id="filterPop" class="filter-pop" hidden></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="modalRoot"></div>
+
+<script src="/lab.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

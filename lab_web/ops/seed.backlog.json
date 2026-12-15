@@ -1,0 +1,2885 @@
+{
+ "app": "ops",
+ "today": "2026-12-14",
+ "sim_start": "10:30:00",
+ "started_at": null,
+ "consent": "essential",
+ "settings": {
+  "range": "24h",
+  "fullscreen": null
+ },
+ "places": {
+  "Leeds": [
+   -1.55,
+   53.8
+  ],
+  "York": [
+   -1.08,
+   53.96
+  ],
+  "Hull": [
+   -0.33,
+   53.74
+  ],
+  "Goole": [
+   -0.88,
+   53.7
+  ],
+  "Otley": [
+   -1.69,
+   53.9
+  ],
+  "Bristol": [
+   -2.59,
+   51.45
+  ],
+  "Bath": [
+   -2.36,
+   51.38
+  ],
+  "Exeter": [
+   -3.53,
+   50.72
+  ],
+  "Oxford": [
+   -1.26,
+   51.75
+  ],
+  "Swindon": [
+   -1.78,
+   51.56
+  ],
+  "Taunton": [
+   -3.1,
+   51.02
+  ],
+  "Cardiff": [
+   -3.18,
+   51.48
+  ],
+  "Newport": [
+   -3.0,
+   51.59
+  ],
+  "Barry": [
+   -3.27,
+   51.4
+  ],
+  "Pontypridd": [
+   -3.34,
+   51.6
+  ],
+  "Glasgow": [
+   -4.25,
+   55.86
+  ],
+  "Paisley": [
+   -4.42,
+   55.85
+  ],
+  "East Kilbride": [
+   -4.18,
+   55.76
+  ],
+  "Cumbernauld": [
+   -3.99,
+   55.95
+  ],
+  "Ayr": [
+   -4.63,
+   55.46
+  ],
+  "Cairnryan": [
+   -5.03,
+   54.97
+  ],
+  "Belfast": [
+   -5.93,
+   54.6
+  ],
+  "Derry": [
+   -7.32,
+   55.0
+  ],
+  "Aberdeen": [
+   -2.1,
+   57.15
+  ],
+  "Stonehaven": [
+   -2.21,
+   56.96
+  ],
+  "Inverurie": [
+   -2.37,
+   57.28
+  ],
+  "Ellon": [
+   -2.07,
+   57.37
+  ],
+  "Norwich": [
+   1.3,
+   52.63
+  ],
+  "Dereham": [
+   0.94,
+   52.68
+  ],
+  "Great Yarmouth": [
+   1.73,
+   52.61
+  ],
+  "Wymondham": [
+   1.11,
+   52.57
+  ],
+  "Selby": [
+   -1.07,
+   53.78
+  ],
+  "Harrogate": [
+   -1.54,
+   53.99
+  ]
+ },
+ "customer_cities": [
+  "Aberdeen",
+  "Bath",
+  "Bristol",
+  "Cardiff",
+  "Derry",
+  "Exeter",
+  "Glasgow",
+  "Hull",
+  "Leeds",
+  "Norwich",
+  "Oxford",
+  "York"
+ ],
+ "depots": [
+  {
+   "id": "LDS",
+   "name": "Leeds Wharf",
+   "city": "Leeds",
+   "at": [
+    -1.55,
+    53.8
+   ],
+   "capacity": 1200,
+   "used": 846,
+   "docks": 8,
+   "manager": "E114",
+   "hours": "05:00-22:00",
+   "serves": [
+    "Leeds",
+    "York",
+    "Hull"
+   ],
+   "hq": true,
+   "manager_name": "Vera Haddad"
+  },
+  {
+   "id": "LWD",
+   "name": "Leeds Wharfedale",
+   "city": "Otley",
+   "at": [
+    -1.69,
+    53.9
+   ],
+   "capacity": 400,
+   "used": 371,
+   "docks": 3,
+   "manager": "E108",
+   "hours": "06:00-18:00",
+   "serves": [],
+   "hq": false,
+   "note": "Overflow storage only, no delivery vans",
+   "manager_name": "Ines Eriksen"
+  },
+  {
+   "id": "BRS",
+   "name": "Bristol Avonside",
+   "city": "Bristol",
+   "at": [
+    -2.59,
+    51.45
+   ],
+   "capacity": 900,
+   "used": 828,
+   "docks": 6,
+   "manager": "E102",
+   "hours": "05:00-22:00",
+   "serves": [
+    "Bristol",
+    "Bath",
+    "Exeter",
+    "Oxford"
+   ],
+   "hq": false,
+   "manager_name": "Vera Yilmaz"
+  },
+  {
+   "id": "CDF",
+   "name": "Cardiff Bay",
+   "city": "Cardiff",
+   "at": [
+    -3.18,
+    51.48
+   ],
+   "capacity": 500,
+   "used": 210,
+   "docks": 4,
+   "manager": "E120",
+   "hours": "06:00-20:00",
+   "serves": [
+    "Cardiff"
+   ],
+   "hq": false,
+   "manager_name": "Milo Ivers"
+  },
+  {
+   "id": "GLA",
+   "name": "Glasgow Clyde",
+   "city": "Glasgow",
+   "at": [
+    -4.25,
+    55.86
+   ],
+   "capacity": 700,
+   "used": 455,
+   "docks": 5,
+   "manager": "E101",
+   "hours": "05:30-21:00",
+   "serves": [
+    "Glasgow",
+    "Derry"
+   ],
+   "hq": false,
+   "manager_name": "Hugo Haddad"
+  },
+  {
+   "id": "ABZ",
+   "name": "Aberdeen Harbour",
+   "city": "Aberdeen",
+   "at": [
+    -2.1,
+    57.15
+   ],
+   "capacity": 450,
+   "used": 300,
+   "docks": 3,
+   "manager": "E119",
+   "hours": "06:00-19:00",
+   "serves": [
+    "Aberdeen"
+   ],
+   "hq": false,
+   "manager_name": "Xenia Haddad"
+  },
+  {
+   "id": "NWI",
+   "name": "Norwich Riverside",
+   "city": "Norwich",
+   "at": [
+    1.3,
+    52.63
+   ],
+   "capacity": 350,
+   "used": 190,
+   "docks": 3,
+   "manager": "E113",
+   "hours": "06:00-19:00",
+   "serves": [
+    "Norwich"
+   ],
+   "hq": false,
+   "manager_name": "Sami Gallo"
+  }
+ ],
+ "vans": [
+  {
+   "id": "HM-03",
+   "depot": "LDS",
+   "driver": "Callum Reid",
+   "capacity": 60,
+   "chilled": false,
+   "status": "On route",
+   "fuel": 64,
+   "route": [
+    "Leeds",
+    "York",
+    "Hull",
+    "Selby",
+    "Leeds"
+   ],
+   "offset": 0,
+   "late_min": 0,
+   "fleet_no": "FL-0714",
+   "period": 160
+  },
+  {
+   "id": "HM-14",
+   "depot": "LDS",
+   "driver": "Jamie Hart",
+   "capacity": 60,
+   "chilled": false,
+   "status": "On route",
+   "fuel": 51,
+   "route": [
+    "Leeds",
+    "Hull",
+    "Leeds"
+   ],
+   "offset": 37,
+   "late_min": 40,
+   "fleet_no": "FL-0721",
+   "period": 180
+  },
+  {
+   "id": "HM-41",
+   "depot": "LDS",
+   "driver": "Jamie Hartley",
+   "capacity": 60,
+   "chilled": false,
+   "status": "Loading",
+   "fuel": 88,
+   "route": [],
+   "offset": 0,
+   "late_min": 0,
+   "fleet_no": "FL-0728",
+   "period": 200
+  },
+  {
+   "id": "HM-52",
+   "depot": "LDS",
+   "driver": "Owen Pryce",
+   "capacity": 60,
+   "chilled": false,
+   "status": "Broken down",
+   "fuel": 47,
+   "route": [],
+   "offset": 0,
+   "late_min": 0,
+   "fleet_no": "FL-0735",
+   "period": 220,
+   "at": [
+    -0.88,
+    53.7
+   ],
+   "note": "Gearbox fault on the M62 near Goole, recovery requested 09:52"
+  },
+  {
+   "id": "HM-07",
+   "depot": "BRS",
+   "driver": "Priya Nair",
+   "capacity": 50,
+   "chilled": false,
+   "status": "On route",
+   "fuel": 58,
+   "route": [
+    "Bristol",
+    "Bath",
+    "Swindon",
+    "Bristol"
+   ],
+   "offset": 11,
+   "late_min": 0,
+   "fleet_no": "FL-0742",
+   "period": 240
+  },
+  {
+   "id": "HM-11",
+   "depot": "BRS",
+   "driver": "Tomasz Wolski",
+   "capacity": 50,
+   "chilled": true,
+   "status": "On route",
+   "fuel": 70,
+   "route": [
+    "Bristol",
+    "Taunton",
+    "Exeter",
+    "Bristol"
+   ],
+   "offset": 60,
+   "late_min": 0,
+   "fleet_no": "FL-0749",
+   "period": 160
+  },
+  {
+   "id": "HM-19",
+   "depot": "BRS",
+   "driver": "Lewis Kerr",
+   "capacity": 50,
+   "chilled": false,
+   "status": "Maintenance",
+   "fuel": 33,
+   "route": [],
+   "offset": 0,
+   "late_min": 0,
+   "fleet_no": "FL-0756",
+   "period": 180
+  },
+  {
+   "id": "HM-31",
+   "depot": "BRS",
+   "driver": "Kofi Mensah",
+   "capacity": 40,
+   "chilled": true,
+   "status": "On route",
+   "fuel": 66,
+   "route": [
+    "Bristol",
+    "Swindon",
+    "Oxford",
+    "Bristol"
+   ],
+   "offset": 90,
+   "late_min": 0,
+   "fleet_no": "FL-0763",
+   "period": 200
+  },
+  {
+   "id": "HM-33",
+   "depot": "BRS",
+   "driver": "Hannah Lowe",
+   "capacity": 40,
+   "chilled": true,
+   "status": "Loading",
+   "fuel": 92,
+   "route": [],
+   "offset": 0,
+   "late_min": 0,
+   "fleet_no": "FL-0770",
+   "period": 220
+  },
+  {
+   "id": "HM-36",
+   "depot": "BRS",
+   "driver": "Gareth Owens",
+   "capacity": 50,
+   "chilled": false,
+   "status": "At depot",
+   "fuel": 81,
+   "route": [],
+   "offset": 0,
+   "late_min": 0,
+   "fleet_no": "FL-0777",
+   "period": 240
+  },
+  {
+   "id": "HM-38",
+   "depot": "CDF",
+   "driver": "Dev Mistry",
+   "capacity": 45,
+   "chilled": false,
+   "status": "On route",
+   "fuel": 49,
+   "route": [
+    "Cardiff",
+    "Newport",
+    "Pontypridd",
+    "Barry",
+    "Cardiff"
+   ],
+   "offset": 25,
+   "late_min": 0,
+   "fleet_no": "FL-0784",
+   "period": 160
+  },
+  {
+   "id": "HM-22",
+   "depot": "GLA",
+   "driver": "Aileen Fraser",
+   "capacity": 55,
+   "chilled": false,
+   "status": "On route",
+   "fuel": 12,
+   "route": [
+    "Glasgow",
+    "Ayr",
+    "Cairnryan",
+    "Belfast",
+    "Derry",
+    "Belfast",
+    "Cairnryan",
+    "Glasgow"
+   ],
+   "offset": 70,
+   "late_min": 0,
+   "fleet_no": "FL-0791",
+   "period": 180
+  },
+  {
+   "id": "HM-25",
+   "depot": "GLA",
+   "driver": "Ewan Baird",
+   "capacity": 55,
+   "chilled": false,
+   "status": "On route",
+   "fuel": 57,
+   "route": [
+    "Glasgow",
+    "Paisley",
+    "East Kilbride",
+    "Glasgow"
+   ],
+   "offset": 5,
+   "late_min": 0,
+   "fleet_no": "FL-0798",
+   "period": 200
+  },
+  {
+   "id": "HM-29",
+   "depot": "GLA",
+   "driver": "Fiona Moffat",
+   "capacity": 55,
+   "chilled": false,
+   "status": "Loading",
+   "fuel": 74,
+   "route": [],
+   "offset": 0,
+   "late_min": 0,
+   "fleet_no": "FL-0805",
+   "period": 220
+  },
+  {
+   "id": "HM-44",
+   "depot": "ABZ",
+   "driver": "Rosa Quinn",
+   "capacity": 45,
+   "chilled": false,
+   "status": "On route",
+   "fuel": 61,
+   "route": [
+    "Aberdeen",
+    "Ellon",
+    "Inverurie",
+    "Stonehaven",
+    "Aberdeen"
+   ],
+   "offset": 44,
+   "late_min": 0,
+   "fleet_no": "FL-0812",
+   "period": 240
+  },
+  {
+   "id": "HM-47",
+   "depot": "NWI",
+   "driver": "Nadia Price",
+   "capacity": 45,
+   "chilled": false,
+   "status": "On route",
+   "fuel": 69,
+   "route": [
+    "Norwich",
+    "Great Yarmouth",
+    "Wymondham",
+    "Dereham",
+    "Norwich"
+   ],
+   "offset": 18,
+   "late_min": 0,
+   "fleet_no": "FL-0819",
+   "period": 160
+  }
+ ],
+ "deliveries": [
+  {
+   "id": "DL-5001",
+   "customer": "C1005",
+   "company": "Foxhollow Studio",
+   "contact": "Ines Rahman",
+   "city": "Leeds",
+   "address": "Unit 4, Riverside Trading Estate, Leeds",
+   "parcels": 12,
+   "window": "10:00-12:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-03",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-FAS-100",
+    "HM-FAS-103"
+   ]
+  },
+  {
+   "id": "DL-5002",
+   "customer": "C1023",
+   "company": "Driftwood Builders Group",
+   "contact": "Nadia Fontaine",
+   "city": "York",
+   "address": "12 Station Road, York",
+   "parcels": 14,
+   "window": "11:00-13:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-03",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-107",
+    "HM-PAI-114"
+   ]
+  },
+  {
+   "id": "DL-5003",
+   "customer": "C1001",
+   "company": "Birchfield Florist",
+   "contact": "Hugo Yilmaz",
+   "city": "Hull",
+   "address": "Unit 9, Northfield Park, Hull",
+   "parcels": 14,
+   "window": "12:00-14:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-03",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-PAI-114",
+    "HM-GAR-125"
+   ]
+  },
+  {
+   "id": "DL-5004",
+   "customer": "C1043",
+   "company": "Driftwood Builders & Co",
+   "contact": "Wes Novak",
+   "city": "Hull",
+   "address": "3 Market Street, Hull",
+   "parcels": 15,
+   "window": "09:00-11:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-14",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-SAF-121",
+    "HM-TOO-106"
+   ]
+  },
+  {
+   "id": "DL-5005",
+   "customer": "C1054",
+   "company": "Oakhaven Gym Ltd",
+   "contact": "Nadia Tanaka",
+   "city": "Hull",
+   "address": "Unit 21, Eastgate Business Park, Hull",
+   "parcels": 12,
+   "window": "10:00-12:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-14",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-GAR-128",
+    "HM-ELE-117"
+   ]
+  },
+  {
+   "id": "DL-5006",
+   "customer": "C1060",
+   "company": "Driftwood Builders (Old account)",
+   "contact": "Yusuf Brennan",
+   "city": "Hull",
+   "address": "48 Mill Lane, Hull",
+   "parcels": 10,
+   "window": "11:00-13:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-14",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-105",
+    "HM-GAR-128"
+   ]
+  },
+  {
+   "id": "DL-5007",
+   "customer": "C1049",
+   "company": "Juniper Cafe & Co",
+   "contact": "Dmitri Moreau",
+   "city": "Leeds",
+   "address": "7 Harbour Road, Leeds",
+   "parcels": 8,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-14",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-PAI-112",
+    "HM-TOO-109"
+   ]
+  },
+  {
+   "id": "DL-5008",
+   "customer": "C1034",
+   "company": "Oakhaven Gym & Co",
+   "contact": "Vera Ueda",
+   "city": "York",
+   "address": "Unit 2, Kingsway Estate, York",
+   "parcels": 8,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-41",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-ELE-119",
+    "HM-SAF-120"
+   ]
+  },
+  {
+   "id": "DL-5009",
+   "customer": "C1037",
+   "company": "Redfern Books & Co",
+   "contact": "Rosa Weller",
+   "city": "York",
+   "address": "15 Church Street, York",
+   "parcels": 6,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-41",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-GAR-126",
+    "HM-FAS-101"
+   ]
+  },
+  {
+   "id": "DL-5010",
+   "customer": "C1005",
+   "company": "Foxhollow Studio",
+   "contact": "Ines Rahman",
+   "city": "Leeds",
+   "address": "Unit 14, Westside Retail Park, Leeds",
+   "parcels": 5,
+   "window": "15:00-17:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-41",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "Second drop: returns collection",
+   "chilled": false,
+   "items": [
+    "HM-FAS-103",
+    "HM-PAI-112"
+   ]
+  },
+  {
+   "id": "DL-5011",
+   "customer": "C1001",
+   "company": "Birchfield Florist",
+   "contact": "Hugo Yilmaz",
+   "city": "Hull",
+   "address": "29 Victoria Road, Hull",
+   "parcels": 9,
+   "window": "10:00-12:00",
+   "priority": "Normal",
+   "status": "Delayed",
+   "van": "HM-52",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "Van broken down near Goole",
+   "chilled": false,
+   "items": [
+    "HM-PAI-110",
+    "HM-SAF-123"
+   ]
+  },
+  {
+   "id": "DL-5012",
+   "customer": "C1043",
+   "company": "Driftwood Builders & Co",
+   "contact": "Wes Novak",
+   "city": "Hull",
+   "address": "Unit 6, Canal Wharf, Hull",
+   "parcels": 7,
+   "window": "11:00-13:00",
+   "priority": "Normal",
+   "status": "Delayed",
+   "van": "HM-52",
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "Van broken down near Goole",
+   "chilled": false,
+   "items": [
+    "HM-ELE-117",
+    "HM-FAS-104"
+   ]
+  },
+  {
+   "id": "DL-5013",
+   "customer": "C1003",
+   "company": "Driftwood Builders",
+   "contact": "Yusuf Brennan",
+   "city": "Bristol",
+   "address": "Unit 4, Riverside Trading Estate, Bristol",
+   "parcels": 12,
+   "window": "09:00-11:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-07",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-SAF-124",
+    "HM-ELE-115"
+   ]
+  },
+  {
+   "id": "DL-5014",
+   "customer": "C1004",
+   "company": "Elmstead Gym",
+   "contact": "Nadia Tanaka",
+   "city": "Bristol",
+   "address": "12 Station Road, Bristol",
+   "parcels": 10,
+   "window": "10:00-12:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-07",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-FAS-101",
+    "HM-GAR-126"
+   ]
+  },
+  {
+   "id": "DL-5015",
+   "customer": "C1020",
+   "company": "Ashgrove Bakery Group",
+   "contact": "Vera Novak",
+   "city": "Bath",
+   "address": "Unit 9, Northfield Park, Bath",
+   "parcels": 14,
+   "window": "11:00-13:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-07",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-108",
+    "HM-TOO-107"
+   ]
+  },
+  {
+   "id": "DL-5016",
+   "customer": "C1044",
+   "company": "Elmstead Gym Group",
+   "contact": "Rosa Brennan",
+   "city": "Bath",
+   "address": "3 Market Street, Bath",
+   "parcels": 10,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-07",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-ELE-115",
+    "HM-ELE-118"
+   ]
+  },
+  {
+   "id": "DL-5017",
+   "customer": "C1025",
+   "company": "Foxhollow Studio & Co",
+   "contact": "Farid Novak",
+   "city": "Exeter",
+   "address": "Unit 21, Eastgate Business Park, Exeter",
+   "parcels": 14,
+   "window": "12:00-14:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-11",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "Chilled goods",
+   "chilled": true,
+   "items": [
+    "HM-SAF-122",
+    "HM-GAR-129"
+   ]
+  },
+  {
+   "id": "DL-5018",
+   "customer": "C1010",
+   "company": "Kestrel Bakery",
+   "contact": "Priya Abbott",
+   "city": "Bristol",
+   "address": "48 Mill Lane, Bristol",
+   "parcels": 16,
+   "window": "10:00-12:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-11",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "Chilled goods",
+   "chilled": true,
+   "items": [
+    "HM-GAR-129",
+    "HM-PAI-110"
+   ]
+  },
+  {
+   "id": "DL-5019",
+   "customer": "C1011",
+   "company": "Larkspur Florist",
+   "contact": "Sami Castillo",
+   "city": "Bristol",
+   "address": "7 Harbour Road, Bristol",
+   "parcels": 14,
+   "window": "11:00-13:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-11",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "Chilled goods",
+   "chilled": true,
+   "items": [
+    "HM-TOO-106",
+    "HM-SAF-121"
+   ]
+  },
+  {
+   "id": "DL-5020",
+   "customer": "C1016",
+   "company": "Quarrystone Clinic",
+   "contact": "Rosa Haddad",
+   "city": "Oxford",
+   "address": "Unit 2, Kingsway Estate, Oxford",
+   "parcels": 10,
+   "window": "11:00-13:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-31",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "Chilled goods",
+   "chilled": true,
+   "items": [
+    "HM-PAI-113",
+    "HM-FAS-102"
+   ]
+  },
+  {
+   "id": "DL-5021",
+   "customer": "C1028",
+   "company": "Ironbridge Hotel & Co",
+   "contact": "Greta Brennan",
+   "city": "Oxford",
+   "address": "15 Church Street, Oxford",
+   "parcels": 12,
+   "window": "12:00-14:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-31",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "Chilled goods",
+   "chilled": true,
+   "items": [
+    "HM-SAF-120",
+    "HM-PAI-113"
+   ]
+  },
+  {
+   "id": "DL-5022",
+   "customer": "C1029",
+   "company": "Juniper Cafe Group",
+   "contact": "Ben Brennan",
+   "city": "Oxford",
+   "address": "Unit 14, Westside Retail Park, Oxford",
+   "parcels": 8,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-31",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "Chilled goods",
+   "chilled": true,
+   "items": [
+    "HM-GAR-127",
+    "HM-SAF-124"
+   ]
+  },
+  {
+   "id": "DL-5023",
+   "customer": "C1031",
+   "company": "Larkspur Florist & Co",
+   "contact": "Milo Dahl",
+   "city": "Oxford",
+   "address": "29 Victoria Road, Oxford",
+   "parcels": 10,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-33",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "Chilled goods",
+   "chilled": true,
+   "items": [
+    "HM-FAS-104",
+    "HM-TOO-105"
+   ]
+  },
+  {
+   "id": "DL-5024",
+   "customer": "C1017",
+   "company": "Redfern Books",
+   "contact": "Ben Haddad",
+   "city": "Bristol",
+   "address": "Unit 6, Canal Wharf, Bristol",
+   "parcels": 8,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-36",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-PAI-111",
+    "HM-ELE-116"
+   ]
+  },
+  {
+   "id": "DL-5025",
+   "customer": "C1035",
+   "company": "Pinecrest Studio Group",
+   "contact": "Tara Silva",
+   "city": "Bristol",
+   "address": "Unit 4, Riverside Trading Estate, Bristol",
+   "parcels": 12,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-36",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-ELE-118",
+    "HM-GAR-127"
+   ]
+  },
+  {
+   "id": "DL-5026",
+   "customer": "C1015",
+   "company": "Pinecrest Studio",
+   "contact": "Oskar Dahl",
+   "city": "Cardiff",
+   "address": "12 Station Road, Cardiff",
+   "parcels": 9,
+   "window": "10:00-12:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-38",
+   "date": "2026-12-14",
+   "depot": "CDF",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-GAR-125",
+    "HM-TOO-108"
+   ]
+  },
+  {
+   "id": "DL-5027",
+   "customer": "C1022",
+   "company": "Copperline Garage & Co",
+   "contact": "Kaito Dahl",
+   "city": "Cardiff",
+   "address": "Unit 9, Northfield Park, Cardiff",
+   "parcels": 11,
+   "window": "12:00-14:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-38",
+   "date": "2026-12-14",
+   "depot": "CDF",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-FAS-102",
+    "HM-ELE-119"
+   ]
+  },
+  {
+   "id": "DL-5028",
+   "customer": "C1058",
+   "company": "Saltmarsh Hotel & Co",
+   "contact": "Jonas Varga",
+   "city": "Derry",
+   "address": "3 Market Street, Derry",
+   "parcels": 8,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-22",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-109",
+    "HM-FAS-100"
+   ]
+  },
+  {
+   "id": "DL-5029",
+   "customer": "C1000",
+   "company": "Ashgrove Bakery",
+   "contact": "Umar Petrov",
+   "city": "Derry",
+   "address": "Unit 21, Eastgate Business Park, Derry",
+   "parcels": 10,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-22",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-ELE-116",
+    "HM-PAI-111"
+   ]
+  },
+  {
+   "id": "DL-5030",
+   "customer": "C1013",
+   "company": "Northgate Builders",
+   "contact": "Quinn Tanaka",
+   "city": "Derry",
+   "address": "48 Mill Lane, Derry",
+   "parcels": 9,
+   "window": "15:00-17:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-22",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-SAF-123",
+    "HM-SAF-122"
+   ]
+  },
+  {
+   "id": "DL-5031",
+   "customer": "C1047",
+   "company": "Harrowgate Books Group",
+   "contact": "Hugo Fontaine",
+   "city": "Glasgow",
+   "address": "7 Harbour Road, Glasgow",
+   "parcels": 7,
+   "window": "10:00-12:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-25",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-FAS-100",
+    "HM-FAS-103"
+   ]
+  },
+  {
+   "id": "DL-5032",
+   "customer": "C1012",
+   "company": "Millbrook Garage",
+   "contact": "Yusuf Eriksen",
+   "city": "Glasgow",
+   "address": "Unit 2, Kingsway Estate, Glasgow",
+   "parcels": 15,
+   "window": "11:00-13:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-25",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-107",
+    "HM-PAI-114"
+   ]
+  },
+  {
+   "id": "DL-5033",
+   "customer": "C1030",
+   "company": "Kestrel Bakery Ltd",
+   "contact": "Quinn Castillo",
+   "city": "Glasgow",
+   "address": "15 Church Street, Glasgow",
+   "parcels": 12,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-29",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-PAI-114",
+    "HM-GAR-125"
+   ]
+  },
+  {
+   "id": "DL-5034",
+   "customer": "C1039",
+   "company": "Thornbury Cafe Ltd",
+   "contact": "Xenia Rahman",
+   "city": "Glasgow",
+   "address": "Unit 14, Westside Retail Park, Glasgow",
+   "parcels": 10,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-29",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-SAF-121",
+    "HM-TOO-106"
+   ]
+  },
+  {
+   "id": "DL-5035",
+   "customer": "C1038",
+   "company": "Saltmarsh Hotel Group",
+   "contact": "Rosa Jansen",
+   "city": "Aberdeen",
+   "address": "29 Victoria Road, Aberdeen",
+   "parcels": 6,
+   "window": "10:00-12:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-44",
+   "date": "2026-12-14",
+   "depot": "ABZ",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-GAR-128",
+    "HM-ELE-117"
+   ]
+  },
+  {
+   "id": "DL-5036",
+   "customer": "C1027",
+   "company": "Harrowgate Books Ltd",
+   "contact": "Xenia Rahman",
+   "city": "Aberdeen",
+   "address": "Unit 6, Canal Wharf, Aberdeen",
+   "parcels": 9,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-44",
+   "date": "2026-12-14",
+   "depot": "ABZ",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-105",
+    "HM-GAR-128"
+   ]
+  },
+  {
+   "id": "DL-5037",
+   "customer": "C1006",
+   "company": "Greystone Clinic",
+   "contact": "Yusuf Ivers",
+   "city": "Aberdeen",
+   "address": "Unit 4, Riverside Trading Estate, Aberdeen",
+   "parcels": 11,
+   "window": "11:00-13:00",
+   "priority": "Normal",
+   "status": "Out for delivery",
+   "van": "HM-44",
+   "date": "2026-12-14",
+   "depot": "ABZ",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-PAI-112",
+    "HM-TOO-109"
+   ]
+  },
+  {
+   "id": "DL-5038",
+   "customer": "C1007",
+   "company": "Harrowgate Books",
+   "contact": "Oskar Abbott",
+   "city": "Norwich",
+   "address": "12 Station Road, Norwich",
+   "parcels": 8,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-47",
+   "date": "2026-12-14",
+   "depot": "NWI",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-ELE-119",
+    "HM-SAF-120"
+   ]
+  },
+  {
+   "id": "DL-5039",
+   "customer": "C1033",
+   "company": "Northgate Builders Ltd",
+   "contact": "Greta Varga",
+   "city": "Norwich",
+   "address": "Unit 9, Northfield Park, Norwich",
+   "parcels": 12,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Scheduled",
+   "van": "HM-47",
+   "date": "2026-12-14",
+   "depot": "NWI",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-GAR-126",
+    "HM-FAS-101"
+   ]
+  },
+  {
+   "id": "DL-5040",
+   "customer": "C1040",
+   "company": "Ashgrove Bakery & Co",
+   "contact": "Kaito Gallo",
+   "city": "Aberdeen",
+   "address": "3 Market Street, Aberdeen",
+   "parcels": 10,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-44",
+   "date": "2026-12-14",
+   "depot": "ABZ",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-FAS-103",
+    "HM-PAI-112"
+   ]
+  },
+  {
+   "id": "DL-5041",
+   "customer": "C1041",
+   "company": "Birchfield Florist Group",
+   "contact": "Ben Castillo",
+   "city": "Aberdeen",
+   "address": "Unit 21, Eastgate Business Park, Aberdeen",
+   "parcels": 6,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-44",
+   "date": "2026-12-14",
+   "depot": "ABZ",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-PAI-110",
+    "HM-SAF-123"
+   ]
+  },
+  {
+   "id": "DL-5042",
+   "customer": "C1053",
+   "company": "Northgate Builders Group",
+   "contact": "Ines Brennan",
+   "city": "Bristol",
+   "address": "48 Mill Lane, Bristol",
+   "parcels": 11,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-07",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-ELE-117",
+    "HM-FAS-104"
+   ]
+  },
+  {
+   "id": "DL-5043",
+   "customer": "C1051",
+   "company": "Larkspur Florist Ltd",
+   "contact": "Kaito Ivers",
+   "city": "Bristol",
+   "address": "7 Harbour Road, Bristol",
+   "parcels": 7,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-36",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-SAF-124",
+    "HM-ELE-115"
+   ]
+  },
+  {
+   "id": "DL-5044",
+   "customer": "C1050",
+   "company": "Kestrel Bakery Group",
+   "contact": "Lena Jansen",
+   "city": "Cardiff",
+   "address": "Unit 2, Kingsway Estate, Cardiff",
+   "parcels": 12,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-38",
+   "date": "2026-12-14",
+   "depot": "CDF",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-FAS-101",
+    "HM-GAR-126"
+   ]
+  },
+  {
+   "id": "DL-5045",
+   "customer": "C1009",
+   "company": "Juniper Cafe",
+   "contact": "Elena Lindqvist",
+   "city": "Glasgow",
+   "address": "15 Church Street, Glasgow",
+   "parcels": 8,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-25",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-108",
+    "HM-TOO-107"
+   ]
+  },
+  {
+   "id": "DL-5046",
+   "customer": "C1014",
+   "company": "Oakhaven Gym",
+   "contact": "Wes Jansen",
+   "city": "Derry",
+   "address": "Unit 14, Westside Retail Park, Derry",
+   "parcels": 4,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-22",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-ELE-115",
+    "HM-ELE-118"
+   ]
+  },
+  {
+   "id": "DL-5047",
+   "customer": "C1046",
+   "company": "Greystone Clinic & Co",
+   "contact": "Vera Dahl",
+   "city": "Bath",
+   "address": "29 Victoria Road, Bath",
+   "parcels": 9,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-07",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-SAF-122",
+    "HM-GAR-129"
+   ]
+  },
+  {
+   "id": "DL-5048",
+   "customer": "C1036",
+   "company": "Quarrystone Clinic Ltd",
+   "contact": "Elena Lindqvist",
+   "city": "Bristol",
+   "address": "Unit 6, Canal Wharf, Bristol",
+   "parcels": 5,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-11",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-GAR-129",
+    "HM-PAI-110"
+   ]
+  },
+  {
+   "id": "DL-5049",
+   "customer": "C1057",
+   "company": "Redfern Books Ltd",
+   "contact": "Kaito Tanaka",
+   "city": "Bath",
+   "address": "Unit 4, Riverside Trading Estate, Bath",
+   "parcels": 10,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-07",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-106",
+    "HM-SAF-121"
+   ]
+  },
+  {
+   "id": "DL-5050",
+   "customer": "C1024",
+   "company": "Elmstead Gym Ltd",
+   "contact": "Dmitri Brennan",
+   "city": "Aberdeen",
+   "address": "12 Station Road, Aberdeen",
+   "parcels": 6,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-44",
+   "date": "2026-12-14",
+   "depot": "ABZ",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-PAI-113",
+    "HM-FAS-102"
+   ]
+  },
+  {
+   "id": "DL-5051",
+   "customer": "C1026",
+   "company": "Greystone Clinic Group",
+   "contact": "Milo Abbott",
+   "city": "Derry",
+   "address": "Unit 9, Northfield Park, Derry",
+   "parcels": 11,
+   "window": "07:00-09:00",
+   "priority": "Normal",
+   "status": "Delivered",
+   "van": "HM-22",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-SAF-120",
+    "HM-PAI-113"
+   ]
+  },
+  {
+   "id": "DL-5052",
+   "customer": "C1019",
+   "company": "Thornbury Cafe",
+   "contact": "Sami Petrov",
+   "city": "Cardiff",
+   "address": "3 Market Street, Cardiff",
+   "parcels": 6,
+   "window": "08:00-10:00",
+   "priority": "Normal",
+   "status": "Failed",
+   "van": "HM-38",
+   "date": "2026-12-14",
+   "depot": "CDF",
+   "note": "Customer closed",
+   "chilled": false,
+   "items": [
+    "HM-GAR-127",
+    "HM-SAF-124"
+   ]
+  },
+  {
+   "id": "DL-5053",
+   "customer": "C1059",
+   "company": "Thornbury Cafe Group",
+   "contact": "Elena Gallo",
+   "city": "Derry",
+   "address": "Unit 21, Eastgate Business Park, Derry",
+   "parcels": 5,
+   "window": "08:00-10:00",
+   "priority": "Normal",
+   "status": "Failed",
+   "van": "HM-22",
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "Access refused at gate",
+   "chilled": false,
+   "items": [
+    "HM-FAS-104",
+    "HM-TOO-105"
+   ]
+  },
+  {
+   "id": "DL-5054",
+   "customer": "C1045",
+   "company": "Foxhollow Studio Ltd",
+   "contact": "Ben Jansen",
+   "city": "Bath",
+   "address": "48 Mill Lane, Bath",
+   "parcels": 7,
+   "window": "08:00-10:00",
+   "priority": "Normal",
+   "status": "Failed",
+   "van": "HM-07",
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "Nobody available to sign",
+   "chilled": false,
+   "items": [
+    "HM-PAI-111",
+    "HM-ELE-116"
+   ]
+  },
+  {
+   "id": "DL-5055",
+   "customer": "C1018",
+   "company": "Saltmarsh Hotel",
+   "contact": "Ines Varga",
+   "city": "Exeter",
+   "address": "7 Harbour Road, Exeter",
+   "parcels": 6,
+   "window": "14:00-16:00",
+   "priority": "Urgent",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "Hotel kitchen refit, must arrive today",
+   "chilled": false,
+   "items": [
+    "HM-ELE-118",
+    "HM-GAR-127"
+   ]
+  },
+  {
+   "id": "DL-5056",
+   "customer": "C1002",
+   "company": "Copperline Garage",
+   "contact": "Sami Moreau",
+   "city": "Bath",
+   "address": "Unit 2, Kingsway Estate, Bath",
+   "parcels": 4,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-GAR-125",
+    "HM-TOO-108"
+   ]
+  },
+  {
+   "id": "DL-5057",
+   "customer": "C1009",
+   "company": "Juniper Cafe",
+   "contact": "Elena Lindqvist",
+   "city": "Glasgow",
+   "address": "15 Church Street, Glasgow",
+   "parcels": 9,
+   "window": "15:00-17:00",
+   "priority": "Normal",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-FAS-102",
+    "HM-ELE-119"
+   ]
+  },
+  {
+   "id": "DL-5058",
+   "customer": "C1037",
+   "company": "Redfern Books & Co",
+   "contact": "Rosa Weller",
+   "city": "York",
+   "address": "Unit 14, Westside Retail Park, York",
+   "parcels": 7,
+   "window": "15:00-17:00",
+   "priority": "Normal",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "LDS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-109",
+    "HM-FAS-100"
+   ]
+  },
+  {
+   "id": "DL-5059",
+   "customer": "C1050",
+   "company": "Kestrel Bakery Group",
+   "contact": "Lena Jansen",
+   "city": "Cardiff",
+   "address": "29 Victoria Road, Cardiff",
+   "parcels": 5,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "CDF",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-ELE-116",
+    "HM-PAI-111"
+   ]
+  },
+  {
+   "id": "DL-5060",
+   "customer": "C1052",
+   "company": "Millbrook Garage & Co",
+   "contact": "Vera Rahman",
+   "city": "Bath",
+   "address": "Unit 6, Canal Wharf, Bath",
+   "parcels": 6,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-SAF-123",
+    "HM-SAF-122"
+   ]
+  },
+  {
+   "id": "DL-5061",
+   "customer": "C1029",
+   "company": "Juniper Cafe Group",
+   "contact": "Ben Brennan",
+   "city": "Oxford",
+   "address": "Unit 4, Riverside Trading Estate, Oxford",
+   "parcels": 5,
+   "window": "15:00-17:00",
+   "priority": "Normal",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "BRS",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-FAS-100",
+    "HM-FAS-103"
+   ]
+  },
+  {
+   "id": "DL-5062",
+   "customer": "C1033",
+   "company": "Northgate Builders Ltd",
+   "contact": "Greta Varga",
+   "city": "Norwich",
+   "address": "12 Station Road, Norwich",
+   "parcels": 7,
+   "window": "14:00-16:00",
+   "priority": "Normal",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "NWI",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-TOO-107",
+    "HM-PAI-114"
+   ]
+  },
+  {
+   "id": "DL-5063",
+   "customer": "C1032",
+   "company": "Millbrook Garage Group",
+   "contact": "Cora Novak",
+   "city": "Aberdeen",
+   "address": "Unit 9, Northfield Park, Aberdeen",
+   "parcels": 8,
+   "window": "13:00-15:00",
+   "priority": "Normal",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "ABZ",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-PAI-114",
+    "HM-GAR-125"
+   ]
+  },
+  {
+   "id": "DL-5064",
+   "customer": "C1039",
+   "company": "Thornbury Cafe Ltd",
+   "contact": "Xenia Rahman",
+   "city": "Glasgow",
+   "address": "3 Market Street, Glasgow",
+   "parcels": 6,
+   "window": "15:00-17:00",
+   "priority": "Normal",
+   "status": "Unassigned",
+   "van": null,
+   "date": "2026-12-14",
+   "depot": "GLA",
+   "note": "",
+   "chilled": false,
+   "items": [
+    "HM-SAF-121",
+    "HM-TOO-106"
+   ]
+  }
+ ],
+ "bins": [
+  {
+   "id": "A-01",
+   "aisle": "A",
+   "fill": 55,
+   "sku": "HM-FAS-100",
+   "product": "Hex bolt M8",
+   "capacity_units": 200,
+   "qty": 110,
+   "last_count": "2026-12-01",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-02",
+   "aisle": "A",
+   "fill": 62,
+   "sku": "HM-TOO-105",
+   "product": "Claw hammer",
+   "capacity_units": 300,
+   "qty": 186,
+   "last_count": "2026-11-04",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-03",
+   "aisle": "A",
+   "fill": 48,
+   "sku": "HM-PAI-110",
+   "product": "Primer white 5L",
+   "capacity_units": 400,
+   "qty": 192,
+   "last_count": "2026-11-07",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-04",
+   "aisle": "A",
+   "fill": 71,
+   "sku": "HM-ELE-115",
+   "product": "Cable 2.5mm 50m",
+   "capacity_units": 500,
+   "qty": 355,
+   "last_count": "2026-12-10",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-05",
+   "aisle": "A",
+   "fill": 66,
+   "sku": "HM-SAF-120",
+   "product": "Hard hat",
+   "capacity_units": 200,
+   "qty": 132,
+   "last_count": "2026-11-13",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-06",
+   "aisle": "A",
+   "fill": 59,
+   "sku": "HM-GAR-125",
+   "product": "Hose 30m",
+   "capacity_units": 300,
+   "qty": 177,
+   "last_count": "2026-11-16",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-07",
+   "aisle": "A",
+   "fill": 44,
+   "sku": "HM-FAS-100",
+   "product": "Hex bolt M8",
+   "capacity_units": 400,
+   "qty": 176,
+   "last_count": "2026-12-19",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-08",
+   "aisle": "A",
+   "fill": 52,
+   "sku": "HM-TOO-105",
+   "product": "Claw hammer",
+   "capacity_units": 500,
+   "qty": 260,
+   "last_count": "2026-11-22",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-09",
+   "aisle": "A",
+   "fill": 68,
+   "sku": "HM-PAI-110",
+   "product": "Primer white 5L",
+   "capacity_units": 200,
+   "qty": 136,
+   "last_count": "2026-11-25",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-10",
+   "aisle": "A",
+   "fill": 61,
+   "sku": "HM-ELE-115",
+   "product": "Cable 2.5mm 50m",
+   "capacity_units": 300,
+   "qty": 183,
+   "last_count": "2026-12-01",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-11",
+   "aisle": "A",
+   "fill": 57,
+   "sku": "HM-SAF-120",
+   "product": "Hard hat",
+   "capacity_units": 400,
+   "qty": 228,
+   "last_count": "2026-11-04",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "A-12",
+   "aisle": "A",
+   "fill": 63,
+   "sku": "HM-GAR-125",
+   "product": "Hose 30m",
+   "capacity_units": 500,
+   "qty": 315,
+   "last_count": "2026-11-07",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-01",
+   "aisle": "B",
+   "fill": 33,
+   "sku": "HM-PAI-112",
+   "product": "Masonry paint 10L",
+   "capacity_units": 500,
+   "qty": 165,
+   "last_count": "2026-11-06",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-02",
+   "aisle": "B",
+   "fill": 41,
+   "sku": "HM-ELE-117",
+   "product": "LED bulb E27",
+   "capacity_units": 200,
+   "qty": 82,
+   "last_count": "2026-11-09",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-03",
+   "aisle": "B",
+   "fill": 72,
+   "sku": "HM-SAF-122",
+   "product": "Hi-vis vest",
+   "capacity_units": 300,
+   "qty": 216,
+   "last_count": "2026-12-12",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-04",
+   "aisle": "B",
+   "fill": 58,
+   "sku": "HM-GAR-127",
+   "product": "Compost 50L",
+   "capacity_units": 400,
+   "qty": 232,
+   "last_count": "2026-11-15",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-05",
+   "aisle": "B",
+   "fill": 64,
+   "sku": "HM-FAS-102",
+   "product": "Wall plug 6mm",
+   "capacity_units": 500,
+   "qty": 320,
+   "last_count": "2026-11-18",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-06",
+   "aisle": "B",
+   "fill": 37,
+   "sku": "HM-TOO-107",
+   "product": "Cordless drill 18V",
+   "capacity_units": 200,
+   "qty": 74,
+   "last_count": "2026-12-21",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-07",
+   "aisle": "B",
+   "fill": 49,
+   "sku": "HM-PAI-112",
+   "product": "Masonry paint 10L",
+   "capacity_units": 300,
+   "qty": 147,
+   "last_count": "2026-11-24",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-08",
+   "aisle": "B",
+   "fill": 69,
+   "sku": "HM-ELE-117",
+   "product": "LED bulb E27",
+   "capacity_units": 400,
+   "qty": 276,
+   "last_count": "2026-11-27",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-09",
+   "aisle": "B",
+   "fill": 55,
+   "sku": "HM-SAF-122",
+   "product": "Hi-vis vest",
+   "capacity_units": 500,
+   "qty": 275,
+   "last_count": "2026-12-03",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-10",
+   "aisle": "B",
+   "fill": 46,
+   "sku": "HM-GAR-127",
+   "product": "Compost 50L",
+   "capacity_units": 200,
+   "qty": 92,
+   "last_count": "2026-11-06",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-11",
+   "aisle": "B",
+   "fill": 61,
+   "sku": "HM-FAS-102",
+   "product": "Wall plug 6mm",
+   "capacity_units": 300,
+   "qty": 183,
+   "last_count": "2026-11-09",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "B-12",
+   "aisle": "B",
+   "fill": 52,
+   "sku": "HM-TOO-107",
+   "product": "Cordless drill 18V",
+   "capacity_units": 400,
+   "qty": 208,
+   "last_count": "2026-12-12",
+   "zone": "Fast pick",
+   "count_request": null
+  },
+  {
+   "id": "C-01",
+   "aisle": "C",
+   "fill": 64,
+   "sku": "HM-SAF-124",
+   "product": "Ear defenders",
+   "capacity_units": 400,
+   "qty": 256,
+   "last_count": "2026-11-11",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-02",
+   "aisle": "C",
+   "fill": 71,
+   "sku": "HM-GAR-129",
+   "product": "Planter large",
+   "capacity_units": 500,
+   "qty": 355,
+   "last_count": "2026-12-14",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-03",
+   "aisle": "C",
+   "fill": 58,
+   "sku": "HM-FAS-104",
+   "product": "Rivet 4.8",
+   "capacity_units": 200,
+   "qty": 116,
+   "last_count": "2026-11-17",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-04",
+   "aisle": "C",
+   "fill": 66,
+   "sku": "HM-TOO-109",
+   "product": "Tape measure 8m",
+   "capacity_units": 300,
+   "qty": 198,
+   "last_count": "2026-11-20",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-05",
+   "aisle": "C",
+   "fill": 52,
+   "sku": "HM-PAI-114",
+   "product": "Brush pack",
+   "capacity_units": 400,
+   "qty": 208,
+   "last_count": "2026-12-23",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-06",
+   "aisle": "C",
+   "fill": 77,
+   "sku": "HM-ELE-119",
+   "product": "Fuse 13A",
+   "capacity_units": 500,
+   "qty": 385,
+   "last_count": "2026-11-26",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-07",
+   "aisle": "C",
+   "fill": 61,
+   "sku": "HM-SAF-124",
+   "product": "Ear defenders",
+   "capacity_units": 200,
+   "qty": 122,
+   "last_count": "2026-11-02",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-08",
+   "aisle": "C",
+   "fill": 97,
+   "sku": "HM-GAR-129",
+   "product": "Planter large",
+   "capacity_units": 300,
+   "qty": 291,
+   "last_count": "2026-12-05",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-09",
+   "aisle": "C",
+   "fill": 68,
+   "sku": "HM-FAS-104",
+   "product": "Rivet 4.8",
+   "capacity_units": 400,
+   "qty": 272,
+   "last_count": "2026-11-08",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-10",
+   "aisle": "C",
+   "fill": 55,
+   "sku": "HM-TOO-109",
+   "product": "Tape measure 8m",
+   "capacity_units": 500,
+   "qty": 275,
+   "last_count": "2026-11-11",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-11",
+   "aisle": "C",
+   "fill": 74,
+   "sku": "HM-PAI-114",
+   "product": "Brush pack",
+   "capacity_units": 200,
+   "qty": 148,
+   "last_count": "2026-12-14",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "C-12",
+   "aisle": "C",
+   "fill": 60,
+   "sku": "HM-ELE-119",
+   "product": "Fuse 13A",
+   "capacity_units": 300,
+   "qty": 180,
+   "last_count": "2026-11-17",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-01",
+   "aisle": "D",
+   "fill": 42,
+   "sku": "HM-TOO-106",
+   "product": "Spirit level 60cm",
+   "capacity_units": 300,
+   "qty": 126,
+   "last_count": "2026-12-16",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-02",
+   "aisle": "D",
+   "fill": 57,
+   "sku": "HM-PAI-111",
+   "product": "Gloss black 1L",
+   "capacity_units": 400,
+   "qty": 228,
+   "last_count": "2026-11-19",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-03",
+   "aisle": "D",
+   "fill": 36,
+   "sku": "HM-ELE-116",
+   "product": "Socket double",
+   "capacity_units": 500,
+   "qty": 180,
+   "last_count": "2026-11-22",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-04",
+   "aisle": "D",
+   "fill": 61,
+   "sku": "HM-SAF-121",
+   "product": "Safety glasses",
+   "capacity_units": 200,
+   "qty": 122,
+   "last_count": "2026-12-25",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-05",
+   "aisle": "D",
+   "fill": 4,
+   "sku": "HM-GAR-126",
+   "product": "Secateurs",
+   "capacity_units": 300,
+   "qty": 12,
+   "last_count": "2026-11-01",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-06",
+   "aisle": "D",
+   "fill": 48,
+   "sku": "HM-FAS-101",
+   "product": "Wood screw 4x40",
+   "capacity_units": 400,
+   "qty": 192,
+   "last_count": "2026-11-04",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-07",
+   "aisle": "D",
+   "fill": 66,
+   "sku": "HM-TOO-106",
+   "product": "Spirit level 60cm",
+   "capacity_units": 500,
+   "qty": 330,
+   "last_count": "2026-12-07",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-08",
+   "aisle": "D",
+   "fill": 53,
+   "sku": "HM-PAI-111",
+   "product": "Gloss black 1L",
+   "capacity_units": 200,
+   "qty": 106,
+   "last_count": "2026-11-10",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-09",
+   "aisle": "D",
+   "fill": 39,
+   "sku": "HM-ELE-116",
+   "product": "Socket double",
+   "capacity_units": 300,
+   "qty": 117,
+   "last_count": "2026-11-13",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-10",
+   "aisle": "D",
+   "fill": 70,
+   "sku": "HM-SAF-121",
+   "product": "Safety glasses",
+   "capacity_units": 400,
+   "qty": 280,
+   "last_count": "2026-12-16",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-11",
+   "aisle": "D",
+   "fill": 45,
+   "sku": "HM-GAR-126",
+   "product": "Secateurs",
+   "capacity_units": 500,
+   "qty": 225,
+   "last_count": "2026-11-19",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "D-12",
+   "aisle": "D",
+   "fill": 58,
+   "sku": "HM-FAS-101",
+   "product": "Wood screw 4x40",
+   "capacity_units": 200,
+   "qty": 116,
+   "last_count": "2026-11-22",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-01",
+   "aisle": "E",
+   "fill": 83,
+   "sku": "HM-ELE-118",
+   "product": "Junction box",
+   "capacity_units": 200,
+   "qty": 166,
+   "last_count": "2026-11-21",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-02",
+   "aisle": "E",
+   "fill": 79,
+   "sku": "HM-SAF-123",
+   "product": "Work gloves L",
+   "capacity_units": 300,
+   "qty": 237,
+   "last_count": "2026-11-24",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-03",
+   "aisle": "E",
+   "fill": 86,
+   "sku": "HM-GAR-128",
+   "product": "Rake",
+   "capacity_units": 400,
+   "qty": 344,
+   "last_count": "2026-12-27",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-04",
+   "aisle": "E",
+   "fill": 81,
+   "sku": "HM-FAS-103",
+   "product": "Washer M10",
+   "capacity_units": 500,
+   "qty": 405,
+   "last_count": "2026-11-03",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-05",
+   "aisle": "E",
+   "fill": 92,
+   "sku": "HM-TOO-108",
+   "product": "Utility knife",
+   "capacity_units": 200,
+   "qty": 184,
+   "last_count": "2026-11-06",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-06",
+   "aisle": "E",
+   "fill": 84,
+   "sku": "HM-PAI-113",
+   "product": "Roller set",
+   "capacity_units": 300,
+   "qty": 252,
+   "last_count": "2026-12-09",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-07",
+   "aisle": "E",
+   "fill": 88,
+   "sku": "HM-ELE-118",
+   "product": "Junction box",
+   "capacity_units": 400,
+   "qty": 352,
+   "last_count": "2026-11-12",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-08",
+   "aisle": "E",
+   "fill": 80,
+   "sku": "HM-SAF-123",
+   "product": "Work gloves L",
+   "capacity_units": 500,
+   "qty": 400,
+   "last_count": "2026-11-15",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-09",
+   "aisle": "E",
+   "fill": 77,
+   "sku": "HM-GAR-128",
+   "product": "Rake",
+   "capacity_units": 200,
+   "qty": 154,
+   "last_count": "2026-12-18",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-10",
+   "aisle": "E",
+   "fill": 85,
+   "sku": "HM-FAS-103",
+   "product": "Washer M10",
+   "capacity_units": 300,
+   "qty": 255,
+   "last_count": "2026-11-21",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-11",
+   "aisle": "E",
+   "fill": 82,
+   "sku": "HM-TOO-108",
+   "product": "Utility knife",
+   "capacity_units": 400,
+   "qty": 328,
+   "last_count": "2026-11-24",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "E-12",
+   "aisle": "E",
+   "fill": 87,
+   "sku": "HM-PAI-113",
+   "product": "Roller set",
+   "capacity_units": 500,
+   "qty": 435,
+   "last_count": "2026-12-27",
+   "zone": "Bulk",
+   "count_request": null
+  },
+  {
+   "id": "F-01",
+   "aisle": "F",
+   "fill": 62,
+   "sku": "HM-FAS-100",
+   "product": "Hex bolt M8",
+   "capacity_units": 500,
+   "qty": 310,
+   "last_count": "2026-11-26",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-02",
+   "aisle": "F",
+   "fill": 94,
+   "sku": "HM-TOO-105",
+   "product": "Claw hammer",
+   "capacity_units": 200,
+   "qty": 188,
+   "last_count": "2026-12-02",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-03",
+   "aisle": "F",
+   "fill": 71,
+   "sku": "HM-PAI-110",
+   "product": "Primer white 5L",
+   "capacity_units": 300,
+   "qty": 213,
+   "last_count": "2026-11-05",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-04",
+   "aisle": "F",
+   "fill": 55,
+   "sku": "HM-ELE-115",
+   "product": "Cable 2.5mm 50m",
+   "capacity_units": 400,
+   "qty": 220,
+   "last_count": "2026-11-08",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-05",
+   "aisle": "F",
+   "fill": 66,
+   "sku": "HM-SAF-120",
+   "product": "Hard hat",
+   "capacity_units": 500,
+   "qty": 330,
+   "last_count": "2026-12-11",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-06",
+   "aisle": "F",
+   "fill": 74,
+   "sku": "HM-GAR-125",
+   "product": "Hose 30m",
+   "capacity_units": 200,
+   "qty": 148,
+   "last_count": "2026-11-14",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-07",
+   "aisle": "F",
+   "fill": 58,
+   "sku": "HM-FAS-100",
+   "product": "Hex bolt M8",
+   "capacity_units": 300,
+   "qty": 174,
+   "last_count": "2026-11-17",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-08",
+   "aisle": "F",
+   "fill": 69,
+   "sku": "HM-TOO-105",
+   "product": "Claw hammer",
+   "capacity_units": 400,
+   "qty": 276,
+   "last_count": "2026-12-20",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-09",
+   "aisle": "F",
+   "fill": 91,
+   "sku": "HM-PAI-110",
+   "product": "Primer white 5L",
+   "capacity_units": 500,
+   "qty": 455,
+   "last_count": "2026-11-23",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-10",
+   "aisle": "F",
+   "fill": 63,
+   "sku": "HM-ELE-115",
+   "product": "Cable 2.5mm 50m",
+   "capacity_units": 200,
+   "qty": 126,
+   "last_count": "2026-11-26",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-11",
+   "aisle": "F",
+   "fill": 98,
+   "sku": "HM-SAF-120",
+   "product": "Hard hat",
+   "capacity_units": 300,
+   "qty": 294,
+   "last_count": "2026-12-02",
+   "zone": "Cold store",
+   "count_request": null
+  },
+  {
+   "id": "F-12",
+   "aisle": "F",
+   "fill": 72,
+   "sku": "HM-GAR-125",
+   "product": "Hose 30m",
+   "capacity_units": 400,
+   "qty": 288,
+   "last_count": "2026-11-05",
+   "zone": "Cold store",
+   "count_request": null
+  }
+ ],
+ "alerts": [
+  {
+   "id": "AL-300",
+   "appear_tick": 0,
+   "severity": "warning",
+   "title": "Dispatch backlog: 10 deliveries waiting",
+   "detail": "Unassigned deliveries for today's afternoon windows. Assign them before 11:00.",
+   "acked": null,
+   "snoozed_until": null
+  },
+  {
+   "id": "AL-301",
+   "appear_tick": 0,
+   "severity": "warning",
+   "title": "Van HM-22 fuel below 15%",
+   "detail": "Aileen Fraser reports 12% fuel on the Cairnryan ferry run.",
+   "acked": null,
+   "snoozed_until": null
+  },
+  {
+   "id": "AL-302",
+   "appear_tick": 0,
+   "severity": "info",
+   "title": "Leeds Wharf dock door 3 sensor offline",
+   "detail": "Door can still be operated manually. Facilities ticket raised.",
+   "acked": null,
+   "snoozed_until": null
+  },
+  {
+   "id": "AL-303",
+   "appear_tick": 0,
+   "severity": "critical",
+   "title": "Chiller fault in cold store aisle F",
+   "detail": "Compressor 2 tripped at 09:41. Aisle F reading 6.1 C and rising slowly.",
+   "acked": null,
+   "snoozed_until": null
+  },
+  {
+   "id": "AL-304",
+   "appear_tick": 0,
+   "severity": "warning",
+   "title": "Scanner gun SG-12 battery low",
+   "detail": "Goods-in scanner at Bristol Avonside below 10%.",
+   "acked": null,
+   "snoozed_until": null
+  },
+  {
+   "id": "AL-305",
+   "appear_tick": 10,
+   "severity": "warning",
+   "title": "Van HM-14 running 40 min late",
+   "detail": "Hull route held up by roadworks on the A63.",
+   "acked": null,
+   "snoozed_until": null
+  },
+  {
+   "id": "AL-306",
+   "appear_tick": 20,
+   "severity": "critical",
+   "title": "Temperature high in chilled van HM-31",
+   "detail": "Load compartment at 8.4 C (limit 5 C). Van is on the Oxford route.",
+   "acked": null,
+   "snoozed_until": null
+  },
+  {
+   "id": "AL-307",
+   "appear_tick": 40,
+   "severity": "warning",
+   "title": "Delivery DL-5053 failed",
+   "detail": "Thornbury Cafe Group, Derry: access refused at gate.",
+   "acked": null,
+   "snoozed_until": null
+  },
+  {
+   "id": "AL-308",
+   "appear_tick": 60,
+   "severity": "info",
+   "title": "Bristol Avonside at 92% capacity",
+   "detail": "Consider moving slow stock to Leeds Wharfedale overflow.",
+   "acked": null,
+   "snoozed_until": null
+  }
+ ],
+ "snapshots": [],
+ "messages": [],
+ "next_cc_ref": 2417
+}

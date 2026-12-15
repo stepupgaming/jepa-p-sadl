@@ -1,0 +1,1123 @@
+{
+ "app": "travel",
+ "user": {
+  "id": "E199",
+  "name": "Sam Rivera",
+  "email": "sam.rivera@haldenmoss.test",
+  "dept": "Operations",
+  "title": "Operations Manager",
+  "home": "Leeds"
+ },
+ "consent": {
+  "decided": true,
+  "analytics": false,
+  "personalisation": false
+ },
+ "trips": [
+  {
+   "id": "TR-2401",
+   "status": "Completed",
+   "purpose": "Quarterly review with London accounts",
+   "customer": null,
+   "cost_centre": "OPS-LDS-01",
+   "type": "return",
+   "origin": "Leeds",
+   "destination": "London",
+   "depart_date": "2026-10-19",
+   "return_date": "2026-10-21",
+   "mode": "train",
+   "legs": [
+    {
+     "dir": "out",
+     "mode": "train",
+     "from": "Leeds",
+     "to": "London",
+     "date": "2026-10-19",
+     "service_id": "T-1726-1",
+     "operator": "Pennine Rail",
+     "dep": "08:30",
+     "arr": "12:33",
+     "dur": 243,
+     "changes": 1,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 72.0
+    },
+    {
+     "dir": "ret",
+     "mode": "train",
+     "from": "London",
+     "to": "Leeds",
+     "date": "2026-10-21",
+     "service_id": "T-5370-1",
+     "operator": "Pennine Rail",
+     "dep": "07:20",
+     "arr": "11:21",
+     "dur": 241,
+     "changes": 1,
+     "fare_code": "ANY",
+     "fare_name": "Anytime Single",
+     "cls": "Standard",
+     "price": 163.53
+    }
+   ],
+   "addons": [],
+   "hotel": {
+    "hotel_id": "H-LON-1",
+    "name": "Station Lodge",
+    "city": "London",
+    "stars": 3,
+    "rate": 184,
+    "nights": 2,
+    "checkin": "2026-10-19",
+    "checkout": "2026-10-21",
+    "breakfast": true,
+    "total": 368
+   },
+   "flags": [],
+   "justification": "",
+   "approvers": [
+    {
+     "role": "Line manager",
+     "id": "E105",
+     "name": "Wes Ueda",
+     "status": "approved",
+     "at": "2026-10-02"
+    },
+    {
+     "role": "Budget holder",
+     "id": "E115",
+     "name": "Hugo Dahl",
+     "status": "approved",
+     "at": "2026-10-03"
+    },
+    {
+     "role": "Travel desk",
+     "id": "TD",
+     "name": "Travel desk (Lena Lindqvist)",
+     "status": "approved",
+     "at": "2026-10-03"
+    }
+   ],
+   "created_at": "2026-10-01",
+   "submitted_at": "2026-10-01",
+   "cancel_reason": "",
+   "step": 4,
+   "total": 603.53
+  },
+  {
+   "id": "TR-2405",
+   "status": "Completed",
+   "purpose": "Thornbury Cafe delivery review",
+   "customer": "C1019",
+   "cost_centre": "OPS-LDS-01",
+   "type": "return",
+   "origin": "Leeds",
+   "destination": "Cardiff",
+   "depart_date": "2026-11-13",
+   "return_date": "2026-11-14",
+   "mode": "train",
+   "legs": [
+    {
+     "dir": "out",
+     "mode": "train",
+     "from": "Leeds",
+     "to": "Cardiff",
+     "date": "2026-11-13",
+     "service_id": "T-4232-1",
+     "operator": "Western Lines",
+     "dep": "08:35",
+     "arr": "12:41",
+     "dur": 246,
+     "changes": 1,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 73.16
+    },
+    {
+     "dir": "ret",
+     "mode": "train",
+     "from": "Cardiff",
+     "to": "Leeds",
+     "date": "2026-11-14",
+     "service_id": "T-1633-1",
+     "operator": "Western Lines",
+     "dep": "06:10",
+     "arr": "10:28",
+     "dur": 258,
+     "changes": 1,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 55.82
+    }
+   ],
+   "addons": [],
+   "hotel": {
+    "hotel_id": "H-CAR-2",
+    "name": "The Old Mill Hotel",
+    "city": "Cardiff",
+    "stars": 3,
+    "rate": 102,
+    "nights": 1,
+    "checkin": "2026-11-13",
+    "checkout": "2026-11-14",
+    "breakfast": false,
+    "total": 102
+   },
+   "flags": [],
+   "justification": "",
+   "approvers": [
+    {
+     "role": "Line manager",
+     "id": "E105",
+     "name": "Wes Ueda",
+     "status": "approved",
+     "at": "2026-11-03"
+    },
+    {
+     "role": "Budget holder",
+     "id": "E115",
+     "name": "Hugo Dahl",
+     "status": "approved",
+     "at": "2026-11-04"
+    },
+    {
+     "role": "Travel desk",
+     "id": "TD",
+     "name": "Travel desk (Lena Lindqvist)",
+     "status": "approved",
+     "at": "2026-11-04"
+    }
+   ],
+   "created_at": "2026-11-02",
+   "submitted_at": "2026-11-02",
+   "cancel_reason": "",
+   "step": 4,
+   "total": 230.98
+  },
+  {
+   "id": "TR-2407",
+   "status": "Completed",
+   "purpose": "Harrowgate Books account visit",
+   "customer": "C1007",
+   "cost_centre": "OPS-LDS-01",
+   "type": "return",
+   "origin": "Leeds",
+   "destination": "Norwich",
+   "depart_date": "2026-11-02",
+   "return_date": "2026-11-03",
+   "mode": "train",
+   "legs": [
+    {
+     "dir": "out",
+     "mode": "train",
+     "from": "Leeds",
+     "to": "Norwich",
+     "date": "2026-11-02",
+     "service_id": "T-2182-1",
+     "operator": "Anglia Coast Rail",
+     "dep": "07:10",
+     "arr": "10:44",
+     "dur": 214,
+     "changes": 1,
+     "fare_code": "ANY",
+     "fare_name": "Anytime Single",
+     "cls": "Standard",
+     "price": 140.61
+    },
+    {
+     "dir": "ret",
+     "mode": "train",
+     "from": "Norwich",
+     "to": "Leeds",
+     "date": "2026-11-03",
+     "service_id": "T-5191-1",
+     "operator": "Anglia Coast Rail",
+     "dep": "07:15",
+     "arr": "10:25",
+     "dur": 190,
+     "changes": 0,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 44.12
+    }
+   ],
+   "addons": [],
+   "hotel": null,
+   "flags": [],
+   "justification": "",
+   "approvers": [
+    {
+     "role": "Line manager",
+     "id": "E105",
+     "name": "Wes Ueda",
+     "status": "approved",
+     "at": "2026-10-20"
+    },
+    {
+     "role": "Budget holder",
+     "id": "E115",
+     "name": "Hugo Dahl",
+     "status": "approved",
+     "at": "2026-10-21"
+    },
+    {
+     "role": "Travel desk",
+     "id": "TD",
+     "name": "Travel desk (Lena Lindqvist)",
+     "status": "approved",
+     "at": "2026-10-21"
+    }
+   ],
+   "created_at": "2026-10-19",
+   "submitted_at": "2026-10-19",
+   "cancel_reason": "",
+   "step": 4,
+   "total": 184.73
+  },
+  {
+   "id": "TR-2409",
+   "status": "Completed",
+   "purpose": "Driftwood Builders and Kestrel Bakery visits",
+   "customer": "C1003",
+   "cost_centre": "OPS-LDS-01",
+   "type": "return",
+   "origin": "Leeds",
+   "destination": "Bristol",
+   "depart_date": "2026-12-01",
+   "return_date": "2026-12-03",
+   "mode": "train",
+   "legs": [
+    {
+     "dir": "out",
+     "mode": "train",
+     "from": "Leeds",
+     "to": "Bristol",
+     "date": "2026-12-01",
+     "service_id": "T-9937-1",
+     "operator": "Western Lines",
+     "dep": "11:05",
+     "arr": "14:40",
+     "dur": 215,
+     "changes": 0,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 47.57
+    },
+    {
+     "dir": "ret",
+     "mode": "train",
+     "from": "Bristol",
+     "to": "Leeds",
+     "date": "2026-12-03",
+     "service_id": "T-6841-1",
+     "operator": "Western Lines",
+     "dep": "07:55",
+     "arr": "12:08",
+     "dur": 253,
+     "changes": 1,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 80.57
+    }
+   ],
+   "addons": [],
+   "hotel": {
+    "hotel_id": "EXT",
+    "name": "Harbourside Hotel",
+    "city": "Bristol",
+    "stars": 3,
+    "rate": 96,
+    "nights": 2,
+    "checkin": "2026-12-01",
+    "checkout": "2026-12-03",
+    "breakfast": false,
+    "total": 192
+   },
+   "flags": [],
+   "justification": "",
+   "approvers": [
+    {
+     "role": "Line manager",
+     "id": "E105",
+     "name": "Wes Ueda",
+     "status": "approved",
+     "at": "2026-11-18"
+    },
+    {
+     "role": "Budget holder",
+     "id": "E115",
+     "name": "Hugo Dahl",
+     "status": "approved",
+     "at": "2026-11-19"
+    },
+    {
+     "role": "Travel desk",
+     "id": "TD",
+     "name": "Travel desk (Lena Lindqvist)",
+     "status": "approved",
+     "at": "2026-11-19"
+    }
+   ],
+   "created_at": "2026-11-17",
+   "submitted_at": "2026-11-17",
+   "cancel_reason": "",
+   "step": 4,
+   "total": 320.14
+  },
+  {
+   "id": "TR-2410",
+   "status": "Approved",
+   "purpose": "London depot planning workshop",
+   "customer": null,
+   "cost_centre": "OPS-LDS-01",
+   "type": "return",
+   "origin": "Leeds",
+   "destination": "London",
+   "depart_date": "2027-01-20",
+   "return_date": "2027-01-21",
+   "mode": "train",
+   "legs": [
+    {
+     "dir": "out",
+     "mode": "train",
+     "from": "Leeds",
+     "to": "London",
+     "date": "2027-01-20",
+     "service_id": "T-1726-1",
+     "operator": "Pennine Rail",
+     "dep": "08:30",
+     "arr": "12:33",
+     "dur": 243,
+     "changes": 1,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 72.0
+    },
+    {
+     "dir": "ret",
+     "mode": "train",
+     "from": "London",
+     "to": "Leeds",
+     "date": "2027-01-21",
+     "service_id": "T-5370-1",
+     "operator": "Pennine Rail",
+     "dep": "07:20",
+     "arr": "11:21",
+     "dur": 241,
+     "changes": 1,
+     "fare_code": "ANY",
+     "fare_name": "Anytime Single",
+     "cls": "Standard",
+     "price": 163.53
+    }
+   ],
+   "addons": [],
+   "hotel": {
+    "hotel_id": "H-LON-3",
+    "name": "Corner House Rooms",
+    "city": "London",
+    "stars": 4,
+    "rate": 218,
+    "nights": 1,
+    "checkin": "2027-01-20",
+    "checkout": "2027-01-21",
+    "breakfast": false,
+    "total": 218
+   },
+   "flags": [],
+   "justification": "",
+   "approvers": [
+    {
+     "role": "Line manager",
+     "id": "E105",
+     "name": "Wes Ueda",
+     "status": "approved",
+     "at": "2026-12-02"
+    },
+    {
+     "role": "Budget holder",
+     "id": "E115",
+     "name": "Hugo Dahl",
+     "status": "approved",
+     "at": "2026-12-03"
+    },
+    {
+     "role": "Travel desk",
+     "id": "TD",
+     "name": "Travel desk (Lena Lindqvist)",
+     "status": "approved",
+     "at": "2026-12-04"
+    }
+   ],
+   "created_at": "2026-12-01",
+   "submitted_at": "2026-12-01",
+   "cancel_reason": "",
+   "step": 4,
+   "total": 453.53
+  },
+  {
+   "id": "TR-2412",
+   "status": "Submitted",
+   "purpose": "Greystone Clinic quarterly review",
+   "customer": "C1006",
+   "cost_centre": "OPS-LDS-01",
+   "type": "return",
+   "origin": "Leeds",
+   "destination": "Aberdeen",
+   "depart_date": "2027-01-12",
+   "return_date": "2027-01-14",
+   "mode": "flight",
+   "legs": [
+    {
+     "dir": "out",
+     "mode": "flight",
+     "from": "Leeds",
+     "to": "Aberdeen",
+     "date": "2027-01-12",
+     "service_id": "F-SK589",
+     "operator": "Skyway Regional",
+     "dep": "07:05",
+     "arr": "08:18",
+     "dur": 73,
+     "changes": 0,
+     "fare_code": "BASIC",
+     "fare_name": "Basic",
+     "cls": "Economy",
+     "price": 87.48
+    },
+    {
+     "dir": "ret",
+     "mode": "flight",
+     "from": "Aberdeen",
+     "to": "Leeds",
+     "date": "2027-01-14",
+     "service_id": "F-BG664",
+     "operator": "Brigantia Airways",
+     "dep": "07:30",
+     "arr": "08:43",
+     "dur": 73,
+     "changes": 0,
+     "fare_code": "BASIC",
+     "fare_name": "Basic",
+     "cls": "Economy",
+     "price": 60.61
+    }
+   ],
+   "addons": [],
+   "hotel": {
+    "hotel_id": "H-ABE-3",
+    "name": "Granite City Inn",
+    "city": "Aberdeen",
+    "stars": 3,
+    "rate": 92,
+    "nights": 2,
+    "checkin": "2027-01-12",
+    "checkout": "2027-01-14",
+    "breakfast": true,
+    "total": 184
+   },
+   "flags": [],
+   "justification": "",
+   "approvers": [
+    {
+     "role": "Line manager",
+     "id": "E105",
+     "name": "Wes Ueda",
+     "status": "approved",
+     "at": "2026-12-10"
+    },
+    {
+     "role": "Budget holder",
+     "id": "E115",
+     "name": "Hugo Dahl",
+     "status": "pending",
+     "at": null
+    },
+    {
+     "role": "Travel desk",
+     "id": "TD",
+     "name": "Travel desk (Lena Lindqvist)",
+     "status": "waiting",
+     "at": null
+    }
+   ],
+   "created_at": "2026-12-09",
+   "submitted_at": "2026-12-09",
+   "cancel_reason": "",
+   "step": 4,
+   "total": 332.09
+  },
+  {
+   "id": "TR-2414",
+   "status": "Approved",
+   "purpose": "Birchfield Florist route check",
+   "customer": "C1001",
+   "cost_centre": "OPS-LDS-01",
+   "type": "return",
+   "origin": "Leeds",
+   "destination": "Hull",
+   "depart_date": "2026-12-17",
+   "return_date": "2026-12-17",
+   "mode": "train",
+   "legs": [
+    {
+     "dir": "out",
+     "mode": "train",
+     "from": "Leeds",
+     "to": "Hull",
+     "date": "2026-12-17",
+     "service_id": "T-1364-1",
+     "operator": "Pennine Rail",
+     "dep": "07:30",
+     "arr": "08:37",
+     "dur": 67,
+     "changes": 0,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 20.76
+    },
+    {
+     "dir": "ret",
+     "mode": "train",
+     "from": "Hull",
+     "to": "Leeds",
+     "date": "2026-12-17",
+     "service_id": "T-5742-1",
+     "operator": "Pennine Rail",
+     "dep": "07:25",
+     "arr": "08:44",
+     "dur": 79,
+     "changes": 0,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 21.92
+    }
+   ],
+   "addons": [],
+   "hotel": null,
+   "flags": [],
+   "justification": "",
+   "approvers": [
+    {
+     "role": "Line manager",
+     "id": "E105",
+     "name": "Wes Ueda",
+     "status": "approved",
+     "at": "2026-12-08"
+    },
+    {
+     "role": "Budget holder",
+     "id": "E115",
+     "name": "Hugo Dahl",
+     "status": "approved",
+     "at": "2026-12-08"
+    },
+    {
+     "role": "Travel desk",
+     "id": "TD",
+     "name": "Travel desk (Lena Lindqvist)",
+     "status": "approved",
+     "at": "2026-12-09"
+    }
+   ],
+   "created_at": "2026-12-07",
+   "submitted_at": "2026-12-07",
+   "cancel_reason": "",
+   "step": 4,
+   "total": 42.68
+  },
+  {
+   "id": "TR-2415",
+   "status": "Submitted",
+   "purpose": "Oakhaven Gym Ltd contract renewal",
+   "customer": "C1054",
+   "cost_centre": "OPS-LDS-01",
+   "type": "return",
+   "origin": "Leeds",
+   "destination": "Hull",
+   "depart_date": "2027-01-21",
+   "return_date": "2027-01-21",
+   "mode": "train",
+   "legs": [
+    {
+     "dir": "out",
+     "mode": "train",
+     "from": "Leeds",
+     "to": "Hull",
+     "date": "2027-01-21",
+     "service_id": "T-1364-1",
+     "operator": "Pennine Rail",
+     "dep": "07:30",
+     "arr": "08:37",
+     "dur": 67,
+     "changes": 0,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 20.76
+    },
+    {
+     "dir": "ret",
+     "mode": "train",
+     "from": "Hull",
+     "to": "Leeds",
+     "date": "2027-01-21",
+     "service_id": "T-5742-1",
+     "operator": "Pennine Rail",
+     "dep": "07:25",
+     "arr": "08:44",
+     "dur": 79,
+     "changes": 0,
+     "fare_code": "ADV",
+     "fare_name": "Advance Single",
+     "cls": "Standard",
+     "price": 21.92
+    }
+   ],
+   "addons": [],
+   "hotel": null,
+   "flags": [],
+   "justification": "",
+   "approvers": [
+    {
+     "role": "Line manager",
+     "id": "E105",
+     "name": "Wes Ueda",
+     "status": "pending",
+     "at": null
+    },
+    {
+     "role": "Budget holder",
+     "id": "E115",
+     "name": "Hugo Dahl",
+     "status": "waiting",
+     "at": null
+    },
+    {
+     "role": "Travel desk",
+     "id": "TD",
+     "name": "Travel desk (Lena Lindqvist)",
+     "status": "waiting",
+     "at": null
+    }
+   ],
+   "created_at": "2026-12-11",
+   "submitted_at": "2026-12-11",
+   "cancel_reason": "",
+   "step": 4,
+   "total": 42.68
+  }
+ ],
+ "claims": [
+  {
+   "id": "CL-1041",
+   "title": "London quarterly review (Oct)",
+   "status": "Paid",
+   "created": "2026-10-22",
+   "submitted_at": "2026-10-22",
+   "trip_id": "TR-2401",
+   "lines": [
+    {
+     "id": "L1",
+     "date": "2026-10-19",
+     "category": "Rail travel",
+     "description": "Leeds - London return",
+     "amount": 142.3,
+     "vat": 0.0,
+     "receipt_id": "R15",
+     "no_receipt_reason": "",
+     "mileage": null
+    },
+    {
+     "id": "L2",
+     "date": "2026-10-21",
+     "category": "Hotel / accommodation",
+     "description": "Premier Stay London",
+     "amount": 176.0,
+     "vat": 29.33,
+     "receipt_id": "R16",
+     "no_receipt_reason": "",
+     "mileage": null
+    }
+   ],
+   "comments": [],
+   "total": 318.3
+  },
+  {
+   "id": "CL-1052",
+   "title": "Norwich visit (Nov)",
+   "status": "Rejected",
+   "created": "2026-11-04",
+   "submitted_at": "2026-11-04",
+   "trip_id": "TR-2407",
+   "lines": [
+    {
+     "id": "L1",
+     "date": "2026-11-02",
+     "category": "Taxi",
+     "description": "Station to Harrowgate Books",
+     "amount": 12.3,
+     "vat": 2.05,
+     "receipt_id": "R01",
+     "no_receipt_reason": "",
+     "mileage": null
+    },
+    {
+     "id": "L2",
+     "date": "2026-11-03",
+     "category": "Hotel / accommodation",
+     "description": "Cathedral Quarter Hotel",
+     "amount": 104.0,
+     "vat": 17.33,
+     "receipt_id": "R02",
+     "no_receipt_reason": "",
+     "mileage": null
+    }
+   ],
+   "comments": [
+    {
+     "by": "Hugo Dahl",
+     "at": "2026-11-09",
+     "text": "Hotel was not on the approved trip. Please raise a trip amendment first."
+    }
+   ],
+   "total": 116.3
+  },
+  {
+   "id": "CL-1058",
+   "title": "Cardiff visit (Nov)",
+   "status": "Queried",
+   "created": "2026-11-15",
+   "submitted_at": "2026-11-16",
+   "trip_id": "TR-2405",
+   "lines": [
+    {
+     "id": "L1",
+     "date": "2026-11-13",
+     "category": "Rail travel",
+     "description": "Leeds - Cardiff off-peak return",
+     "amount": 86.4,
+     "vat": 0.0,
+     "receipt_id": "R03",
+     "no_receipt_reason": "",
+     "mileage": null
+    },
+    {
+     "id": "L2",
+     "date": "2026-11-14",
+     "category": "Parking",
+     "description": "CityPark Cardiff",
+     "amount": 7.5,
+     "vat": 1.25,
+     "receipt_id": null,
+     "no_receipt_reason": "",
+     "mileage": null
+    }
+   ],
+   "comments": [
+    {
+     "by": "Finance (Ben Abbott)",
+     "at": "2026-11-20",
+     "text": "Line 2 (parking, 14 Nov) has no receipt and the amount does not look right. Please attach the car park receipt, correct the amount to match it and resubmit."
+    }
+   ],
+   "total": 93.9
+  },
+  {
+   "id": "CL-1060",
+   "title": "Hull visit (Nov)",
+   "status": "Approved",
+   "created": "2026-11-26",
+   "submitted_at": "2026-11-26",
+   "trip_id": null,
+   "lines": [
+    {
+     "id": "L1",
+     "date": "2026-11-25",
+     "category": "Rail travel",
+     "description": "Leeds - Hull day return",
+     "amount": 21.4,
+     "vat": 0.0,
+     "receipt_id": "R18",
+     "no_receipt_reason": "",
+     "mileage": null
+    },
+    {
+     "id": "L2",
+     "date": "2026-11-25",
+     "category": "Taxi",
+     "description": "Paragon to the Marina",
+     "amount": 9.8,
+     "vat": 1.63,
+     "receipt_id": "R17",
+     "no_receipt_reason": "",
+     "mileage": null
+    }
+   ],
+   "comments": [],
+   "total": 31.2
+  },
+  {
+   "id": "CL-1062",
+   "title": "Bristol trip (Dec)",
+   "status": "Draft",
+   "created": "2026-12-04",
+   "submitted_at": null,
+   "trip_id": "TR-2409",
+   "lines": [],
+   "comments": [],
+   "total": 0
+  },
+  {
+   "id": "CL-1065",
+   "title": "Misc December",
+   "status": "Draft",
+   "created": "2026-12-12",
+   "submitted_at": null,
+   "trip_id": null,
+   "lines": [],
+   "comments": [],
+   "total": 0
+  },
+  {
+   "id": "CL-1066",
+   "title": "December misc",
+   "status": "Draft",
+   "created": "2026-12-11",
+   "submitted_at": null,
+   "trip_id": null,
+   "lines": [
+    {
+     "id": "L1",
+     "date": "2026-12-11",
+     "category": "Meals - subsistence (own)",
+     "description": "Coffee before site visit",
+     "amount": 3.6,
+     "vat": 0.6,
+     "receipt_id": "R13",
+     "no_receipt_reason": "",
+     "mileage": null
+    },
+    {
+     "id": "L2",
+     "date": "2026-12-12",
+     "category": "Stationery",
+     "description": "Notebooks for depot audits",
+     "amount": 15.99,
+     "vat": 2.67,
+     "receipt_id": "R14",
+     "no_receipt_reason": "",
+     "mileage": null
+    }
+   ],
+   "comments": [],
+   "total": 19.59
+  }
+ ],
+ "receipts": [
+  {
+   "id": "R15",
+   "file": "IMG_4301.jpg",
+   "uploaded": "2026-10-20",
+   "image": "receipts/R15.svg"
+  },
+  {
+   "id": "R16",
+   "file": "IMG_4302.jpg",
+   "uploaded": "2026-10-21",
+   "image": "receipts/R16.svg"
+  },
+  {
+   "id": "R23",
+   "file": "IMG_4380.jpg",
+   "uploaded": "2026-10-28",
+   "image": "receipts/R23.svg"
+  },
+  {
+   "id": "R01",
+   "file": "IMG_4410.jpg",
+   "uploaded": "2026-11-03",
+   "image": "receipts/R01.svg"
+  },
+  {
+   "id": "R02",
+   "file": "IMG_4417.jpg",
+   "uploaded": "2026-11-04",
+   "image": "receipts/R02.svg"
+  },
+  {
+   "id": "R26",
+   "file": "IMG_4500.jpg",
+   "uploaded": "2026-11-12",
+   "image": "receipts/R26.svg"
+  },
+  {
+   "id": "R27",
+   "file": "IMG_4510.jpg",
+   "uploaded": "2026-11-13",
+   "image": "receipts/R27.svg"
+  },
+  {
+   "id": "R03",
+   "file": "IMG_4520.jpg",
+   "uploaded": "2026-11-15",
+   "image": "receipts/R03.svg"
+  },
+  {
+   "id": "R04",
+   "file": "IMG_4523.jpg",
+   "uploaded": "2026-11-15",
+   "image": "receipts/R04.svg"
+  },
+  {
+   "id": "R05",
+   "file": "IMG_4531.jpg",
+   "uploaded": "2026-11-21",
+   "image": "receipts/R05.svg"
+  },
+  {
+   "id": "R17",
+   "file": "IMG_4555.jpg",
+   "uploaded": "2026-11-26",
+   "image": "receipts/R17.svg"
+  },
+  {
+   "id": "R18",
+   "file": "IMG_4556.jpg",
+   "uploaded": "2026-11-26",
+   "image": "receipts/R18.svg"
+  },
+  {
+   "id": "R19",
+   "file": "IMG_4590.jpg",
+   "uploaded": "2026-11-30",
+   "image": "receipts/R19.svg"
+  },
+  {
+   "id": "R30",
+   "file": "IMG_4599.jpg",
+   "uploaded": "2026-12-01",
+   "image": "receipts/R30.svg"
+  },
+  {
+   "id": "R06",
+   "file": "IMG_4602.jpg",
+   "uploaded": "2026-12-02",
+   "image": "receipts/R06.svg"
+  },
+  {
+   "id": "R07",
+   "file": "IMG_4605.jpg",
+   "uploaded": "2026-12-02",
+   "image": "receipts/R07.svg"
+  },
+  {
+   "id": "R20",
+   "file": "IMG_4603.jpg",
+   "uploaded": "2026-12-02",
+   "image": "receipts/R20.svg"
+  },
+  {
+   "id": "R28",
+   "file": "IMG_4606.jpg",
+   "uploaded": "2026-12-02",
+   "image": "receipts/R28.svg"
+  },
+  {
+   "id": "R08",
+   "file": "IMG_4608.jpg",
+   "uploaded": "2026-12-03",
+   "image": "receipts/R08.svg"
+  },
+  {
+   "id": "R21",
+   "file": "IMG_4609.jpg",
+   "uploaded": "2026-12-03",
+   "image": "receipts/R21.svg"
+  },
+  {
+   "id": "R22",
+   "file": "IMG_4610.jpg",
+   "uploaded": "2026-12-03",
+   "image": "receipts/R22.svg"
+  },
+  {
+   "id": "R09",
+   "file": "IMG_4611.jpg",
+   "uploaded": "2026-12-04",
+   "image": "receipts/R09.svg"
+  },
+  {
+   "id": "R10",
+   "file": "IMG_4612.jpg",
+   "uploaded": "2026-12-04",
+   "image": "receipts/R10.svg"
+  },
+  {
+   "id": "R29",
+   "file": "IMG_4613.jpg",
+   "uploaded": "2026-12-04",
+   "image": "receipts/R29.svg"
+  },
+  {
+   "id": "R24",
+   "file": "IMG_4640.jpg",
+   "uploaded": "2026-12-08",
+   "image": "receipts/R24.svg"
+  },
+  {
+   "id": "R25",
+   "file": "IMG_4645.jpg",
+   "uploaded": "2026-12-08",
+   "image": "receipts/R25.svg"
+  },
+  {
+   "id": "R11",
+   "file": "IMG_4650.jpg",
+   "uploaded": "2026-12-09",
+   "image": "receipts/R11.svg"
+  },
+  {
+   "id": "R12",
+   "file": "IMG_4655.jpg",
+   "uploaded": "2026-12-10",
+   "image": "receipts/R12.svg"
+  },
+  {
+   "id": "R13",
+   "file": "IMG_4660.jpg",
+   "uploaded": "2026-12-11",
+   "image": "receipts/R13.svg"
+  },
+  {
+   "id": "R14",
+   "file": "IMG_4662.jpg",
+   "uploaded": "2026-12-12",
+   "image": "receipts/R14.svg"
+  }
+ ],
+ "mileage": {
+  "tax_year_start": "2026-04-06",
+  "ytd_miles": 9960,
+  "vehicle": "Own car (petrol)"
+ },
+ "next": {
+  "trip": 2416,
+  "claim": 1067,
+  "line": 100
+ },
+ "prefs": {
+  "seat": "Window",
+  "rail_card": "None"
+ }
+}
