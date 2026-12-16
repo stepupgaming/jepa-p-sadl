@@ -64,3 +64,13 @@ Three newly integrated primitives in `jepa_core/` form one end-to-end multimodal
    - Feeds directly into `jepa_core/intact.py`'s 4-slot `IntentActionActor` for `< 2 ms` zero-search English steering (speed modulation, mid-flight reversals).
    - Known limits to pair against: memoryless Markov aliasing on long multi-subgoal horizons (pair with `StepJEPA` / episodic state) and clutter grounding (pair with `DeepEncoder V2`).
 
+---
+
+## 8. True Latent Identifiability (`LeJEPA` + `DSReg` + `SplitJEPA`)
+- **Sources (PDFs saved locally in gitignored `external_ref/`):**
+  1. *When Does LeJEPA Learn a World Model?* (`arXiv:2605.26379`): Proves `SIGReg` (Gaussian regularization) is uniquely required for **linear/orthogonal identifiability** (`h(z) = Q z`).
+  2. **`DSReg` (`arXiv:2610.09457`):** Breaks the unknown orthogonal rotation `Q` by estimating local observation-to-latent Jacobians `B_a ≈ ∂x/∂h` via kNN ridge regression on whitened frozen latents, then optimizing an orthogonal unmixing matrix `R ∈ O(d)` to minimize the sparsity of `B_a R^T`. Recovers individual causal world factors **1-to-1 (up to signed permutation)** with zero reconstruction and works **post-hoc** on any trained JEPA checkpoint.
+  3. **`SplitJEPA` (`arXiv:2610.12349`):** Partitions the orthogonal JEPA latent into `r = [r_H | r_L]` (invariant task/object block vs variant camera/lighting/style block) by adding a single consistency loss `||r_H(x1) - r_H(x2)||^2` on matched pairs. Orthogonality automatically pushes all variant nuisance factors into `r_L` without any decoder.
+- **Direct Payoff for Our Repo:** Untangles distractor objects from target objects (`DSReg`, directly fixing `Platonic INTACT`'s clutter collapse) and makes `GUI-JEPA` / 3D policies invariant to CSS themes, dark mode, camera shifts, and lighting (`SplitJEPA`).
+
+
