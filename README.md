@@ -85,6 +85,32 @@ On stiff rigid-body + SDF collision constraints over a 16-frame horizon (unlike 
 
 ---
 
+### POC 4: Godot 4.7 Vulkan Forward+ CC0 Mannequin Pickup (`INTACT Direct` + From-Scratch `NeDO`)
+* **Video (CC0 Wooden Mannequin, 1280x720 @ 30fps):** [`demos/godot_mannequin_jepa_nedo.mp4`](demos/godot_mannequin_jepa_nedo.mp4)
+* **Code:** [`adapters/solve_mannequin_pickup.py`](adapters/solve_mannequin_pickup.py), [`godot_mannequin_demo/`](godot_mannequin_demo/)
+* **Task:** Unlocked upper-body (`Spine02/01/Spine`, `RightShoulder`, `RightArm`, `RightForeArm`, `RightHand`) + articulated 5-finger opposing grasp over a table and red obstacle barrier on real `32x32x32` differentiable 3D prop SDF grids (Coffee Mug with C-handle, Rounded Block, Copper Orb), with full 24-frame Reach -> Opposing Grasp -> Lift solved jointly by `INTACT Direct` + from-scratch `NeDO` (`427.6 KB`, 100% unsupervised).
+
+| Method (48 held-out unseen 3D scenes) | Tip SDF (cm) | Obstacle/Table Clip (cm) | Opposing Dot | Palm Align | Clean Grasp + Lift | Latency |
+|---|---:|---:|---:|---:|---:|---:|
+| Plain GD (8 steps) | `24.08` | `1.94` | `+0.94` | `0.65` | `0.0%` | `3.09 ms/traj` |
+| `INTACT Direct` (0 search steps) | `1.23` | `0.01` | `-0.18` | `0.91` | `43.8%` | `0.01 ms/traj` |
+| **`INTACT + NeDO` (8 steps, `427.6 KB`)** | **`0.51`** | **`0.00`** | **`-0.56`** | **`0.92`** | **`100.0%`** | **`3.03 ms/traj`** |
+
+*(WIP: 53-bone stock CC0 MPFB2 + 84-point Hand-Web Contact Net prototype in [`adapters/solve_mpfb2_handweb.py`](adapters/solve_mpfb2_handweb.py) reaches `98.6%` (`71/72`, `0.86 cm` pad SDF, `0.00 cm` clip) across 6 objects, but still needs real retargeted `RoboMoCap` trajectories and full-phalanx volume collision to eliminate thumb-rim clipping.)*
+
+---
+
+### POC 5: `DeepEncoder V2` (Visual Causal Flow) + JEPA (`jepa_core/visual_causal_flow.py`)
+* **Code:** [`jepa_core/visual_causal_flow.py`](jepa_core/visual_causal_flow.py), [`adapters/bench_vcf_jepa.py`](adapters/bench_vcf_jepa.py)
+* **Task:** Read 4 numbered UI/document cards (`#1..#4`) placed in randomized 2D quadrants (`128x128` RGB) in exact semantic order while compressing `256` visual patches into **`16` causally ordered flow queries (`16x` token compression)** with EMA JEPA + `SIGReg`:
+
+| Model (`2.19M` params) | Output Tokens | Per-Card Optical Read | Full 4-Card Semantic Order | Masked JEPA Retrieval (35% mask) | Latency |
+|---|---:|---:|---:|---:|---:|
+| Standard Raster-Scan ViT | `256` spatial patches | `100.0%` | `100.0%` | N/A | `0.48 ms/img` |
+| **`DeepEncoder V2` + JEPA** | **`16` causal queries** | **`99.8%`** | **`99.0%`** | **`100.0%` Top-1** | **`0.45 ms/img`** |
+
+---
+
 ## Core Engine Benchmarks
 
 ### 1. 2D Compositional Visual-Rule Reasoning (`small` ~3M params)
@@ -121,8 +147,14 @@ Trained on trajectories of length 1 to 3 with 30% of adjacent rule pairs held ou
 * [`jepa_core/blocks.py`](jepa_core/blocks.py): `BiDirBlock`, 10-way `AsymAdaLNBlock` (separate Q/K/V operator modulation with Q/K-only positional injection to prevent rollout pollution), and differentiable `PrototypeManifoldSnap` (Modern Hopfield attractor).
 * [`jepa_core/world_model.py`](jepa_core/world_model.py): Modality-agnostic `PrototypeJEPAWorldModel` accepting pluggable `state_encoder` and `cond_encoder`.
 * [`jepa_core/planners.py`](jepa_core/planners.py): `LatentBeamPlanner`, `NeDOLatentOptimizer`, and `DiscreteDiffusionPlanner`.
+* [`jepa_core/intact.py`](jepa_core/intact.py): 4-slot isomorphic `IntentActionActor` (`arXiv:2607.26056`) and strict-FP32 `SIGReg` anti-collapse regularizer.
+* [`jepa_core/growing.py`](jepa_core/growing.py): Self-growing prototype-routed `811 KB` LoRA cartridges for continual learning without replay.
+* [`jepa_core/step_jepa.py`](jepa_core/step_jepa.py): RoPE-enabled `StepJEPA` adaptive latent reasoning adapter (`M=2` looped draft refinement, sinusoidal step conditioning, dynamic halting, on-demand step decoding).
+* [`jepa_core/visual_causal_flow.py`](jepa_core/visual_causal_flow.py): `DeepEncoder V2` (Visual Causal Flow) hybrid-attention encoder + EMA JEPA + `SIGReg`.
+* [`jepa_core/platonic_intact.py`](jepa_core/platonic_intact.py): Tangent-space language-to-delta alignment (`OrthogonalTextDecomposer`, `TangentBundleMorphism`, `tangent_hybrid_loss`).
+* [`jepa_core/exp_jepa.py`](jepa_core/exp_jepa.py): `ExpJEPA` online self-learning primitives (`ErrorValueCritic`, `combine_goal_and_curiosity`).
 
-See [`docs/architecture.md`](docs/architecture.md) and [`docs/adapters.md`](docs/adapters.md) for full engineering details and failure-mode postmortems (JEPA v1 through v6).
+See [`docs/architecture.md`](docs/architecture.md), [`docs/adapters.md`](docs/adapters.md), and [`docs/RESEARCH_DIRECTIONS.md`](docs/RESEARCH_DIRECTIONS.md) for full engineering details, failure-mode postmortems, and next research directions.
 
 ---
 
@@ -166,6 +198,12 @@ This codebase builds on ideas from the following papers and open research:
 5. **Hopfield Networks is All You Need** — Hubert Ramsauer et al. (ICLR 2021). *Inspiration for `PrototypeManifoldSnap` continuous attractor snapping.*
 6. **NeDO: Neural Deformable Optimizer** — Zhou et al. / NVIDIA. *Inspiration for `NeDOLatentOptimizer` (GRU-preconditioned iterative gradient-energy minimization in latent space).*
 7. **MDLM: Simple and Effective Masked Diffusion Language Models** — Subham Sekhar Sahoo et al. (NeurIPS 2024). *Basis for parallel masked discrete diffusion unmasking in `DiscreteDiffusionPlanner`.*
+8. **INTACT-JEPA** — Junhan Sun et al. (`arXiv:2607.26056`). *Basis for the 4-slot isomorphic `IntentActionActor` and `SIGReg` in `jepa_core/intact.py`.*
+9. **StepJEPA** — Ahmed Elshabrawy, Masao Utiyama, Alham Fikri Aji (`arXiv:2611.40377`). *Basis for `jepa_core/step_jepa.py`.*
+10. **DeepSeek-OCR 2: Visual Causal Flow** — DeepSeek-AI ([github.com/deepseek-ai/DeepSeek-OCR-2](https://github.com/deepseek-ai/DeepSeek-OCR-2)). *Basis for `jepa_core/visual_causal_flow.py`.*
+11. **open_solved_jepa (`Platonic INTACT`)** — Community reproduction ([github.com/vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)). *Basis for tangent-space language-to-delta alignment in `jepa_core/platonic_intact.py`.*
+12. **ExpJEPA: Online World Model Training From Experience** — Zheyuan Zhang ([zheyuanzhang.me/blog/expjepa](https://zheyuanzhang.me/blog/expjepa/)). *Basis for the off-policy `ErrorValueCritic` in `jepa_core/exp_jepa.py`.*
+13. **RoboMoCap** — Deshmukh et al. (`arXiv:2611.10994`, `CC BY 4.0`, [BitRobot/robomocap](https://huggingface.co/datasets/BitRobot/robomocap)). *Source of 120 Hz human manipulation priors (kept local/gitignored).*
 
 ## License
 
